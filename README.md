@@ -50,7 +50,7 @@ M. Hasan, S. Paria, S. Bhunia, and T. Hoque. "COVERT: Trojan Detection in COTS H
 
 ## License
 
-This repository is distributed under the Apache-2.0 license. See [LICENCE](./LICENCE) for more information.
+This repository is distributed under the Apache-2.0 license. See [LICENSE](./LICENSE) for more information.
 
 ## Contacts
 
