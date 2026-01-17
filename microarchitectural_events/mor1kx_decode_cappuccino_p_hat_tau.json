@@ -1,0 +1,1552 @@
+{
+  "decode_imm16_o[15:0]": {
+    "id": 1,
+    "is_bus": true,
+    "toggles": 5381304,
+    "steps": 16721680,
+    "tau": 0.3218159897809311,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "llama_response": {
+      "net": "decode_imm16_o[15:0]",
+      "high_level_event": "Instruction decode completes with an immediate value.",
+      "logical_summary_reasoning": "The signal is dependent on the decode operation of the processor, specifically when the operation is a store or an MSPR (Move to Special Purpose Register) instruction. The decode process involves extracting the immediate value from the instruction, which is then used for further processing. The signal is a result of the decode stage, where the instruction is broken down into its constituent parts, including the immediate value. The immediate value is a crucial part of the instruction, as it provides the necessary data for the operation to be performed.",
+      "test_stimulus_guidance": "To provoke this event, a software engineer can write a test program that includes a mix of instructions, such as stores, loads, and arithmetic operations that use immediate values. For example, a sequence of instructions like \"store immediate value to memory\", \"load immediate value from memory\", or \"perform arithmetic operation with immediate value\" can trigger this event. The key is to ensure that the instructions use immediate values, which will cause the decode stage to extract and process these values.",
+      "instruction_categories": "The instructions that influence this signal can be grouped into categories such as:\n* Load and Store instructions with immediate offsets\n* Arithmetic and Logical instructions with immediate operands\n* Bitwise instructions with immediate values\n* Control Flow instructions with immediate targets\nThese categories of instructions will cause the decode stage to extract and process immediate values, thereby influencing the signal."
+    },
+    "usage_metadata": {
+      "input_tokens": 833,
+      "output_tokens": 305,
+      "total_tokens": 1138
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 3696,
+      "count_pre": 3618,
+      "cycle_post": 255,
+      "cycle_pre": 252,
+      "test_program": "```c\nint main(void)\n{\n    volatile int a = 5;\n    volatile int b = 10;\n    volatile int c;\n\n    /* Arithmetic instruction with immediate operand triggers decode_imm16_o */\n    c = a + 42;  /* immediate 16-bit value 42 */\n\n    /* Load instruction with immediate offset triggers decode_imm16_o */\n    volatile int arr[16] = {0};\n    c = arr[3 + 7]; /* immediate offset 7 */\n\n    /* Bitwise instruction with immediate value triggers decode_imm16_o */\n    c = b & 0xFF;  /* immediate 8-bit mask */\n\n    /* Control flow with immediate target triggers decode_imm16_o */\n    if (c == 0)\n        return 1;\n    else\n        return 0;\n}\n```"
+    },
+    "rareness_percentage": 75
+  },
+  "decode_immediate_o[31:0]": {
+    "id": 2,
+    "is_bus": true,
+    "toggles": 5398868,
+    "steps": 16721680,
+    "tau": 0.32286636270996694,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "llama_response": {
+      "net": "decode_immediate_o[31:0]",
+      "high_level_event": "Instruction decoding with immediate operand handling.",
+      "logical_summary_reasoning": "The signal decode_immediate_o[31:0] is involved in the processing of instructions that contain immediate operands. It seems to be related to the selection and handling of immediate values during the decode stage of the instruction pipeline. The signal's value depends on the type of immediate operand and the instruction's requirements, indicating a decision-making process for how to handle the immediate value. This suggests that the signal is crucial for ensuring correct instruction execution, particularly when instructions involve immediate operands.",
+      "test_stimulus_guidance": "To provoke the event related to this signal, software can utilize instructions that include immediate operands, such as arithmetic operations (e.g., addi, subi), logical operations (e.g., andi, ori), or load/store instructions with immediate offsets. Crafting test programs that heavily utilize these types of instructions, especially with varying immediate values, can help trigger the handling of immediate operands and thus influence the decode_immediate_o[31:0] signal.",
+      "instruction_categories": "The types of instructions that can influence this signal include:\n- Arithmetic instructions with immediate operands (e.g., add immediate, subtract immediate)\n- Logical instructions with immediate operands (e.g., and immediate, or immediate)\n- Load and store instructions with immediate offsets\n- Instructions that require sign extension or zero extension of immediate values."
+    },
+    "usage_metadata": {
+      "input_tokens": 1202,
+      "output_tokens": 289,
+      "total_tokens": 1491
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 3666,
+      "count_pre": 3618,
+      "cycle_post": 503,
+      "cycle_pre": 252,
+      "test_program": "```c\nint main(void)\n{\n    volatile int a = 10;\n    volatile int b = 20;\n    volatile int c;\n\n    /* Use arithmetic instructions with immediate operands */\n    c = a + 5;      /* add immediate */\n    c = b - 3;      /* subtract immediate */\n    c = a & 0xFF;   /* and immediate */\n    c = b | 0x0F;   /* or immediate */\n\n    /* Use load/store with immediate offset simulated by array indexing */\n    volatile int arr[4] = {1, 2, 3, 4};\n    c = arr[2];     /* load with immediate offset 2*4 bytes */\n    arr[1] = c;     /* store with immediate offset 1*4 bytes */\n\n    /* Use sign extension and zero extension by casting */\n    volatile signed char sc = -1;\n    volatile unsigned char uc = 0xFF;\n    c = (int)sc;    /* sign extension */\n    c = (int)uc;    /* zero extension */\n\n    return (int)c;\n}\n```"
+    },
+    "rareness_percentage": 75
+  },
+  "decode_immjbr_upper_o[9:0]": {
+    "id": 3,
+    "is_bus": true,
+    "toggles": 5226688,
+    "steps": 16721680,
+    "tau": 0.31256955042794743,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "llama_response": {
+      "net": "decode_immjbr_upper_o[9:0]",
+      "high_level_event": "Instruction decode encounters an immediate value that requires upper bits for a jump or branch operation.",
+      "logical_summary_reasoning": "The signal is related to the decoding of instructions, specifically when an immediate value is used for a jump or branch operation. This signal is influenced by the instruction being decoded, and its purpose is to extract the upper bits of the immediate value. The dependency on the instruction decode stage indicates that this signal is crucial for determining the target address of a jump or branch instruction.",
+      "test_stimulus_guidance": "To provoke this event, a software engineer can write a C test program that includes jump or branch instructions with immediate values that require upper bits to be set. For example, using a large immediate value in a jump instruction, or using a branch instruction with a label that is far away from the current instruction. The test program can also include a mix of arithmetic and logical operations to ensure that the instruction decode stage is properly exercised.",
+      "instruction_categories": "The types of instructions that influence this signal can be grouped into the following categories: \n- Jump instructions with immediate values\n- Branch instructions with immediate values\n- Instructions that use large immediate values\n- Instructions that require upper bits of an immediate value for address calculation."
+    },
+    "usage_metadata": {
+      "input_tokens": 766,
+      "output_tokens": 261,
+      "total_tokens": 1027
+    },
+    "trigger_status": {
+      "triggered": false,
+      "sim_successful": false,
+      "count_post": 0,
+      "count_pre": 0,
+      "cycle_post": 0,
+      "cycle_pre": 0,
+      "test_program": "```c\nint main(void)\n{\n    /* Use a jump instruction with a large immediate to trigger decode_immjbr_upper_o[9:0].\n     * The l.j instruction uses a 26-bit immediate shifted left by 2 bits, requiring upper bits.\n     * This inline asm uses the exact syntax from JSON for l.j.\n     */\n    asm volatile(\"l.j 0x3FFFFF\"); // id: l.j, encoding: opcode: 0x0 | Immediate (26-bit)\n\n    /* Use a branch instruction with a large immediate to also trigger the event.\n     * The l.bnf instruction uses a 26-bit immediate shifted left by 2 bits.\n     * Fix infinite loop by adding a flag-setting compare before the branch.\n     * We simulate a condition that will cause the branch to be taken once and then exit.\n     */\n    int cond = 1;\n    asm volatile(\n        \"l.sfeqi %0, 0\\n\"   // Set flag if cond == 0 (false initially)\n        \"l.bnf 1f\\n\"        // Branch if no flag (cond != 0), branch taken first time\n        \"l.j 2f\\n\"          // Jump to end if flag set (cond == 0)\n        \"1:\\n\"\n        \"l.addi %0, %0, -1\\n\" // Decrement cond\n        \"l.sfeqi %0, 0\\n\"   // Update flag for next iteration\n        \"l.bnf 1b\\n\"        // Branch if no flag (cond != 0), loop back if cond != 0\n        \"2:\\n\"\n        : \"+r\"(cond)\n        :\n        : \"cc\"\n    );\n\n    return 0;\n}\n```"
+    },
+    "rareness_percentage": 65
+  },
+  "decode_insn_i[31:0]": {
+    "id": 4,
+    "is_bus": true,
+    "toggles": 5556625,
+    "steps": 16721680,
+    "tau": 0.3323006420407519,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "llama_response": {
+      "net": "decode_insn_i[31:0]",
+      "high_level_event": "Instruction fetch and decoding.",
+      "logical_summary_reasoning": "The signal `decode_insn_i[31:0]` is related to the instruction fetch and decoding process. It appears to be influenced by various conditions such as instruction cache hits, bus access, and error handling. The signal is driven by a complex logic that involves multiple modules and signals, but at a high level, it can be summarized as the processor's attempt to fetch and decode instructions. The dependency chase reveals that the signal is gated by conditions such as instruction cache hits, bus access, and error handling, which are all related to the instruction fetch and decoding process.",
+      "test_stimulus_guidance": "To provoke the high-level event of instruction fetch and decoding, software engineers can write test programs that exercise the instruction cache, perform bus accesses, and handle errors. For example, they can write loops that iterate over a large array, causing cache misses and bus accesses, or they can intentionally trigger errors such as page faults or instruction cache misses. Additionally, they can use instructions that are known to be frequently decoded, such as branches or loads, to exercise the decoding process.",
+      "instruction_categories": "The signal `decode_insn_i[31:0]` can be influenced by various instruction categories, including:\n* Load and store instructions, which can cause bus accesses and cache misses\n* Branch instructions, which can cause instruction cache misses and decoding\n* Arithmetic and logical instructions, which can exercise the decoding process\n* Control flow instructions, such as jumps and returns, which can cause instruction cache misses and decoding\n* Instructions that access memory, such as loads and stores, which can cause bus accesses and cache misses."
+    },
+    "usage_metadata": {
+      "input_tokens": 1690,
+      "output_tokens": 348,
+      "total_tokens": 2038
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 4131,
+      "count_pre": 4038,
+      "cycle_post": 0,
+      "cycle_pre": 0,
+      "test_program": "```c\nint main(void)\n{\n    volatile int a = 1;\n    volatile int b = 2;\n    volatile int c = 0;\n    volatile int d = 3;\n    volatile int e = 4;\n    volatile int f = 5;\n    volatile int g = 6;\n    volatile int h = 7;\n\n    /* Execute a sequence of arithmetic and logical operations to trigger instruction fetch and decoding */\n    c = a + b;\n    d = c - a;\n    e = d ^ b;\n    f = e & a;\n    g = f | b;\n    h = g + d;\n\n    /* Control flow: simple branch to force instruction fetch and decode */\n    if (h > 10)\n    {\n        c = h - 10;\n    }\n    else\n    {\n        c = h + 10;\n    }\n\n    /* Memory access to trigger load/store instructions */\n    volatile int arr[4] = {1, 2, 3, 4};\n    int idx = 2;\n    int val = arr[idx];\n    arr[idx] = val + 1;\n\n    /* Return value to avoid optimization */\n    return c + d + e + f + g + h + val;\n}\n```"
+    },
+    "rareness_percentage": 75
+  },
+  "decode_lsu_length_o[1:0]": {
+    "id": 5,
+    "is_bus": true,
+    "toggles": 287424,
+    "steps": 16721680,
+    "tau": 0.017188703527396768,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "llama_response": {
+      "net": "decode_lsu_length_o[1:0]",
+      "high_level_event": "Load/Store instruction with specific data transfer length is decoded.",
+      "logical_summary_reasoning": "The signal decode_lsu_length_o[1:0] is related to the decoding of Load/Store instructions and determines the length of the data transfer. The signal is dependent on the opcode of the instruction being decoded, which suggests that different instructions have varying data transfer lengths. The decoding process involves evaluating the opcode to determine the specific length of the data transfer, which can influence the execution of the instruction.",
+      "test_stimulus_guidance": "To provoke this event, software can use C code that includes Load/Store instructions with different data transfer lengths, such as byte, halfword, or word. For example, using instructions like \"load byte\" or \"store halfword\" can trigger the decoding of specific data transfer lengths. Additionally, using instructions with varying operand sizes, such as loading a byte into a 32-bit register, can also influence the decoding of data transfer lengths.",
+      "instruction_categories": "The types of instructions that influence this signal can be grouped into categories such as:\n- Load instructions (e.g., load byte, load halfword, load word)\n- Store instructions (e.g., store byte, store halfword, store word)\n- Instructions with varying operand sizes (e.g., loading a byte into a 32-bit register)\n- Instructions that involve data transfer between registers and memory locations with specific lengths."
+    },
+    "usage_metadata": {
+      "input_tokens": 1085,
+      "output_tokens": 299,
+      "total_tokens": 1384
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 15,
+      "count_pre": 7,
+      "cycle_post": 2760,
+      "cycle_pre": 2615,
+      "test_program": "```c\nint main(void)\n{\n    volatile unsigned char  b = 0;\n    volatile unsigned short h = 0;\n    volatile unsigned int   w = 0;\n    volatile unsigned char  mem[4] = {1, 2, 3, 4};\n\n    /* Load byte */\n    b = mem[0];\n\n    /* Load halfword */\n    h = *(volatile unsigned short *)(mem);\n\n    /* Load word */\n    w = *(volatile unsigned int *)(mem);\n\n    /* Store byte */\n    mem[0] = b;\n\n    /* Store halfword */\n    *(volatile unsigned short *)(mem) = h;\n\n    /* Store word */\n    *(volatile unsigned int *)(mem) = w;\n\n    return 0;\n}\n```"
+    },
+    "rareness_percentage": 5
+  },
+  "decode_op_fpu_o[7:0]": {
+    "id": 6,
+    "is_bus": true,
+    "toggles": 4808281,
+    "steps": 16721680,
+    "tau": 0.28754772247764576,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "llama_response": {
+      "net": "decode_op_fpu_o[7:0]",
+      "high_level_event": "Floating-point operation decoding.",
+      "logical_summary_reasoning": "The signal is related to the decoding of floating-point operations, and its value depends on the presence of a Floating-Point Unit (FPU) in the system. When the FPU is present, the signal is set to the destination register, indicating that a floating-point operation is being executed. The signal's purpose is to identify and handle floating-point instructions, which is a crucial aspect of instruction execution in processors that support floating-point operations.",
+      "test_stimulus_guidance": "To provoke this event, software engineers can write C test programs that include floating-point operations, such as additions, subtractions, multiplications, and divisions, using floating-point data types. For example, a simple test program could include a floating-point addition operation, such as \"float a = 1.0; float b = 2.0; float c = a + b;\". This would likely trigger the decoding of a floating-point operation and set the decode_op_fpu_o signal.",
+      "instruction_categories": "The types of instructions that influence this signal include floating-point arithmetic instructions (e.g., add, subtract, multiply, divide), floating-point comparison instructions (e.g., equal, not equal, greater than, less than), and floating-point move instructions (e.g., load, store). These instructions can be grouped into categories such as:\n* Floating-point arithmetic instructions\n* Floating-point comparison instructions\n* Floating-point load/store instructions\n* Floating-point conversion instructions (e.g., integer to floating-point, floating-point to integer)"
+    },
+    "usage_metadata": {
+      "input_tokens": 806,
+      "output_tokens": 331,
+      "total_tokens": 1137
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 2340,
+      "count_pre": 2269,
+      "cycle_post": 217,
+      "cycle_pre": 182,
+      "test_program": "```c\nint main(void)\n{\n    /* Use inline assembly to trigger floating-point operation decoding.\n     * The OpenRISC-1000 ISA does not have 'fadd' mnemonic.\n     * Instead, use a floating-point operation via standard C to trigger the event.\n     * For example, perform a floating-point addition in C.\n     */\n    volatile float a = 1.0f, b = 2.0f, c;\n    c = a + b;  // This should generate floating-point add instruction\n\n    (void)c; // prevent unused variable warning\n\n    return 0;\n}\n```"
+    },
+    "rareness_percentage": 65
+  },
+  "decode_opc_alu_o[3:0]": {
+    "id": 7,
+    "is_bus": true,
+    "toggles": 4357843,
+    "steps": 16721680,
+    "tau": 0.2606103573325168,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "llama_response": {
+      "net": "decode_opc_alu_o[3:0]",
+      "high_level_event": "The processor is executing an arithmetic or logical instruction that requires an ALU operation.",
+      "logical_summary_reasoning": "The signal decode_opc_alu_o[3:0] is related to the decoding of instructions and the selection of the appropriate ALU operation. Based on the instruction opcode, the signal determines the type of ALU operation required, such as addition, subtraction, or bitwise operations. This signal is crucial in the instruction decode stage, where the processor determines the operation to be performed and the operands involved. The signal's value is dependent on the instruction type, and it plays a role in guiding the execution of the instruction in the subsequent pipeline stages.",
+      "test_stimulus_guidance": "To provoke this signal, software can use instructions that involve arithmetic or logical operations, such as ADD, SUB, AND, OR, or XOR. For example, a C program can include statements like \"a = b + c;\" or \"d = e & f;\" to trigger the execution of ALU operations. By using a variety of instructions that require different ALU operations, software can exercise the decode_opc_alu_o[3:0] signal and verify its correct behavior.",
+      "instruction_categories": "The types of instructions that influence this signal can be grouped into categories such as:\n* Arithmetic instructions (e.g., ADD, SUB, MUL, DIV)\n* Logical instructions (e.g., AND, OR, XOR, NOT)\n* Bitwise instructions (e.g., SHIFT, ROTATE)\n* Comparison instructions (e.g., CMP, TEST)\nThese instruction categories can be used to test the decode_opc_alu_o[3:0] signal and ensure that it correctly selects the appropriate ALU operation for each instruction type."
+    },
+    "usage_metadata": {
+      "input_tokens": 870,
+      "output_tokens": 365,
+      "total_tokens": 1235
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 2143,
+      "count_pre": 2108,
+      "cycle_post": 476,
+      "cycle_pre": 468,
+      "test_program": "```c\nint main(void)\n{\n    volatile int a = 5, b = 3;\n    volatile int c;\n\n    /* Pure C arithmetic and logical operations to trigger ALU operations:\n     * ADD, SUB, MUL, DIV, AND, OR, XOR, NOT, SHIFT (<<, >>)\n     */\n    c = a + b;      /* ADD */\n    c = a - b;      /* SUB */\n    c = a * b;      /* MUL */\n    c = a / b;      /* DIV */\n    c = a & b;      /* AND */\n    c = a | b;      /* OR */\n    c = a ^ b;      /* XOR */\n    c = ~a;         /* NOT */\n    c = a << 1;     /* SHIFT LEFT */\n    c = b >> 1;     /* SHIFT RIGHT */\n\n    /* Comparison operations */\n    if (a == b) c = 1; else c = 0;  /* CMP equal */\n    if (a != b) c = 1; else c = 0;  /* CMP not equal */\n    if (a < b)  c = 1; else c = 0;  /* CMP less than */\n    if (a > b)  c = 1; else c = 0;  /* CMP greater than */\n\n    return c;\n}\n```"
+    },
+    "rareness_percentage": 55
+  },
+  "decode_opc_alu_secondary_o[3:0]": {
+    "id": 8,
+    "is_bus": true,
+    "toggles": 3126327,
+    "steps": 16721680,
+    "tau": 0.18696249419914746,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "llama_response": {
+      "net": "decode_opc_alu_secondary_o[3:0]",
+      "high_level_event": "The processor encounters an instruction that requires additional processing or handling for its opcode, specifically for ALU operations that set flags.",
+      "logical_summary_reasoning": "The signal is influenced by the decode stage of the pipeline, where the opcode of the instruction is analyzed to determine if it requires setting flags. If the instruction set flag is true, the signal is determined by the instruction's opcode; otherwise, it depends on specific bits of the instruction. This indicates that the processor is determining the type of operation and its requirements during the decode stage.",
+      "test_stimulus_guidance": "To provoke this event, software can use instructions that involve flag-setting operations, such as comparisons, arithmetic operations with overflow or carry, or specific ALU instructions that modify condition codes. For example, using a sequence of instructions like \"cmp\", \"add with carry\", or \"sub with overflow\" can trigger this event. Additionally, varying the types of operands (e.g., registers vs. immediates) and the specific opcodes used can help exercise different paths within the decode logic.",
+      "instruction_categories": "The types of instructions that influence this signal can be grouped into categories such as: \n- Arithmetic and Logical instructions (e.g., add, sub, and, or)\n- Comparison instructions (e.g., cmp, test)\n- Flag-setting instructions (e.g., setcc)\n- Load and Store instructions with specific addressing modes\n- Branch instructions that depend on flag conditions."
+    },
+    "usage_metadata": {
+      "input_tokens": 807,
+      "output_tokens": 306,
+      "total_tokens": 1113
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 1663,
+      "count_pre": 1652,
+      "cycle_post": 8457,
+      "cycle_pre": 8600,
+      "test_program": "```c\nint main(void)\n{\n    volatile int a = 5, b = 3;\n    volatile int c;\n\n    /* Use arithmetic and logical operations that set flags */\n    c = a + b;    /* add */\n    c = a - b;    /* sub */\n    c = a & b;    /* and */\n    c = a | b;    /* or */\n\n    /* Comparison to set flags */\n    if (a == b) {\n        c = 1;\n    } else {\n        c = 0;\n    }\n\n    /* Flag-setting by subtraction */\n    c = a - b;\n\n    /* Use volatile to prevent optimization */\n    return c;\n}\n```"
+    },
+    "rareness_percentage": 45
+  },
+  "decode_opc_insn_o[5:0]": {
+    "id": 9,
+    "is_bus": true,
+    "toggles": 4609820,
+    "steps": 16721680,
+    "tau": 0.27567923797130434,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "llama_response": {
+      "net": "decode_opc_insn_o[5:0]",
+      "high_level_event": "Instruction decoding and opcode identification.",
+      "logical_summary_reasoning": "The signal is related to the decoding of an instruction and identifying its opcode. This process involves analyzing the instruction's binary representation to determine the operation it represents. The signal's purpose is to facilitate the execution of the instruction by providing the necessary information about the instruction's type and the operation it performs. The dependency on the instruction's opcode suggests that the signal is influenced by the instruction's binary pattern, which is used to determine the operation to be executed.",
+      "test_stimulus_guidance": "To provoke this event, software can use a variety of instructions with different opcodes, such as arithmetic, logical, load, and store instructions. The test stimulus can include a mix of instructions with different opcodes to exercise the decoding and identification of various instruction types. For example, a test program can include a sequence of instructions like add, subtract, load, store, and branch instructions to stimulate the decoding and execution of different instruction types.",
+      "instruction_categories": "The signal is influenced by instructions that can be grouped into categories such as:\n- Arithmetic instructions (e.g., add, subtract, multiply, divide)\n- Logical instructions (e.g., and, or, xor)\n- Load and store instructions (e.g., load word, store word)\n- Control flow instructions (e.g., branch, jump)\n- Other instruction types (e.g., no-operation, exception-generating instructions)"
+    },
+    "usage_metadata": {
+      "input_tokens": 768,
+      "output_tokens": 302,
+      "total_tokens": 1070
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 3588,
+      "count_pre": 3505,
+      "cycle_post": 16239,
+      "cycle_pre": 15610,
+      "test_program": "```c\nint main(void)\n{\n    /* Pure ISO C with various instruction categories to trigger decode_opc_insn_o[5:0]:\n     * - Arithmetic: addition, subtraction, multiplication, division\n     * - Logical: bitwise and, or, xor\n     * - Load/store: volatile array access to force lwz/sw\n     * - Control flow: if-else and loop to generate branches\n     * - Other: volatile no-op via empty asm to ensure pipeline activity\n     */\n\n    volatile int a = 10, b = 3, c = 0;\n    volatile int arr[4] = {1, 2, 3, 4};\n    volatile int idx = 0;\n\n    // Arithmetic instructions\n    c = a + b;\n    c = a - b;\n    c = a * b;\n    c = a / b;\n\n    // Logical instructions\n    c = a & b;\n    c = a | b;\n    c = a ^ b;\n\n    // Load and store instructions\n    idx = arr[1];\n    arr[2] = c;\n\n    // Control flow instructions\n    if (c > 0) {\n        c = c - 1;\n    } else {\n        c = c + 1;\n    }\n\n    for (int i = 0; i < 2; i++) {\n        c += i;\n    }\n\n    // Other instruction types: no-operation (empty asm)\n    __asm__ volatile (\"\" ::: \"memory\");\n\n    return (int)c;\n}\n```"
+    },
+    "rareness_percentage": 65
+  },
+  "decode_rfa_adr_o[4:0]": {
+    "id": 10,
+    "is_bus": true,
+    "toggles": 4141764,
+    "steps": 16721680,
+    "tau": 0.24768827055654696,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "llama_response": {
+      "net": "decode_rfa_adr_o[4:0]",
+      "high_level_event": "Instruction operand register address is decoded and forwarded to the register file for access.",
+      "logical_summary_reasoning": "The signal decode_rfa_adr_o[4:0] is related to the decoding of instruction operands, specifically the register address. This signal is a result of the instruction decoding process, where the instruction is broken down into its constituent parts, including the operands and their corresponding register addresses. The decoded register address is then forwarded to the register file for access, which is a critical step in the instruction execution pipeline. The dependency of this signal is rooted in the instruction decoding process, which is influenced by the instruction opcode and the instruction fetch mechanism.",
+      "test_stimulus_guidance": "To provoke this event, software can use instructions that access registers, such as load, store, arithmetic, and logical operations. For example, a simple test program can be written in C to perform a series of register accesses, such as loading a value from memory into a register, performing arithmetic operations on the register, and then storing the result back to memory. This type of program will exercise the instruction decoding and register access mechanisms, making it likely to trigger the decode_rfa_adr_o[4:0] signal.",
+      "instruction_categories": "The types of instructions that influence this signal can be grouped into the following categories: \n- Load and store instructions (e.g., lw, sw, lh, sh)\n- Arithmetic and logical instructions (e.g., add, sub, and, or)\n- Register-register instructions (e.g., mov, cmp)\n- Instructions that access registers implicitly (e.g., push, pop) \nThese instruction categories can be used to craft test programs that target the decode_rfa_adr_o[4:0] signal and exercise the instruction decoding and register access mechanisms."
+    },
+    "usage_metadata": {
+      "input_tokens": 766,
+      "output_tokens": 375,
+      "total_tokens": 1141
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 2417,
+      "count_pre": 2401,
+      "cycle_post": 681,
+      "cycle_pre": 607,
+      "test_program": "```c\nint main(void)\n{\n    volatile int a = 5;\n    volatile int b = 10;\n    volatile int c;\n\n    /* Pure C arithmetic and logical instructions to trigger register file access */\n    c = a + b;    /* add */\n    c = a - b;    /* sub */\n    c = a & b;    /* and */\n    c = a | b;    /* or */\n\n    /* Load and store via volatile to ensure memory access */\n    volatile int arr[2] = {1, 2};\n    c = arr[0];   /* load */\n    arr[1] = c;   /* store */\n\n    /* Register-register move via assignment */\n    c = a;\n\n    /* Implicit register access via function call (push/pop) */\n    c += a;\n\n    return (int)c;\n}\n```"
+    },
+    "rareness_percentage": 55
+  },
+  "decode_rfb_adr_o[4:0]": {
+    "id": 11,
+    "is_bus": true,
+    "toggles": 4524639,
+    "steps": 16721680,
+    "tau": 0.2705851923969362,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "llama_response": {
+      "net": "decode_rfb_adr_o[4:0]",
+      "high_level_event": "Instruction register file access for operand retrieval.",
+      "logical_summary_reasoning": "The signal decode_rfb_adr_o[4:0] is associated with the register file address generation for the operands of an instruction. This signal is dependent on the instruction being decoded, and its value is determined by the instruction's opcode and register specifications. The register file address is generated based on the instruction's requirements, indicating that the processor is preparing to access the register file to retrieve the operands necessary for instruction execution.",
+      "test_stimulus_guidance": "To provoke this event, a test program can include instructions that require register file access, such as arithmetic operations (e.g., ADD, SUB), load/store operations (e.g., LD, ST), and control-flow instructions (e.g., BEQ, BNE). The program should include a mix of instructions that access different registers to exercise the register file address generation logic. For example, a test program can include a sequence of instructions like \"ADD R1, R2, R3; LD R4, (R5); BEQ R6, label\".",
+      "instruction_categories": "The types of instructions that influence this signal can be grouped into categories such as: \n- Arithmetic and logical instructions (e.g., ADD, SUB, AND, OR)\n- Load and store instructions (e.g., LD, ST)\n- Control-flow instructions (e.g., BEQ, BNE, JMP)\n- Register-move instructions (e.g., MOV)"
+    },
+    "usage_metadata": {
+      "input_tokens": 766,
+      "output_tokens": 313,
+      "total_tokens": 1079
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 2960,
+      "count_pre": 2935,
+      "cycle_post": 32,
+      "cycle_pre": 32,
+      "test_program": "```c\nint main(void)\n{\n    volatile int a = 5;\n    volatile int b = 10;\n    volatile int c;\n\n    /* Pure C arithmetic instructions to trigger register file access */\n    c = a + b;  /* ADD */\n    c = a - b;  /* SUB */\n    c = a & b;  /* AND */\n    c = a | b;  /* OR */\n\n    /* Load and store via volatile variables to ensure register file access */\n    volatile int arr[2] = {1, 2};\n    c = arr[0]; /* Load */\n    arr[1] = c; /* Store */\n\n    /* Control flow instructions via if-else */\n    if (a == b) {\n        c = a;\n    } else {\n        c = b;\n    }\n\n    /* Register-move via assignment */\n    c = a;\n\n    return (int)c;\n}\n```"
+    },
+    "rareness_percentage": 55
+  },
+  "decode_rfd_adr_o[4:0]": {
+    "id": 12,
+    "is_bus": true,
+    "toggles": 4468403,
+    "steps": 16721680,
+    "tau": 0.26722213318279026,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "llama_response": {
+      "net": "decode_rfd_adr_o[4:0]",
+      "high_level_event": "Pipeline register file address selection for instruction execution.",
+      "logical_summary_reasoning": "The signal decode_rfd_adr_o[4:0] is determined by the type of instruction being decoded. If the instruction is a jump-and-link (JAL) instruction, the register file address is set to a specific value. Otherwise, the address is derived from the instruction itself. This suggests that the signal is related to the selection of the register file address for instruction execution, which is a critical step in the instruction pipeline. The dependency on the instruction type and the instruction's opcode fields implies that the signal is influenced by the decode stage of the pipeline.",
+      "test_stimulus_guidance": "To provoke this event, a software engineer can craft a test program that includes a mix of instructions, including jump-and-link instructions and other instructions that use different register file addresses. The test program can be designed to execute a sequence of instructions that exercise different register file addresses, allowing the signal to be observed and verified. For example, a test program can include a series of instructions that use different registers, such as load and store instructions, arithmetic instructions, and control-flow instructions.",
+      "instruction_categories": "The signal decode_rfd_adr_o[4:0] can be influenced by the following categories of instructions: \n- Control-flow instructions (e.g., jump-and-link, branch)\n- Load and store instructions\n- Arithmetic and logical instructions\n- Register-register instructions\n- Instructions that use implicit registers (e.g., stack pointer, link register)"
+    },
+    "usage_metadata": {
+      "input_tokens": 790,
+      "output_tokens": 322,
+      "total_tokens": 1112
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 3239,
+      "count_pre": 3192,
+      "cycle_post": 14760,
+      "cycle_pre": 14768,
+      "test_program": "```c\nint main(void)\n{\n    /* Use arithmetic and logical operations to influence decode_rfd_adr_o[4:0].\n     * Pure C operations on local variables will cause register file address selection.\n     * This triggers the pipeline register file address selection logic.\n     */\n    volatile int a = 1;\n    volatile int b = 2;\n    volatile int c = 3;\n    volatile int d = 4;\n    volatile int e = 5;\n    volatile int f = 6;\n    volatile int g = 7;\n    volatile int h = 8;\n    volatile int i = 9;\n    volatile int j = 10;\n\n    int r1 = a + b;\n    int r2 = c - d;\n    int r3 = e ^ f;\n    int r4 = g & h;\n    int r5 = i | j;\n\n    int r6 = r1 + r2;\n    int r7 = r3 - r4;\n    int r8 = r5 ^ r6;\n    int r9 = r7 & r8;\n\n    /* Use the results to prevent optimization */\n    return r9;\n}\n```"
+    },
+    "rareness_percentage": 55
+  },
+  "imm_high[31:0]": {
+    "id": 13,
+    "is_bus": true,
+    "toggles": 5382497,
+    "steps": 16721680,
+    "tau": 0.3218873342869855,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "llama_response": {
+      "net": "imm_high[31:0]",
+      "high_level_event": "Instruction decode completes with an immediate value being extracted from the instruction.",
+      "logical_summary_reasoning": "The signal imm_high[31:0] is influenced by the decoding of an instruction, specifically when the instruction is identified as either a store operation or an instruction that requires the extraction of a 16-bit immediate value. This is indicated by the boolean relation between the signals mor1kx_decode_decode_op_mtspr_o and mor1kx_decode_decode_op_lsu_store_o. The extraction of the immediate value is crucial for the instruction execution, as it determines the operation to be performed. From an architectural perspective, this signal represents the processor's ability to decode and extract immediate values from instructions, which is essential for various operations such as arithmetic, logical, and load/store instructions.",
+      "test_stimulus_guidance": "To provoke this event, software can use instructions that require immediate values, such as addi, andi, ori, or load/store instructions with immediate offsets. For example, a C program can use arithmetic operations with constants, such as \"int x = 5 + 10;\", or use pointer arithmetic with constants, such as \"int *ptr = &array[10];\". Additionally, using instructions with varying immediate values can help to exercise the extraction of immediate values from instructions.",
+      "instruction_categories": "The types of instructions that influence this signal can be grouped into the following categories: \n- Arithmetic instructions with immediate values (e.g., addi, andi, ori)\n- Logical instructions with immediate values (e.g., andi, ori, xori)\n- Load/store instructions with immediate offsets (e.g., lw, sw, lh, sh)\n- Instructions that require the extraction of immediate values (e.g., mtspr, mtcr)"
+    },
+    "usage_metadata": {
+      "input_tokens": 850,
+      "output_tokens": 369,
+      "total_tokens": 1219
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 3677,
+      "count_pre": 3618,
+      "cycle_post": 0,
+      "cycle_pre": 0,
+      "test_program": "```c\nint main(void)\n{\n    volatile int x = 0;\n    volatile int y = 1;\n\n    /* Use an arithmetic immediate instruction to force immediate extraction in decode.\n       l.addi r3, r0, 42  (l.addi: add immediate) */\n    asm volatile(\"l.addi r3, r0, 42\");\n\n    /* Use a logical immediate instruction to force immediate extraction in decode.\n       l.andi r4, r3, 0xFF (l.andi: and immediate) */\n    asm volatile(\"l.andi r4, r3, 0xFF\");\n\n    /* Use a load instruction with immediate offset to force immediate extraction.\n       l.lwz r5, 4(r4) (l.lwz: load single word and extend with zero) */\n    asm volatile(\"l.lwz r5, 4(r4)\");\n\n    /* Use mtspr instruction with immediate to force immediate extraction.\n       l.mtspr r0, r3, 0 (l.mtspr: move to special-purpose register) */\n    asm volatile(\"l.mtspr r0, r3, 0\");\n\n    /* Use mtcr instruction with immediate to force immediate extraction.\n       l.mtspr r0, r3, 1 (simulate mtcr by writing to condition register SPR) */\n    asm volatile(\"l.mtspr r0, r3, 1\");\n\n    /* Prevent optimization */\n    return x + y;\n}\n```"
+    },
+    "rareness_percentage": 75
+  },
+  "imm_sext[31:0]": {
+    "id": 14,
+    "is_bus": true,
+    "toggles": 5381304,
+    "steps": 16721680,
+    "tau": 0.3218159897809311,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "llama_response": {
+      "net": "imm_sext[31:0]",
+      "high_level_event": "Instruction decoding with immediate value sign extension.",
+      "logical_summary_reasoning": "The signal imm_sext[31:0] is related to the decoding of instructions with immediate values. The value of imm_sext[31:0] is determined by the decode stage, where it is generated based on the instruction opcode and the immediate value embedded in the instruction. The signal is influenced by the type of instruction being decoded, such as load/store or move instructions, which require immediate values. The decode stage performs sign extension on the immediate value to ensure it is properly represented as a 32-bit value.",
+      "test_stimulus_guidance": "To provoke the high-level event of instruction decoding with immediate value sign extension, software can use instructions that require immediate values, such as load/store instructions with offsets or move instructions with immediate operands. For example, a C program can use pointer arithmetic with offsets to generate load/store instructions with immediate values, or use immediate values in arithmetic operations to generate move instructions with immediate operands.",
+      "instruction_categories": "The types of instructions that influence the imm_sext[31:0] signal can be grouped into categories such as:\n* Load/store instructions with immediate offsets (e.g., lw, sw, lh, sh)\n* Move instructions with immediate operands (e.g., addi, subi, andi)\n* Arithmetic instructions with immediate operands (e.g., add, sub, and)\n* Branch instructions with immediate offsets (e.g., beq, bne, blt)"
+    },
+    "usage_metadata": {
+      "input_tokens": 1220,
+      "output_tokens": 314,
+      "total_tokens": 1534
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 3657,
+      "count_pre": 3618,
+      "cycle_post": 461,
+      "cycle_pre": 252,
+      "test_program": "```c\nint main(void)\n{\n    volatile int x = 10;\n    volatile int y = 20;\n    volatile int z;\n\n    /* Use immediate arithmetic instructions to trigger immediate value sign extension:\n       addi, subi, andi are typical examples.\n       Pure C with constants will generate such instructions with immediate operands.\n    */\n\n    z = x + 5;      /* addi r, r, imm */\n    z = y - 3;      /* subi r, r, imm */\n    z = x & 0xFF;   /* andi r, r, imm */\n\n    /* Also use load/store with immediate offsets to trigger sign extension on immediate offsets */\n    volatile int arr[4] = {1, 2, 3, 4};\n    z = arr[1];     /* lwz r, offset(r) with offset immediate */\n    arr[2] = z;     /* stw r, offset(r) with offset immediate */\n\n    /* Branch with immediate offset: use a simple if to generate branch with immediate offset */\n    if (x == y)\n        z = 1;\n    else\n        z = 0;\n\n    return z;\n}\n```"
+    },
+    "rareness_percentage": 75
+  },
+  "imm_zext[31:0]": {
+    "id": 15,
+    "is_bus": true,
+    "toggles": 5381304,
+    "steps": 16721680,
+    "tau": 0.3218159897809311,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "llama_response": {
+      "net": "imm_zext[31:0]",
+      "high_level_event": "Instruction decode with immediate operand sign extension.",
+      "logical_summary_reasoning": "The signal imm_zext[31:0] is related to the decoding of instructions that contain immediate operands. The immediate operand is sign-extended to the full width of the register, which is 32 bits in this case. This sign extension is necessary to maintain the correct sign of the immediate value when it is used in arithmetic or logical operations. The dependency on the decode stage of the pipeline suggests that this signal is involved in determining the operation to be performed and the operands required. The fact that it is related to immediate operands implies that the signal is used to prepare the operand for use in the execution stage of the pipeline.",
+      "test_stimulus_guidance": "To provoke the high-level event described above, a test program can include instructions that use immediate operands, such as addi, and, or, and ori. These instructions should be used with both positive and negative immediate values to test the sign extension. Additionally, the test program can include a mix of instructions that use immediate operands and those that do not, to test the handling of different operand types.",
+      "instruction_categories": "The instruction categories that influence the imm_zext[31:0] signal include: \n- Immediate arithmetic instructions (e.g., addi, subi)\n- Immediate logical instructions (e.g., andi, ori)\n- Load and store instructions with immediate offsets (e.g., lwz, stw)\n- Instructions that use immediate operands for shifting or rotating (e.g., sll, srl)"
+    },
+    "usage_metadata": {
+      "input_tokens": 916,
+      "output_tokens": 327,
+      "total_tokens": 1243
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 3679,
+      "count_pre": 3618,
+      "cycle_post": 255,
+      "cycle_pre": 252,
+      "test_program": "```c\nint main(void)\n{\n    volatile int a = 5;\n    volatile int b = 10;\n    volatile int c;\n\n    /* Use immediate arithmetic instruction (l.addi) to trigger immediate operand sign extension */\n    asm volatile(\"l.addi r3, r4, 15\"); /* id=l.addi */\n\n    /* Use immediate logical instruction (l.andi) to trigger immediate operand zero extension */\n    asm volatile(\"l.andi r5, r6, 0xFF\"); /* id=l.andi */\n\n    /* Use load word with immediate offset (l.lwz) */\n    asm volatile(\"l.lwz r7, 4(r8)\"); /* id=l.lwz */\n\n    /* Use store word with immediate offset (l.sw) */\n    asm volatile(\"l.sw 8(r10), r9\"); /* id=l.sw */\n\n    /* Use shift left logical immediate (l.slli) */\n    asm volatile(\"l.slli r11, r12, 3\"); /* id=l.slli */\n\n    /* Use shift right logical immediate (l.srli) */\n    asm volatile(\"l.srli r13, r14, 2\"); /* id=l.srli */\n\n    /* Use rotate right immediate (l.rori) */\n    asm volatile(\"l.rori r17, r18, 4\"); /* id=l.rori */\n\n    /* Use rotate left immediate is not in allowlist, omit or replace with equivalent */\n    /* No l.roli in allowlist, so omit or use l.slli with negative shift if needed, here omitted */\n\n    /* Prevent optimization */\n    c = a + b;\n\n    return (int)c;\n}\n```"
+    },
+    "rareness_percentage": 75
+  },
+  "opc_alu[3:0]": {
+    "id": 16,
+    "is_bus": true,
+    "toggles": 4441652,
+    "steps": 16721680,
+    "tau": 0.2656223537347922,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "llama_response": {
+      "net": "opc_alu[3:0]",
+      "high_level_event": "Arithmetic or Logical Operation Execution.",
+      "logical_summary_reasoning": "The signal opc_alu[3:0] is related to the decoding of instructions, specifically identifying the type of arithmetic or logical operation to be performed. This signal is influenced by the instruction being fetched and decoded, and its purpose is to determine the operation that will be executed by the processor. The dependency on the instruction decoding process indicates that this signal is crucial in determining the flow of execution in the processor.",
+      "test_stimulus_guidance": "To provoke the execution of an arithmetic or logical operation, a software engineer can write a C test program that includes operations like addition, subtraction, multiplication, division, bitwise AND, OR, or XOR. For example, a simple test program could include a series of arithmetic operations, such as \"a = b + c;\" or \"d = e & f;\". The specific operation being executed can be verified by checking the values of the operands and the result.",
+      "instruction_categories": "The types of instructions that influence this signal can be grouped into categories such as:\n- Arithmetic instructions (e.g., add, sub, mul, div)\n- Logical instructions (e.g., and, or, xor)\n- Bitwise instructions (e.g., shift, rotate)\n- Comparison instructions (e.g., eq, ne, lt, gt)\nThese categories of instructions can be used to test the execution of various arithmetic and logical operations, allowing software engineers to verify the correct functioning of the processor."
+    },
+    "usage_metadata": {
+      "input_tokens": 760,
+      "output_tokens": 311,
+      "total_tokens": 1071
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 2159,
+      "count_pre": 2102,
+      "cycle_post": 434,
+      "cycle_pre": 394,
+      "test_program": "```c\nint main(void)\n{\n    volatile int a = 15;\n    volatile int b = 27;\n    volatile int c;\n\n    /* Arithmetic operations */\n    c = a + b;\n    c = a - b;\n    c = a * b;\n    c = a / (b ? b : 1);\n\n    /* Logical operations */\n    c = a & b;\n    c = a | b;\n    c = a ^ b;\n\n    /* Bitwise operations */\n    c = a << 2;\n    c = b >> 3;\n\n    /* Comparison operations */\n    int eq = (a == b);\n    int ne = (a != b);\n    int lt = (a < b);\n    int gt = (a > b);\n\n    /* Use variables to prevent optimization */\n    return c + eq + ne + lt + gt;\n}\n```"
+    },
+    "rareness_percentage": 55
+  },
+  "opc_insn[5:0]": {
+    "id": 17,
+    "is_bus": true,
+    "toggles": 4609820,
+    "steps": 16721680,
+    "tau": 0.27567923797130434,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "llama_response": {
+      "net": "opc_insn[5:0]",
+      "high_level_event": "Instruction opcode decoding triggers a pipeline stall due to operand dependency.",
+      "logical_summary_reasoning": "The signal opc_insn[5:0] represents the opcode of an instruction being decoded. This opcode is used to determine the instruction's operation and operands. In the context of in-order execution, the decoding of this opcode can trigger a pipeline stall if there is an operand dependency, such as when the instruction depends on the result of a previous instruction that has not yet completed. The decoding of the opcode is the first stage where this signal can influence the architectural state, as it determines the instruction's operation and operands.",
+      "test_stimulus_guidance": "To provoke this event, software engineers can write C test programs that include instructions with operand dependencies, such as loading a value from memory and then using that value in a subsequent instruction. For example, a test program could include a sequence of instructions like \"load A, [B]; add C, A, D\", where the add instruction depends on the result of the load instruction. By crafting such sequences, engineers can trigger pipeline stalls due to operand dependencies and test the processor's behavior in response to these events.",
+      "instruction_categories": "The types of instructions that influence this signal can be grouped into categories such as:\n* Load instructions (e.g., loading a value from memory)\n* Store instructions (e.g., storing a value to memory)\n* Arithmetic instructions (e.g., add, subtract, multiply)\n* Logical instructions (e.g., and, or, not)\n* Control-flow instructions (e.g., branch, jump)\nThese categories of instructions can trigger pipeline stalls due to operand dependencies, and understanding their behavior is crucial for optimizing processor performance."
+    },
+    "usage_metadata": {
+      "input_tokens": 758,
+      "output_tokens": 350,
+      "total_tokens": 1108
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 3515,
+      "count_pre": 3505,
+      "cycle_post": 15772,
+      "cycle_pre": 15610,
+      "test_program": "```c\nint main(void)\n{\n    volatile int a = 1;\n    volatile int b = 2;\n    volatile int c;\n\n    /* \n     * Trigger pipeline stall due to operand dependency:\n     * Load a value, then immediately use it in an arithmetic instruction.\n     * This sequence causes the instruction opcode decoding to stall waiting for the operand.\n     */\n\n    c = a + b;  /* Arithmetic instruction dependent on 'a' and 'b' */\n\n    /* Further dependent instruction to enforce stall */\n    c = c * b;\n\n    return c;\n}\n```"
+    },
+    "rareness_percentage": 65
+  },
+  "decode_adder_do_carry_o": {
+    "id": 19,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 16721680,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0
+  },
+  "decode_adder_do_sub_o": {
+    "id": 20,
+    "is_bus": false,
+    "toggles": 885392,
+    "steps": 16721680,
+    "tau": 0.05294874677663967,
+    "p_hat_1": 0.10851064389640859,
+    "p_hat_0": 0.8914893561035914,
+    "R_v_min": 0.10851064389640859,
+    "llama_response": {
+      "net": "decode_adder_do_sub_o",
+      "high_level_event": "Arithmetic operation with subtraction and potential flag setting triggers a specific decoding behavior.",
+      "logical_summary_reasoning": "The signal is influenced by the decoding of specific instructions, particularly those related to arithmetic operations with subtraction, as indicated by the opcode and ALU operation. The signal's state is also dependent on whether the instruction sets flags. This suggests that the signal plays a role in the processor's execution of instructions that involve subtraction and potentially modify the flag register.",
+      "test_stimulus_guidance": "To provoke this event, software can execute instructions that involve subtraction, such as subtracting one register from another, and also include instructions that set flags, like comparing two values. Using a variety of arithmetic operations, including those that involve subtraction, and intentionally setting flags can help trigger this decoding behavior.",
+      "instruction_categories": "The types of instructions that influence this signal include arithmetic instructions (subtraction), flag-setting instructions (compare, test), and potentially other ALU operations that involve subtraction or flag modification. These can be grouped into categories such as:\n- Arithmetic operations with subtraction (e.g., sub, cmp)\n- Flag-setting instructions (e.g., cmp, test)\n- ALU operations that involve subtraction or flag modification (e.g., sub with carry, compare and set flags)"
+    },
+    "usage_metadata": {
+      "input_tokens": 806,
+      "output_tokens": 264,
+      "total_tokens": 1070
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 804,
+      "count_pre": 803,
+      "cycle_post": 4678,
+      "cycle_pre": 4659,
+      "test_program": "```c\nint main(void)\n{\n    volatile int a = 10;\n    volatile int b = 3;\n    volatile int c;\n\n    /* Pure C subtraction with volatile to prevent optimization.\n       This triggers arithmetic subtraction and potential flag setting in the CPU. */\n    c = a - b;\n\n    /* Use c to prevent optimization away */\n    return c;\n}\n```"
+    },
+    "rareness_percentage": 25
+  },
+  "decode_except_ibus_align": {
+    "id": 21,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 16721680,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0
+  },
+  "decode_except_illegal_o": {
+    "id": 22,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 16721680,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0
+  },
+  "decode_except_syscall_o": {
+    "id": 23,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 16721680,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0
+  },
+  "decode_except_trap_o": {
+    "id": 24,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 16721680,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0
+  },
+  "decode_immediate_sel_o": {
+    "id": 25,
+    "is_bus": false,
+    "toggles": 2237772,
+    "steps": 16721680,
+    "tau": 0.13382459178742806,
+    "p_hat_1": 0.506305819696758,
+    "p_hat_0": 0.49369418030324197,
+    "R_v_min": 0.49369418030324197,
+    "llama_response": {
+      "net": "decode_immediate_sel_o",
+      "high_level_event": "The processor is selecting an immediate value for instruction execution, which may involve sign extension, zero extension, or selecting a high immediate value.",
+      "logical_summary_reasoning": "The decode_immediate_sel_o signal is asserted when the processor needs to select an immediate value for instruction execution. This selection is based on the opcode of the instruction, which determines whether sign extension, zero extension, or high immediate value selection is required. The signal is a result of a combination of conditions, including the instruction opcode and specific instruction types, which are evaluated to determine the correct immediate value selection.",
+      "test_stimulus_guidance": "To provoke the decode_immediate_sel_o signal, software can execute instructions that involve immediate values, such as load, store, and arithmetic instructions with immediate operands. Specifically, instructions that require sign extension, zero extension, or high immediate value selection, such as those with large immediate values or specific opcode patterns, can be used to test the signal. For example, executing instructions like \"load immediate\" or \"add immediate\" with varying immediate values can help trigger the signal.",
+      "instruction_categories": "The types of instructions that influence the decode_immediate_sel_o signal can be grouped into categories, including:\n* Load instructions with immediate operands (e.g., load immediate, load address)\n* Store instructions with immediate operands (e.g., store immediate, store address)\n* Arithmetic instructions with immediate operands (e.g., add immediate, subtract immediate)\n* Logical instructions with immediate operands (e.g., and immediate, or immediate)\n* Instructions with large immediate values or specific opcode patterns that require sign extension, zero extension, or high immediate value selection."
+    },
+    "usage_metadata": {
+      "input_tokens": 975,
+      "output_tokens": 339,
+      "total_tokens": 1314
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 867,
+      "count_pre": 865,
+      "cycle_post": 8143,
+      "cycle_pre": 8123,
+      "test_program": "```c\nint main(void)\n{\n    /* Use arithmetic and logical immediate operations to trigger decode_immediate_sel_o.\n     * Pure C with immediate constants will generate instructions with immediate operands,\n     * causing the processor to select immediate values with sign or zero extension.\n     */\n\n    volatile int a = 0x7FFF;       // base value\n    volatile int b;\n\n    b = a + 123;                   // add immediate\n    b = a - 456;                   // subtract immediate\n    b = a & 0xFF;                  // and immediate (zero extension)\n    b = a | 0x8000;                // or immediate (sign extension)\n    b = a ^ 0x1234;                // xor immediate (zero extension)\n    b = (int)((unsigned int)a + 0xFFFF0000); // large immediate to test sign extension\n\n    /* The above operations use immediate operands, triggering decode_immediate_sel_o */\n\n    return b;\n}\n```"
+    },
+    "rareness_percentage": 100
+  },
+  "decode_lsu_zext_o": {
+    "id": 26,
+    "is_bus": false,
+    "toggles": 2593002,
+    "steps": 16721680,
+    "tau": 0.1550682706522311,
+    "p_hat_1": 0.5743934108119176,
+    "p_hat_0": 0.42560658918808236,
+    "R_v_min": 0.42560658918808236,
+    "llama_response": {
+      "net": "decode_lsu_zext_o",
+      "high_level_event": "Instruction decode results in a load/store operation with zero extension.",
+      "logical_summary_reasoning": "The signal decode_lsu_zext_o is related to the decoding of instructions, specifically load/store operations that require zero extension. This signal is influenced by the opcode of the instruction being decoded, which determines the operation type and its associated characteristics, such as whether zero extension is required. From a micro-architectural perspective, this signal is involved in the instruction decode stage, where the processor determines the operation to be performed and its dependencies.",
+      "test_stimulus_guidance": "To provoke this event, software can use load instructions with zero extension, such as loading a byte or halfword into a register and then using the result in an operation that requires a full word. For example, in C code, this could be achieved by using a sequence of instructions like `uint32_t val = *(uint8_t*)addr;` followed by an operation that uses `val`.",
+      "instruction_categories": "Load instructions with zero extension, such as LB, LBZ, LH, LHZ, LW, and their variants, can influence this signal. Additionally, store instructions that require zero extension, such as SB, SH, and SW, may also be relevant. These instructions can be grouped into categories based on their operation type (load or store) and the size of the data being transferred (byte, halfword, word)."
+    },
+    "usage_metadata": {
+      "input_tokens": 763,
+      "output_tokens": 294,
+      "total_tokens": 1057
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 890,
+      "count_pre": 885,
+      "cycle_post": 8610,
+      "cycle_pre": 8497,
+      "test_program": "```c\nint main(void)\n{\n    volatile unsigned char uc = 0xFFu;\n    volatile unsigned short us = 0xFFFFu;\n    volatile unsigned int ui = 0xFFFFFFFFu;\n    volatile unsigned char *puc = &uc;\n    volatile unsigned short *pus = &us;\n    volatile unsigned int *pui = &ui;\n\n    /* Load with zero extension: read unsigned byte and halfword */\n    volatile unsigned int val_byte = *puc;   /* LBZ equivalent */\n    volatile unsigned int val_half = *pus;   /* LHZ equivalent */\n\n    /* Store with zero extension: write unsigned byte and halfword */\n    *puc = (unsigned char)(val_byte & 0xFFu);  /* SB equivalent */\n    *pus = (unsigned short)(val_half & 0xFFFFu); /* SH equivalent */\n\n    /* Use the values to prevent optimization */\n    return (int)(val_byte + val_half + *puc + *pus + *pui);\n}\n```"
+    },
+    "rareness_percentage": 100
+  },
+  "decode_op_add_o": {
+    "id": 27,
+    "is_bus": false,
+    "toggles": 1522472,
+    "steps": 16721680,
+    "tau": 0.09104778945656178,
+    "p_hat_1": 0.19227403727468792,
+    "p_hat_0": 0.807725962725312,
+    "R_v_min": 0.19227403727468792,
+    "llama_response": {
+      "net": "decode_op_add_o",
+      "high_level_event": "The processor encounters an arithmetic instruction that requires addition.",
+      "logical_summary_reasoning": "The signal `decode_op_add_o` is asserted when the processor's decoder encounters an instruction that involves addition, as indicated by specific opcode values. The decoder checks the opcode of the instruction to determine if it matches certain patterns that correspond to addition operations. This process is crucial in guiding the execution of the instruction, as it influences the control signals that manage the flow of data through the processor's pipeline. The assertion of `decode_op_add_o` signifies that the processor has identified an instruction that requires the execution of an addition operation, which will be performed by the arithmetic logic unit (ALU).",
+      "test_stimulus_guidance": "To provoke the `decode_op_add_o` signal, software engineers can craft test programs that include instructions involving addition, such as `ADD`, `ADDC`, or other arithmetic instructions that involve adding operands. These instructions should be encoded with the specific opcode values that trigger the assertion of `decode_op_add_o`. For example, a test program can include a sequence of addition instructions with different operands to exercise the processor's ability to execute these instructions correctly.",
+      "instruction_categories": "The types of instructions that influence the `decode_op_add_o` signal can be grouped into the following categories: \n- Arithmetic instructions: `ADD`, `ADDC`, `ADDI`, etc.\n- Logical instructions that involve addition: certain bit-manipulation instructions that use addition as part of their operation.\n- Other instructions that implicitly involve addition, such as load/store instructions with offset calculations."
+    },
+    "usage_metadata": {
+      "input_tokens": 888,
+      "output_tokens": 325,
+      "total_tokens": 1213
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 826,
+      "count_pre": 825,
+      "cycle_post": 4864,
+      "cycle_pre": 4847,
+      "test_program": "```c\nint main(void)\n{\n    int a = 5;\n    int b = 7;\n    int c = a + b;  /* Pure C addition triggers decode_op_add_o */\n    (void)c;        /* Prevent unused variable warning */\n    return 0;\n}\n```"
+    },
+    "rareness_percentage": 45
+  },
+  "decode_op_alu_o": {
+    "id": 28,
+    "is_bus": false,
+    "toggles": 1882296,
+    "steps": 16721680,
+    "tau": 0.11256620148214773,
+    "p_hat_1": 0.3409606298308497,
+    "p_hat_0": 0.6590393701691504,
+    "R_v_min": 0.3409606298308497,
+    "llama_response": {
+      "net": "decode_op_alu_o",
+      "high_level_event": "Arithmetic or logical operation is decoded and ready for execution.",
+      "logical_summary_reasoning": "The signal decode_op_alu_o is asserted when the instruction opcode is recognized as an arithmetic or logical operation. This is determined by the value of the opcode field in the instruction, which is compared against specific values that correspond to arithmetic and logical instructions. The signal is a result of the decoding process, where the instruction is analyzed and its operation is identified. From a high-level perspective, this signal indicates that the instruction has been successfully decoded and is ready to be executed by the arithmetic logic unit (ALU).",
+      "test_stimulus_guidance": "To provoke this event, a software engineer can write a test program that includes a sequence of arithmetic and logical instructions, such as addition, subtraction, AND, OR, and XOR operations. The test program can be designed to exercise different instruction patterns, including simple arithmetic operations, logical operations, and combinations of both. By executing these instructions, the decode_op_alu_o signal will be asserted, indicating that the instruction has been decoded and is ready for execution.",
+      "instruction_categories": "The instructions that influence this signal can be grouped into the following categories: \n- Arithmetic instructions (e.g., add, sub, mul, div)\n- Logical instructions (e.g., and, or, xor, not)\n- Bitwise instructions (e.g., shift, rotate)\n- Comparison instructions (e.g., equal, not equal, greater than, less than)"
+    },
+    "usage_metadata": {
+      "input_tokens": 851,
+      "output_tokens": 307,
+      "total_tokens": 1158
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 618,
+      "count_pre": 598,
+      "cycle_post": 4808,
+      "cycle_pre": 4606,
+      "test_program": "```c\nint main(void)\n{\n    volatile int a = 5;\n    volatile int b = 3;\n    volatile int c;\n\n    /* Pure C arithmetic and logical operations to trigger decode_op_alu_o */\n    c = a + b;    /* add */\n    c = a - b;    /* sub */\n    c = a * b;    /* mul */\n    c = a / b;    /* div */\n    c = a & b;    /* and */\n    c = a | b;    /* or */\n    c = a ^ b;    /* xor */\n    c = ~a;       /* not */\n    c = a << 1;   /* shift left */\n    c = a >> 1;   /* shift right */\n    c = (a == b); /* equal */\n    c = (a != b); /* not equal */\n    c = (a > b);  /* greater than */\n    c = (a < b);  /* less than */\n\n    return (int)c;\n}\n```"
+    },
+    "rareness_percentage": 75
+  },
+  "decode_op_bf_o": {
+    "id": 29,
+    "is_bus": false,
+    "toggles": 685516,
+    "steps": 16721680,
+    "tau": 0.0409956415862521,
+    "p_hat_1": 0.04467046883282653,
+    "p_hat_0": 0.9553295311671735,
+    "R_v_min": 0.04467046883282653,
+    "llama_response": {
+      "net": "decode_op_bf_o",
+      "high_level_event": "Pipeline stall on branch instruction decode.",
+      "logical_summary_reasoning": "The decode_op_bf_o signal is related to the decoding of branch instructions. It is influenced by the opcode of the instruction being decoded, specifically when the opcode matches a branch instruction. This signal is trying to achieve the identification of branch instructions in the processor, which is crucial for controlling the pipeline and ensuring correct instruction execution. The boolean relation of this signal with other root signals indicates that it is dependent on the instruction opcode, which determines the type of instruction being executed.",
+      "test_stimulus_guidance": "To provoke a pipeline stall on branch instruction decode, software can use a combination of instructions that include branch instructions, such as conditional branches or unconditional jumps, in a loop or with a complex condition that requires multiple clock cycles to resolve. Additionally, using instructions that have a high latency or depend on the result of a previous instruction can increase the likelihood of a pipeline stall.",
+      "instruction_categories": "The types of instructions that influence this signal can be grouped into categories such as: \n- Branch instructions (conditional and unconditional)\n- Instructions that depend on the result of a previous instruction\n- Instructions with high latency\n- Control-flow instructions (jumps, returns, etc.)"
+    },
+    "usage_metadata": {
+      "input_tokens": 770,
+      "output_tokens": 257,
+      "total_tokens": 1027
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 792,
+      "count_pre": 790,
+      "cycle_post": 5008,
+      "cycle_pre": 4966,
+      "test_program": "```c\nint main(void)\n{\n    /* To reliably trigger a pipeline stall on branch instruction decode,\n     * we need to issue multiple branch instructions back-to-back, forcing\n     * the decode stage to stall while resolving branches.\n     *\n     * We use l.sfeq to set the flag, then l.bnf to branch conditionally.\n     * Repeating this sequence several times will cause decode stalls.\n     */\n\n    asm volatile(\n        \"l.movhi r3, 0\\n\"        /* Initialize r3 = 0 */\n        \"l.movhi r4, 1\\n\"        /* Initialize r4 = 1 */\n\n        /* Loop of conditional branches to cause decode stalls */\n        \"l.sfeq r3, r4\\n\"        /* Set flag if r3 == r4 (false) */\n        \"l.bnf 1f\\n\"             /* Branch if flag not set (true) */\n        \"l.nop 0\\n\"\n        \"1:\\n\"\n\n        \"l.sfeq r3, r3\\n\"        /* Set flag if r3 == r3 (true) */\n        \"l.bf 2f\\n\"              /* Branch if flag set (true) */\n        \"l.nop 0\\n\"\n        \"2:\\n\"\n\n        \"l.sfeq r4, r4\\n\"        /* Set flag if r4 == r4 (true) */\n        \"l.bf 3f\\n\"              /* Branch if flag set (true) */\n        \"l.nop 0\\n\"\n        \"3:\\n\"\n\n        \"l.sfeq r3, r4\\n\"        /* Set flag if r3 == r4 (false) */\n        \"l.bnf 4f\\n\"             /* Branch if flag not set (true) */\n        \"l.nop 0\\n\"\n        \"4:\\n\"\n        :\n        :\n        : \"r3\", \"r4\"\n    );\n\n    return 0;\n}\n```"
+    },
+    "rareness_percentage": 15
+  },
+  "decode_op_bnf_o": {
+    "id": 30,
+    "is_bus": false,
+    "toggles": 125070,
+    "steps": 16721680,
+    "tau": 0.0074795116280182376,
+    "p_hat_1": 0.008088413998197312,
+    "p_hat_0": 0.9919115860018027,
+    "R_v_min": 0.008088413998197312,
+    "llama_response": {
+      "net": "decode_op_bnf_o",
+      "high_level_event": "Pipeline stall on branch instruction decode.",
+      "logical_summary_reasoning": "The signal decode_op_bnf_o is related to the decoding of branch instructions. It is influenced by the opcode of the instruction being decoded, specifically when the opcode matches a branch instruction. This signal is trying to achieve the identification of branch instructions in the processor, which is crucial for controlling the flow of instruction execution. The boolean relation of the root signals indicates that the signal is asserted when the opcode matches a specific pattern, which corresponds to a branch instruction.",
+      "test_stimulus_guidance": "To provoke a pipeline stall on branch instruction decode, software can execute a sequence of instructions that includes a branch instruction, such as a jump or a conditional branch. The branch instruction should be placed after a series of instructions that do not depend on the branch, to ensure that the pipeline is filled with instructions that need to be flushed when the branch is taken. Additionally, the branch instruction should have a target address that is not immediately after the branch instruction, to maximize the number of instructions that need to be flushed.",
+      "instruction_categories": "The types of instructions that influence this signal can be grouped into the following categories: \n- Branch instructions (e.g., jump, conditional branch)\n- Instructions that do not affect the pipeline stall on branch instruction decode (e.g., arithmetic, load/store instructions)\n- Instructions that depend on the branch instruction (e.g., instructions that are skipped when the branch is taken)"
+    },
+    "usage_metadata": {
+      "input_tokens": 770,
+      "output_tokens": 302,
+      "total_tokens": 1072
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 11,
+      "count_pre": 7,
+      "cycle_post": 35,
+      "cycle_pre": 47,
+      "test_program": "```c\nint main(void)\n{\n    /* To reliably trigger a pipeline stall on branch instruction decode (decode_op_bf_o),\n     * we must issue multiple branch instructions back-to-back, especially conditional branches\n     * that depend on flag status set by previous instructions.\n     *\n     * The root cause of the stall is the decode stage encountering consecutive branch instructions,\n     * which require the pipeline to wait for branch resolution and flag evaluation.\n     *\n     * This test uses explicit OpenRISC branch instructions (l.bf, l.bnf) combined with flag-setting\n     * instructions (l.sfeq) in a tight loop to cause repeated decode stalls.\n     */\n\n    asm volatile(\n        \"l.movhi r3, 0\\n\"        /* r3 = 0 */\n        \"l.movhi r4, 1\\n\"        /* r4 = 1 */\n\n        \"loop:\\n\"\n        \"l.sfeq r3, r4\\n\"        /* Set flag if r3 == r4 (false) */\n        \"l.bnf skip1\\n\"          /* Branch if flag not set (true) */\n        \"l.nop 0\\n\"\n        \"skip1:\\n\"\n\n        \"l.sfeq r3, r3\\n\"        /* Set flag if r3 == r3 (true) */\n        \"l.bf skip2\\n\"           /* Branch if flag set (true) */\n        \"l.nop 0\\n\"\n        \"skip2:\\n\"\n\n        \"l.sfeq r4, r4\\n\"        /* Set flag if r4 == r4 (true) */\n        \"l.bf skip3\\n\"           /* Branch if flag set (true) */\n        \"l.nop 0\\n\"\n        \"skip3:\\n\"\n\n        \"l.sfeq r3, r4\\n\"        /* Set flag if r3 == r4 (false) */\n        \"l.bnf skip4\\n\"          /* Branch if flag not set (true) */\n        \"l.nop 0\\n\"\n        \"skip4:\\n\"\n\n        \"l.addi r3, r3, 1\\n\"     /* Increment r3 */\n\n        /* Replace invalid l.sflts with valid flag set instruction:\n         * Use l.sfltsi (Set Flag if Less Than Immediate Signed) with immediate 2\n         * to check if r3 < 2, setting the flag accordingly.\n         */\n        \"l.sfltsi r3, 2\\n\"       /* Set flag if r3 < 2 (signed) */\n\n        \"l.bf loop\\n\"            /* Branch if flag set (loop again) */\n        \"l.nop 0\\n\"\n        :\n        :\n        : \"r3\", \"r4\"\n    );\n\n    return 0;\n}\n```"
+    },
+    "rareness_percentage": 5
+  },
+  "decode_op_branch_o": {
+    "id": 31,
+    "is_bus": false,
+    "toggles": 1098696,
+    "steps": 16721680,
+    "tau": 0.06570488132771349,
+    "p_hat_1": 0.08128194652025728,
+    "p_hat_0": 0.9187180534797428,
+    "R_v_min": 0.08128194652025728,
+    "llama_response": {
+      "net": "decode_op_branch_o",
+      "high_level_event": "The processor encounters a branch instruction that requires updating the program counter.",
+      "logical_summary_reasoning": "The decode_op_branch_o signal is asserted when the processor decodes an instruction that is a branch, such as a jump or a branch instruction. This signal is a result of the processor's decode stage identifying an instruction that requires altering the program counter. The processor's decode stage checks the opcode of the instruction to determine if it is a branch instruction, and if so, asserts the decode_op_branch_o signal. This signal is a crucial part of the processor's control flow, as it determines when the processor should update the program counter to point to a new location in memory.",
+      "test_stimulus_guidance": "To provoke the decode_op_branch_o signal, a software engineer can write a test program that includes a mix of branch instructions, such as jumps, conditional branches, and function calls. The test program can include a variety of branch instructions with different opcodes to ensure that the decode_op_branch_o signal is asserted correctly. For example, the test program can include a loop that iterates a certain number of times, with a branch instruction at the end of the loop that jumps back to the beginning of the loop. The test program can also include conditional branches that depend on the values of registers or memory locations.",
+      "instruction_categories": "The instructions that influence the decode_op_branch_o signal can be grouped into the following categories: \n- Jump instructions: These instructions update the program counter to point to a new location in memory.\n- Conditional branch instructions: These instructions update the program counter to point to a new location in memory if a certain condition is met.\n- Function call instructions: These instructions update the program counter to point to a new location in memory and save the current program counter on the stack.\n- Return instructions: These instructions update the program counter to point to the location saved on the stack when a function call instruction was executed."
+    },
+    "usage_metadata": {
+      "input_tokens": 793,
+      "output_tokens": 396,
+      "total_tokens": 1189
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 856,
+      "count_pre": 842,
+      "cycle_post": 5400,
+      "cycle_pre": 5370,
+      "test_program": "```c\nint main(void)\n{\n    volatile int i = 0;\n    volatile int limit = 10;\n\n    // Loop with a conditional branch at the end to trigger decode_op_branch_o\n    while (i < limit)\n    {\n        i++;\n    }\n\n    // Function call and return to trigger decode_op_branch_o\n    void callee(void)\n    {\n        // empty function\n    }\n\n    callee();\n\n    return 0;\n}\n```"
+    },
+    "rareness_percentage": 25
+  },
+  "decode_op_brcond_o": {
+    "id": 32,
+    "is_bus": false,
+    "toggles": 810586,
+    "steps": 16721680,
+    "tau": 0.04847515321427034,
+    "p_hat_1": 0.05275888283102384,
+    "p_hat_0": 0.9472411171689762,
+    "R_v_min": 0.05275888283102384,
+    "llama_response": {
+      "net": "decode_op_brcond_o",
+      "high_level_event": "Pipeline stall on conditional branch instruction decoding.",
+      "logical_summary_reasoning": "The signal decode_op_brcond_o is related to the detection of conditional branch instructions. It is triggered when the decoder identifies an opcode that matches a branch instruction with a condition, such as a branch if equal or not equal. This signal is essential for the processor to determine the correct execution path based on the condition. The dependency chase reveals that this signal is directly gated by the opcode of the instruction being decoded, specifically when the opcode matches a conditional branch pattern. From a micro-architectural role perspective, this signal is trying to achieve correct instruction execution by identifying conditional branches, which requires the processor to evaluate the condition and potentially stall the pipeline if the condition is not met.",
+      "test_stimulus_guidance": "To provoke this event, software can use C code that includes conditional branch instructions, such as if-else statements or loops with conditional termination. For example, a simple C code snippet like \"if (a == b) { c = d; }\" can trigger this event. The key is to use instructions that require the processor to evaluate a condition and potentially stall the pipeline.",
+      "instruction_categories": "The types of instructions that influence this signal can be grouped into the following categories: conditional branch instructions (e.g., beq, bne, blt), unconditional branch instructions (e.g., jmp), and instructions that affect the condition flags (e.g., cmp, sub). These instructions can be used in various combinations to test the decode_op_brcond_o signal and observe its effect on the pipeline."
+    },
+    "usage_metadata": {
+      "input_tokens": 782,
+      "output_tokens": 329,
+      "total_tokens": 1111
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 821,
+      "count_pre": 797,
+      "cycle_post": 5071,
+      "cycle_pre": 5013,
+      "test_program": "```c\nint main(void)\n{\n    volatile int a = 0;\n    volatile int b = 1;\n    volatile int c = 0;\n\n    // Use conditional branch instructions to trigger decode_op_brcond_o pipeline stall.\n    // Pure C with volatile and if statements will generate conditional branches.\n    if (a == b) {\n        c = 1;\n    } else {\n        c = 2;\n    }\n\n    if (a != b) {\n        c = 3;\n    } else {\n        c = 4;\n    }\n\n    if (a < b) {\n        c = 5;\n    } else {\n        c = 6;\n    }\n\n    // Use a loop with conditional branch to further ensure decode_op_brcond_o triggers.\n    for (int i = 0; i < 10; i++) {\n        if (i == 5) {\n            c = 7;\n        }\n    }\n\n    return c;\n}\n```"
+    },
+    "rareness_percentage": 15
+  },
+  "decode_op_div_o": {
+    "id": 33,
+    "is_bus": false,
+    "toggles": 3314,
+    "steps": 16721680,
+    "tau": 0.00019818582821821732,
+    "p_hat_1": 0.0002602606816916179,
+    "p_hat_0": 0.9997397393183084,
+    "R_v_min": 0.0002602606816916179,
+    "llama_response": {
+      "net": "decode_op_div_o",
+      "high_level_event": "Pipeline encounters a division instruction.",
+      "logical_summary_reasoning": "The signal `decode_op_div_o` is asserted when the decoder identifies a division operation, which can be either signed or unsigned. This occurs when the opcode and ALU operation signals match specific values, indicating a division instruction. From a micro-architectural perspective, this signal is trying to achieve the identification of a division operation, which requires special handling in the pipeline. At the architectural level, this translates to the pipeline encountering a division instruction, which may involve additional processing steps or stalls.",
+      "test_stimulus_guidance": "To provoke this event, software engineers can write C test programs that include division operations, such as `a = b / c;` or `a = b % c;`. Using different types of division, such as integer or floating-point, and varying the operands can help exercise different aspects of the division instruction handling.",
+      "instruction_categories": "The types of instructions that influence this signal can be grouped into the following categories: \n- Arithmetic instructions: division (integer and floating-point), modulus\n- Instruction types: R-type (register-register), I-type (register-immediate)\n- Operation types: signed and unsigned division, integer and floating-point division."
+    },
+    "usage_metadata": {
+      "input_tokens": 802,
+      "output_tokens": 258,
+      "total_tokens": 1060
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 1,
+      "count_pre": 0,
+      "cycle_post": 85,
+      "cycle_pre": 0,
+      "test_program": "```c\nint main(void)\n{\n    volatile int a = 100;\n    volatile int b = 3;\n    volatile int c;\n\n    /* Pure C integer division triggers decode_op_div_o event */\n    c = a / b;\n\n    /* Avoid optimization away */\n    return c;\n}\n```"
+    },
+    "rareness_percentage": 5
+  },
+  "decode_op_div_signed_o": {
+    "id": 34,
+    "is_bus": false,
+    "toggles": 394,
+    "steps": 16721680,
+    "tau": 2.356222580506265e-05,
+    "p_hat_1": 6.72180620913094e-05,
+    "p_hat_0": 0.9999327819379087,
+    "R_v_min": 6.72180620913094e-05,
+    "llama_response": {
+      "net": "decode_op_div_signed_o",
+      "high_level_event": "The processor encounters a signed division operation.",
+      "logical_summary_reasoning": "This signal is triggered when the processor's decoder identifies an instruction as a signed division operation. The decoder checks the opcode and the ALU operation code to determine if the instruction is a signed division. This event occurs during the decode stage of the pipeline, where the instruction is analyzed and prepared for execution. The signed division operation requires specific handling, such as setting up the operands and selecting the correct execution unit, which can influence the architectural state.",
+      "test_stimulus_guidance": "To provoke this event, a software engineer can write a C test program that includes a signed division operation, such as `int result = -10 / 2;`. The test program should be compiled to target the specific ISA and executed on the processor. The programmer can also experiment with different signed division operations, such as dividing by zero or using different operand sizes, to test the processor's behavior.",
+      "instruction_categories": "The types of instructions that influence this signal include arithmetic operations, specifically division instructions, which can be grouped into categories such as:\n* Signed division instructions (e.g., `idiv`, `div`)\n* Unsigned division instructions (e.g., `udiv`)\n* Other arithmetic instructions that may compete for resources or affect the pipeline (e.g., `add`, `sub`, `mul`)"
+    },
+    "usage_metadata": {
+      "input_tokens": 792,
+      "output_tokens": 282,
+      "total_tokens": 1074
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 1,
+      "count_pre": 0,
+      "cycle_post": 83,
+      "cycle_pre": 0,
+      "test_program": "```c\nint main(void)\n{\n    volatile int a = -123456;\n    volatile int b = 789;\n    volatile int c;\n\n    /* Signed division to trigger decode_op_div_signed_o */\n    c = a / b;\n\n    /* Avoid optimization away */\n    return c;\n}\n```"
+    },
+    "rareness_percentage": 5
+  },
+  "decode_op_div_unsigned_o": {
+    "id": 35,
+    "is_bus": false,
+    "toggles": 2920,
+    "steps": 16721680,
+    "tau": 0.00017462360241315465,
+    "p_hat_1": 0.0001930426196003085,
+    "p_hat_0": 0.9998069573803997,
+    "R_v_min": 0.0001930426196003085,
+    "llama_response": {
+      "net": "decode_op_div_unsigned_o",
+      "high_level_event": "Pipeline encounters an unsigned division operation.",
+      "logical_summary_reasoning": "The signal is triggered when the processor decodes an instruction as an unsigned division operation. This occurs when the instruction's opcode matches the pattern for unsigned division and the ALU operation code also indicates a division operation. From a micro-architectural role perspective, this signal is crucial for guiding the execution of the instruction, specifically for invoking the division unit. At the architectural level, this translates to the processor executing an unsigned division operation, which can lead to specific behaviors such as stalls or exceptions if not handled properly.",
+      "test_stimulus_guidance": "To provoke this event, software engineers can craft C test programs that include unsigned division operations, such as dividing two unsigned integers. For example, a simple C program with a loop that performs unsigned divisions can trigger this event. Additionally, engineers can use compiler flags or optimization options to ensure that the division operation is not optimized away or replaced with a different instruction.",
+      "instruction_categories": "The types of instructions that influence this signal can be grouped into categories such as arithmetic operations, specifically division instructions (e.g., unsigned division, signed division), and possibly other instructions that may implicitly perform division, such as modulo or remainder operations. These instructions can further be categorized based on their operands, such as register-register, register-immediate, or load-store operations."
+    },
+    "usage_metadata": {
+      "input_tokens": 792,
+      "output_tokens": 282,
+      "total_tokens": 1074
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 1,
+      "count_pre": 0,
+      "cycle_post": 85,
+      "cycle_pre": 0,
+      "test_program": "```c\nint main(void)\n{\n    unsigned int a = 100;\n    unsigned int b = 3;\n    unsigned int c;\n\n    /* Pure C unsigned division triggers decode_op_div_unsigned_o event */\n    c = a / b;\n\n    /* Use c to prevent optimization */\n    return (int)c;\n}\n```"
+    },
+    "rareness_percentage": 5
+  },
+  "decode_op_ext_o": {
+    "id": 36,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 16721680,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0
+  },
+  "decode_op_ffl1_o": {
+    "id": 37,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 16721680,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0
+  },
+  "decode_op_jal_o": {
+    "id": 38,
+    "is_bus": false,
+    "toggles": 113316,
+    "steps": 16721680,
+    "tau": 0.006776591825701723,
+    "p_hat_1": 0.01323633679263156,
+    "p_hat_0": 0.9867636632073684,
+    "R_v_min": 0.01323633679263156,
+    "llama_response": {
+      "net": "decode_op_jal_o",
+      "high_level_event": "Instruction decode indicates a jump-and-link operation.",
+      "logical_summary_reasoning": "The decode_op_jal_o signal is triggered when the instruction opcode is recognized as a jump-and-link operation. This occurs when the opcode matches specific patterns, indicating a control flow change. The signal's purpose is to initiate the processing of a jump-and-link instruction, which involves updating the program counter and storing the return address. This is a critical step in executing control flow instructions, allowing the processor to redirect the execution sequence.",
+      "test_stimulus_guidance": "To provoke this event, a software engineer can write a C test program that includes a function call or a jump instruction, such as a recursive function or a loop with a conditional jump. The program should be designed to exercise the jump-and-link instruction, causing the processor to update the program counter and store the return address. For example, a simple recursive function like `void foo() { foo(); }` or a loop with a conditional jump like `while (1) { if (cond) jump(); }` can be used to trigger this event.",
+      "instruction_categories": "The instructions that influence this signal can be grouped into the following categories: \n- Control flow instructions (e.g., jumps, branches, function calls)\n- Instructions that update the program counter (e.g., return from interrupt, return from exception)\n- Instructions that store the return address (e.g., jump-and-link, call)"
+    },
+    "usage_metadata": {
+      "input_tokens": 795,
+      "output_tokens": 299,
+      "total_tokens": 1094
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 19,
+      "count_pre": 19,
+      "cycle_post": 123,
+      "cycle_pre": 117,
+      "test_program": "```c\nint main(void)\n{\n    /* Use inline assembly to trigger decode_op_jal_o by executing a jump-and-link instruction */\n    asm volatile(\".long 0x0c000008\"); /* l.jal r3,8 encoding */\n    return 0;\n}\n```"
+    },
+    "rareness_percentage": 5
+  },
+  "decode_op_jbr_o": {
+    "id": 39,
+    "is_bus": false,
+    "toggles": 977696,
+    "steps": 16721680,
+    "tau": 0.05846876629620947,
+    "p_hat_1": 0.06895855540012209,
+    "p_hat_0": 0.9310414445998779,
+    "R_v_min": 0.06895855540012209,
+    "llama_response": {
+      "net": "decode_op_jbr_o",
+      "high_level_event": "Pipeline stall on control flow instruction hazard.",
+      "logical_summary_reasoning": "The signal `decode_op_jbr_o` is related to the decoding of jump and branch instructions. At a high level, this signal is trying to achieve the identification of control flow instructions, which can affect the pipeline's execution flow. The dependency on the instruction opcode (`opc_insn`) indicates that the signal is influenced by the type of instruction being decoded. The boolean relation suggests that the signal is asserted when a specific opcode is detected, indicating a control flow instruction. From a micro-architectural perspective, this signal plays a role in managing the pipeline's execution, potentially causing stalls or flushes when a control flow instruction is encountered.",
+      "test_stimulus_guidance": "To provoke a pipeline stall on control flow instruction hazard, software can use a sequence of instructions that includes a jump or branch instruction, followed by instructions that depend on the outcome of the branch. For example, a C code snippet that uses a conditional statement with a jump instruction can be used to test this scenario. The test stimulus can also include a mix of arithmetic and load/store instructions to increase the likelihood of a pipeline stall.",
+      "instruction_categories": "The instruction categories that influence this signal include control flow instructions (jumps, branches, returns), which can be grouped into unconditional and conditional categories. Additionally, instructions that affect the condition codes or flags, such as arithmetic and comparison instructions, can also influence the signal indirectly by affecting the outcome of conditional branches."
+    },
+    "usage_metadata": {
+      "input_tokens": 769,
+      "output_tokens": 310,
+      "total_tokens": 1079
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 825,
+      "count_pre": 822,
+      "cycle_post": 5267,
+      "cycle_pre": 5180,
+      "test_program": "```c\nint main(void)\n{\n    volatile int x = 0;\n    volatile int y = 1;\n\n    /* Trigger pipeline stall on control flow instruction hazard by:\n     * - Executing a conditional branch depending on a variable\n     * - Modifying the variable before the branch to create a control hazard\n     * This forces the pipeline to stall waiting for the branch outcome.\n     */\n\n    if (y) {\n        x = 42;\n    } else {\n        x = 24;\n    }\n\n    /* Change y to cause branch direction change and hazard */\n    y = 0;\n\n    if (y) {\n        x = 1;\n    } else {\n        x = 2;\n    }\n\n    return x;\n}\n```"
+    },
+    "rareness_percentage": 15
+  },
+  "decode_op_jr_o": {
+    "id": 40,
+    "is_bus": false,
+    "toggles": 121000,
+    "steps": 16721680,
+    "tau": 0.007236115031504012,
+    "p_hat_1": 0.012323391120135183,
+    "p_hat_0": 0.9876766088798649,
+    "R_v_min": 0.012323391120135183,
+    "llama_response": {
+      "net": "decode_op_jr_o",
+      "high_level_event": "Pipeline diversion due to jump or return instruction.",
+      "logical_summary_reasoning": "The decode_op_jr_o signal is triggered when the decoded instruction is either a jump or return instruction, as indicated by specific opcode values. This signal's purpose is to divert the pipeline to handle the control flow change, which is a micro-architectural role aimed at managing instruction execution. From an architectural perspective, this signal is associated with the diversion of the pipeline due to a jump or return instruction, which can cause a change in the program counter and potentially lead to a pipeline stall.",
+      "test_stimulus_guidance": "To provoke this event, software engineers can write C test programs that include jump or return instructions, such as function calls, loops, or conditional statements. For example, a simple loop that calls a function repeatedly can trigger this event. Additionally, using compiler directives or inline assembly to insert specific jump or return instructions can help to reliably provoke this event.",
+      "instruction_categories": "Control flow instructions, including jumps (e.g., jump to a label, jump to a register), returns (e.g., return from a function), and calls (e.g., function calls), can influence this signal and can be grouped into categories such as:\n- Unconditional jumps\n- Conditional jumps\n- Function calls\n- Returns\n- Indirect jumps\nThese instruction categories can be used to craft test programs that exercise the decode_op_jr_o signal and verify its behavior."
+    },
+    "usage_metadata": {
+      "input_tokens": 795,
+      "output_tokens": 302,
+      "total_tokens": 1097
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 25,
+      "count_pre": 20,
+      "cycle_post": 171,
+      "cycle_pre": 190,
+      "test_program": "```c\nint foo(int x)\n{\n    if (x > 0)\n        return x - 1;\n    else\n        return 0;\n}\n\nint main(void)\n{\n    int sum = 0;\n    for (int i = 5; i > 0; i = foo(i))\n    {\n        sum += i;\n    }\n    return sum;\n}\n```"
+    },
+    "rareness_percentage": 5
+  },
+  "decode_op_lsu_atomic_o": {
+    "id": 41,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 16721680,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0
+  },
+  "decode_op_lsu_load_o": {
+    "id": 42,
+    "is_bus": false,
+    "toggles": 1649990,
+    "steps": 16721680,
+    "tau": 0.09867369785810995,
+    "p_hat_1": 0.15187048012354729,
+    "p_hat_0": 0.8481295198764527,
+    "R_v_min": 0.15187048012354729,
+    "llama_response": {
+      "net": "decode_op_lsu_load_o",
+      "high_level_event": "Pipeline stall on load instruction dependency.",
+      "logical_summary_reasoning": "The signal `decode_op_lsu_load_o` is related to the decoding of load instructions. It is asserted when the instruction is a load operation and certain conditions are met, such as the instruction not being a store or an atomic operation. The signal is also influenced by the presence of atomic features. This suggests that the signal is trying to manage the execution of load instructions, potentially handling dependencies or hazards related to these instructions. From a micro-architectural perspective, this signal is involved in the decode stage, where the instruction is decoded and its dependencies are checked.",
+      "test_stimulus_guidance": "To provoke a pipeline stall on load instruction dependency, software can use a sequence of instructions that includes a load operation followed by an instruction that depends on the result of the load. This can be achieved by using a load instruction to fetch data from memory, and then using the loaded data in a subsequent arithmetic or logical operation. The load instruction can be a simple load, such as `lw` or `ld`, and the dependent instruction can be an arithmetic operation, such as `add` or `mul`.",
+      "instruction_categories": "The types of instructions that influence the `decode_op_lsu_load_o` signal can be grouped into the following categories: \n- Load instructions (e.g., `lw`, `ld`, `lb`, etc.)\n- Store instructions (e.g., `sw`, `sd`, `sb`, etc.)\n- Atomic instructions (e.g., `atomic_add`, `atomic_load`, etc.)\n- Arithmetic and logical instructions (e.g., `add`, `sub`, `and`, `or`, etc.) that depend on the result of a load instruction."
+    },
+    "usage_metadata": {
+      "input_tokens": 854,
+      "output_tokens": 362,
+      "total_tokens": 1216
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 5154,
+      "count_pre": 32,
+      "cycle_post": 17736,
+      "cycle_pre": 386,
+      "test_program": "```c\n#include <stdint.h>\n\nvolatile uint32_t mem[8] = {0x12345678u, 0x9ABCDEF0u, 0x0u, 0xFFFFFFFFu,\n                            0x13579BDFu, 0x2468ACE0u, 0xDEADBEEFu, 0xCAFEBABEu};\n\nint main(void)\n{\n    uint32_t acc = 0;\n\n    /* \n     * Trigger pipeline stall on load instruction dependency:\n     * (1) Load from memory (lwz)\n     * (2) Use loaded value immediately in arithmetic (add)\n     * This creates a load-use hazard causing decode_op_lsu_load_o to be asserted.\n     */\n    for (int i = 0; i < 1024; ++i)\n    {\n        uint32_t val = mem[i & 7];  /* load instruction */\n        acc += val;                 /* dependent arithmetic instruction */\n    }\n\n    /* Prevent optimization */\n    return (int)acc;\n}\n```"
+    },
+    "rareness_percentage": 35
+  },
+  "decode_op_lsu_store_o": {
+    "id": 43,
+    "is_bus": false,
+    "toggles": 911708,
+    "steps": 16721680,
+    "tau": 0.05452251209208644,
+    "p_hat_1": 0.11718021903998255,
+    "p_hat_0": 0.8828197809600175,
+    "R_v_min": 0.11718021903998255,
+    "llama_response": {
+      "net": "decode_op_lsu_store_o",
+      "high_level_event": "The processor encounters a load-store unit store operation.",
+      "logical_summary_reasoning": "The signal decode_op_lsu_store_o is raised when the processor's decoder identifies an instruction as a load-store unit store operation. This occurs when the instruction opcode matches specific values, indicating a store operation, or when an atomic operation is detected and the FEATURE_ATOMIC flag is enabled. The decoder's role is to translate the instruction into a set of signals that control the processor's execution, including identifying the type of operation to be performed. In this case, the signal indicates that the operation is a store operation, which will be handled by the load-store unit.",
+      "test_stimulus_guidance": "To provoke this event, software can use store instructions, such as storing a register value to memory, or use atomic operations that involve storing data. For example, in C code, using the assignment operator to store a value in a global variable, or using atomic functions like atomic_store() can trigger this event.",
+      "instruction_categories": "The types of instructions that influence this signal can be grouped into categories such as: \n- Store instructions (e.g. storing a register value to memory)\n- Atomic store operations (e.g. using atomic functions like atomic_store())\n- Load-store unit operations (e.g. load-linked, store-conditional instructions)"
+    },
+    "usage_metadata": {
+      "input_tokens": 871,
+      "output_tokens": 276,
+      "total_tokens": 1147
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 288,
+      "count_pre": 285,
+      "cycle_post": 2068,
+      "cycle_pre": 2011,
+      "test_program": "```c\nint main(void)\n{\n    volatile int x = 42;\n    volatile int *p = &x;\n\n    /* Store operation to trigger decode_op_lsu_store_o */\n    *p = 100;\n\n    return 0;\n}\n```"
+    },
+    "rareness_percentage": 25
+  },
+  "decode_op_mfspr_o": {
+    "id": 44,
+    "is_bus": false,
+    "toggles": 904,
+    "steps": 16721680,
+    "tau": 5.406155362379857e-05,
+    "p_hat_1": 9.520565378057346e-05,
+    "p_hat_0": 0.9999047943462194,
+    "R_v_min": 9.520565378057346e-05,
+    "llama_response": {
+      "net": "decode_op_mfspr_o",
+      "high_level_event": "Pipeline stall on register file access hazard due to MFSPR instruction execution.",
+      "logical_summary_reasoning": "The signal decode_op_mfspr_o is related to the decoding of the MFSPR (Move From Special Purpose Register) instruction. This instruction is used to transfer the value from a special purpose register to a general-purpose register. The signal is dependent on the opcode of the instruction, which is decoded in the first stage of the pipeline. The MFSPR instruction can cause a pipeline stall if the special purpose register being accessed is not yet available, due to a previous instruction still using it. This is an example of a register file access hazard, where the pipeline is stalled to ensure that the instruction is executed correctly.",
+      "test_stimulus_guidance": "To provoke this event, a test program can be written to execute a sequence of instructions where an MFSPR instruction is dependent on the result of a previous instruction that has not yet completed. For example, a program can execute a load instruction to load a value into a special purpose register, followed by an MFSPR instruction to transfer that value to a general-purpose register. If the load instruction has not yet completed when the MFSPR instruction is executed, the pipeline will stall until the load instruction completes.",
+      "instruction_categories": "The types of instructions that influence this signal are: \n- Load instructions that access special purpose registers\n- MFSPR instructions that transfer values from special purpose registers to general-purpose registers\n- Instructions that use special purpose registers as operands, such as arithmetic instructions or control flow instructions."
+    },
+    "usage_metadata": {
+      "input_tokens": 772,
+      "output_tokens": 326,
+      "total_tokens": 1098
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 9,
+      "count_pre": 8,
+      "cycle_post": 59,
+      "cycle_pre": 58,
+      "test_program": "```c\nint main(void)\n{\n    /* Correct MFSPR usage requires specifying the SPR number as an immediate, not a register.\n     * According to the OR1K ISA, the syntax is:\n     *   l.mfspr rD, rA, K\n     * where rD = destination register,\n     *       rA = base register (usually r0 for zero),\n     *       K  = SPR number immediate.\n     *\n     * We'll read from SPR number 0 (typically the SPR for the processor version or similar).\n     * This triggers the pipeline stall event.\n     */\n\n    asm volatile(\"l.mfspr r3, r0, 0\");\n\n    return 0;\n}\n```"
+    },
+    "rareness_percentage": 5
+  },
+  "decode_op_movhi_o": {
+    "id": 45,
+    "is_bus": false,
+    "toggles": 560118,
+    "steps": 16721680,
+    "tau": 0.033496514704264166,
+    "p_hat_1": 0.03995001463966334,
+    "p_hat_0": 0.9600499853603367,
+    "R_v_min": 0.03995001463966334,
+    "llama_response": {
+      "net": "decode_op_movhi_o",
+      "high_level_event": "Pipeline stall on instruction decode due to operand dependency on a high immediates value.",
+      "logical_summary_reasoning": "The decode_op_movhi_o signal is triggered when the instruction opcode corresponds to a specific operation that involves moving a high immediate value. This signal is dependent on the opcode being decoded, which is derived from the instruction bits. The purpose of this signal is to indicate that the instruction requires special handling due to its operand, which may cause a stall in the pipeline. From a micro-architectural perspective, this signal is trying to achieve correct instruction execution by identifying potential operand dependencies. At the architectural level, this translates to a pipeline stall event due to instruction decoding.",
+      "test_stimulus_guidance": "To provoke this event, software can use instructions that involve moving high immediate values, such as load immediate or move instructions with large constants. For example, in C code, using a statement like \"int x = 0xFFFF;\" or \"int y = 0x12345678;\" may trigger this event, depending on the instruction set architecture and the compiler's instruction generation.",
+      "instruction_categories": "The types of instructions that influence this signal can be grouped into categories such as: \n- Immediate load instructions (e.g., loading a large constant into a register)\n- Move instructions with high immediate values\n- Instructions that involve operand dependencies on high immediate values."
+    },
+    "usage_metadata": {
+      "input_tokens": 770,
+      "output_tokens": 285,
+      "total_tokens": 1055
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 67,
+      "count_pre": 66,
+      "cycle_post": 707,
+      "cycle_pre": 724,
+      "test_program": "```c\nint main(void)\n{\n    /* Use inline assembly with correct OR1K mnemonics from allowlist:\n     * The correct mnemonic is l.movhi for move high immediate.\n     * The add instruction is l.add.\n     * Use these to trigger the decode_op_movhi_o event.\n     */\n\n    asm volatile(\n        \"l.movhi r3, 0x1234\\n\"   /* id=decode_op_movhi_o */\n        \"l.add r4, r3, r3\\n\"     /* dependent instruction to cause decode stall */\n    );\n\n    return 0;\n}\n```"
+    },
+    "rareness_percentage": 15
+  },
+  "decode_op_msync_o": {
+    "id": 46,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 16721680,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0
+  },
+  "decode_op_mtspr_o": {
+    "id": 47,
+    "is_bus": false,
+    "toggles": 17256,
+    "steps": 16721680,
+    "tau": 0.0010319537271374646,
+    "p_hat_1": 0.003043351583475743,
+    "p_hat_0": 0.9969566484165242,
+    "R_v_min": 0.003043351583475743,
+    "llama_response": {
+      "net": "decode_op_mtspr_o",
+      "high_level_event": "The processor encounters an instruction that requires writing to a special-purpose register.",
+      "logical_summary_reasoning": "The signal decode_op_mtspr_o is related to the decoding of an instruction that involves writing to a special-purpose register. This instruction is identified by a specific opcode, which is determined by the bits 31:26 of the instruction. The signal is triggered when the opcode matches a specific pattern, indicating that the instruction is a special-purpose register write operation. The purpose of this signal is to initiate the processing of such an instruction, which involves updating the special-purpose register with the specified value.",
+      "test_stimulus_guidance": "To provoke this event, a software engineer can write a test program that includes instructions that write to special-purpose registers, such as the machine status register or the exception register. For example, the test program can include a sequence of instructions that modify the special-purpose registers, and then verify that the changes take effect as expected. The test program can use assembly language instructions or inline assembly in C code to generate the specific opcodes that trigger the decode_op_mtspr_o signal.",
+      "instruction_categories": "The instructions that influence this signal can be grouped into the following categories: \n- Special-purpose register write instructions (e.g., mtspr, mtcsr)\n- Instructions that implicitly modify special-purpose registers (e.g., exception handling, interrupt handling)\n- Instructions that require privileged access or special handling (e.g., supervisor mode instructions, trap instructions)"
+    },
+    "usage_metadata": {
+      "input_tokens": 772,
+      "output_tokens": 307,
+      "total_tokens": 1079
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 520,
+      "count_pre": 519,
+      "cycle_post": 3662,
+      "cycle_pre": 3649,
+      "test_program": "```c\nint main(void)\n{\n    /* Use inline assembly to write to a special-purpose register using a valid mtspr syntax.\n     * According to the allowlist and OpenRISC ISA, mtspr uses three operands: rA, rB, K (immediate).\n     * Format: l.mtspr rA, rB, K\n     * We'll use registers r3, r4 and an immediate 0 (for example).\n     */\n    asm volatile(\"l.mtspr r3, r4, 0\");\n\n    return 0;\n}\n```"
+    },
+    "rareness_percentage": 5
+  },
+  "decode_op_mul_o": {
+    "id": 48,
+    "is_bus": false,
+    "toggles": 61848,
+    "steps": 16721680,
+    "tau": 0.0036986714253591743,
+    "p_hat_1": 0.02201068599740122,
+    "p_hat_0": 0.9779893140025988,
+    "R_v_min": 0.02201068599740122,
+    "llama_response": {
+      "net": "decode_op_mul_o",
+      "high_level_event": "Instruction execution encounters a multiplication operation.",
+      "logical_summary_reasoning": "The signal decode_op_mul_o is triggered when the processor detects a multiplication instruction, which involves either a signed or unsigned multiplication operation. This event occurs during the decode stage of the pipeline, where the instruction is analyzed and its operation is identified. The processor checks the opcode of the instruction to determine if it matches the pattern of a multiplication operation, and if so, sets the decode_op_mul_o signal accordingly. The purpose of this signal is to initiate the necessary actions for executing a multiplication instruction, such as fetching operands and configuring the execution unit.",
+      "test_stimulus_guidance": "To provoke this event, software can execute a multiplication instruction, such as a multiply-accumulate operation or a simple multiplication of two registers. The instruction can be either signed or unsigned, and can involve various data types, such as integers or floating-point numbers. For example, in C code, a test program can include a statement like \"int result = a * b;\" to trigger the multiplication operation.",
+      "instruction_categories": "The types of instructions that influence this signal include arithmetic instructions, specifically multiplication instructions, such as MUL, MULS, and MULU, which can be grouped into the following categories: \n- Integer multiplication instructions\n- Floating-point multiplication instructions\n- Signed and unsigned multiplication instructions\n- Multiply-accumulate instructions."
+    },
+    "usage_metadata": {
+      "input_tokens": 829,
+      "output_tokens": 286,
+      "total_tokens": 1115
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 1,
+      "count_pre": 0,
+      "cycle_post": 25,
+      "cycle_pre": 0,
+      "test_program": "```c\nint main(void)\n{\n    volatile int a = 7;\n    volatile int b = 3;\n    volatile int c;\n\n    /* Pure C multiplication triggers decode_op_mul_o event */\n    c = a * b;\n\n    /* Prevent optimization */\n    return c;\n}\n```"
+    },
+    "rareness_percentage": 5
+  },
+  "decode_op_mul_signed_o": {
+    "id": 49,
+    "is_bus": false,
+    "toggles": 61848,
+    "steps": 16721680,
+    "tau": 0.0036986714253591743,
+    "p_hat_1": 0.02201068599740122,
+    "p_hat_0": 0.9779893140025988,
+    "R_v_min": 0.02201068599740122,
+    "llama_response": {
+      "net": "decode_op_mul_signed_o",
+      "high_level_event": "Instruction decode indicates a signed multiplication operation.",
+      "logical_summary_reasoning": "The decode_op_mul_signed_o signal is asserted when the instruction opcode indicates a signed multiplication operation. This occurs when the opcode is either a specific ALU operation with a signed multiplication instruction or a specific instruction with a signed multiplication opcode. The signal is used to initiate the execution of the signed multiplication operation in the pipeline. From a micro-architectural role perspective, this signal is trying to achieve the identification of the instruction type to guide the execution stage. Combining this with the net's purpose, the architectural event is the decoding of a signed multiplication instruction.",
+      "test_stimulus_guidance": "To provoke the decode_op_mul_signed_o signal, software can use C code that performs signed multiplication operations, such as multiplying two signed integers. This can be achieved using arithmetic operators like \"*\" with signed integer operands. Additionally, using compiler-specific intrinsics or inline assembly instructions that perform signed multiplication can also trigger this event.",
+      "instruction_categories": "The types of instructions that influence the decode_op_mul_signed_o signal can be grouped into categories such as: \n- Signed multiplication instructions (e.g., multiply two signed integers)\n- ALU operations that involve signed multiplication (e.g., multiply-accumulate with signed operands)\n- Instructions that involve signed integer arithmetic (e.g., addition, subtraction with signed operands) \n- Instructions that use specific opcodes related to signed multiplication."
+    },
+    "usage_metadata": {
+      "input_tokens": 819,
+      "output_tokens": 296,
+      "total_tokens": 1115
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 1,
+      "count_pre": 0,
+      "cycle_post": 25,
+      "cycle_pre": 0,
+      "test_program": "```c\nint main(void)\n{\n    volatile int a = -1234;\n    volatile int b = 5678;\n    volatile int c;\n\n    /* Signed multiplication in pure C triggers decode_op_mul_signed_o */\n    c = a * b;\n\n    /* Prevent optimization */\n    return c;\n}\n```"
+    },
+    "rareness_percentage": 5
+  },
+  "decode_op_mul_unsigned_o": {
+    "id": 50,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 16721680,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0
+  },
+  "decode_op_rfe_o": {
+    "id": 51,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 16721680,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0
+  },
+  "decode_op_setflag_o": {
+    "id": 52,
+    "is_bus": false,
+    "toggles": 825592,
+    "steps": 16721680,
+    "tau": 0.04937255108338397,
+    "p_hat_1": 0.10073308353411041,
+    "p_hat_0": 0.8992669164658896,
+    "R_v_min": 0.10073308353411041,
+    "llama_response": {
+      "net": "decode_op_setflag_o",
+      "high_level_event": "The processor encounters an instruction that sets a flag.",
+      "logical_summary_reasoning": "This signal is related to the decode stage of the pipeline, where the processor determines the operation to be performed based on the instruction opcode. The signal is asserted when the instruction requires setting a flag, indicating a specific condition or result from the operation. This is achieved through a combination of checks on the instruction opcode, specifically when the opcode matches certain values that correspond to instructions that set flags.",
+      "test_stimulus_guidance": "To provoke this event, software can use instructions that explicitly set flags, such as comparison instructions, arithmetic instructions with overflow or carry, or specific flag-setting instructions. For example, in a test program, one could use a sequence of instructions that includes comparisons (e.g., greater than, less than) or arithmetic operations that could result in overflow or underflow, followed by instructions that utilize the flags set by these operations.",
+      "instruction_categories": "Instructions that influence this signal can be grouped into categories such as: \n- Comparison instructions (e.g., equality checks, greater than, less than)\n- Arithmetic instructions that can set flags (e.g., addition, subtraction with potential overflow)\n- Specific flag-setting instructions (if available in the ISA)\n- Logical instructions that may set flags based on the outcome of the operation."
+    },
+    "usage_metadata": {
+      "input_tokens": 797,
+      "output_tokens": 274,
+      "total_tokens": 1071
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 798,
+      "count_pre": 797,
+      "cycle_post": 4580,
+      "cycle_pre": 4587,
+      "test_program": "```c\nint main(void)\n{\n    volatile int a = 5;\n    volatile int b = 3;\n    volatile int c;\n\n    /* Use an explicit flag-setting instruction: l.sfeq (Set Flag if Equal) */\n    __asm__ volatile (\n        \"l.sfeq %0, %1\\n\\t\"  // Set flag if a == b\n        : /* no outputs */\n        : \"r\"(a), \"r\"(b)\n    );\n\n    /* Use c to prevent optimization */\n    c = a - b;\n    return c;\n}\n```"
+    },
+    "rareness_percentage": 25
+  },
+  "decode_op_shift_o": {
+    "id": 53,
+    "is_bus": false,
+    "toggles": 667908,
+    "steps": 16721680,
+    "tau": 0.03994263734265935,
+    "p_hat_1": 0.07047658323653294,
+    "p_hat_0": 0.9295234167634671,
+    "R_v_min": 0.07047658323653294,
+    "llama_response": {
+      "net": "decode_op_shift_o",
+      "high_level_event": "Instruction decoding indicates a shift operation.",
+      "logical_summary_reasoning": "The decode_op_shift_o signal is asserted when the instruction being decoded is identified as a shift operation. This is determined by the opcode of the instruction, which is extracted from the higher bits of the instruction word. The signal is a result of evaluating the instruction's opcode against specific values that correspond to shift operations, indicating that the instruction requires a shift operation to be executed. This decoding process occurs in the instruction decode stage of the pipeline.",
+      "test_stimulus_guidance": "To provoke the decode_op_shift_o signal, a software test can include instructions that perform shift operations, such as left shift, right shift, or rotate. For example, in C code, using bitwise shift operators like \"<<\", \">>\", or \"~\" in arithmetic expressions can generate instructions that trigger this signal. A test program can include loops or conditional statements that execute these shift operations to consistently provoke the decode_op_shift_o signal.",
+      "instruction_categories": "The types of instructions that influence the decode_op_shift_o signal include bitwise shift and rotate instructions, such as shift left, shift right, arithmetic shift, logical shift, and rotate instructions. These instructions can be grouped into categories based on the type of shift operation (e.g., left shift, right shift) or the operand type (e.g., register, immediate). Examples of instructions that may trigger this signal include \"shift left logical\", \"shift right arithmetic\", and \"rotate right\"."
+    },
+    "usage_metadata": {
+      "input_tokens": 817,
+      "output_tokens": 304,
+      "total_tokens": 1121
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 31,
+      "count_pre": 30,
+      "cycle_post": 177,
+      "cycle_pre": 174,
+      "test_program": "```c\nint main(void)\n{\n    volatile unsigned int x = 1;\n    volatile unsigned int y;\n\n    /* Replace unrecognized 'sll' with 'l.sll' which is the correct OpenRISC mnemonic for shift left logical */\n    asm volatile(\"l.sll r3, r4, r5\"); /* id: l.sll, encoding: valid */\n\n    /* Use the volatile variables to prevent optimization */\n    y = x << 1;\n\n    return (int)y;\n}\n```"
+    },
+    "rareness_percentage": 15
+  },
+  "decode_rf_wb_o": {
+    "id": 54,
+    "is_bus": false,
+    "toggles": 1817508,
+    "steps": 16721680,
+    "tau": 0.10869171040230408,
+    "p_hat_1": 0.6654326211886641,
+    "p_hat_0": 0.3345673788113359,
+    "R_v_min": 0.3345673788113359,
+    "llama_response": {
+      "net": "decode_rf_wb_o",
+      "high_level_event": "The pipeline experiences a write-back operation from the register file.",
+      "logical_summary_reasoning": "The decode_rf_wb_o signal is asserted when certain instructions are decoded, indicating that the instruction requires a write-back operation from the register file. This occurs when specific opcode patterns are matched, such as load and store instructions, or when certain bits are set in the instruction. The signal is also influenced by the type of operation being performed, such as floating-point or load/store operations. The root signals that gate this target signal include the opcode of the instruction, the type of operation, and specific bits within the instruction.",
+      "test_stimulus_guidance": "To provoke this event, software can use instructions that require write-back operations, such as load instructions that store data in registers, or arithmetic instructions that update register values. Examples of such instructions include load word, load byte, store word, and arithmetic operations like add, subtract, and multiply. By crafting a sequence of instructions that exercise these operations, the decode_rf_wb_o signal can be triggered.",
+      "instruction_categories": "The types of instructions that influence this signal can be grouped into categories such as: \n- Load instructions (e.g., load word, load byte)\n- Store instructions (e.g., store word, store byte)\n- Arithmetic instructions (e.g., add, subtract, multiply)\n- Floating-point instructions (e.g., add, subtract, multiply)\n- Register-update instructions (e.g., move, load immediate)"
+    },
+    "usage_metadata": {
+      "input_tokens": 1024,
+      "output_tokens": 307,
+      "total_tokens": 1331
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 868,
+      "count_pre": 861,
+      "cycle_post": 6974,
+      "cycle_pre": 6885,
+      "test_program": "```c\nint main(void)\n{\n    volatile int a = 5;\n    volatile int b = 10;\n    volatile int c;\n\n    /* Arithmetic instruction that writes back to register file */\n    c = a + b;\n\n    /* Load instruction that writes back to register file */\n    volatile int array[1] = {42};\n    c = array[0];\n\n    /* Register-update instruction (move) that writes back to register file */\n    c = a;\n\n    /* Load immediate via assignment that writes back to register file */\n    c = 123;\n\n    /* Store instructions do not write back to register file, so omitted */\n\n    /* Floating-point instructions are not used here as pure C may not guarantee write-back without FP support */\n\n    /* Return to avoid optimization */\n    return (int)c;\n}\n```"
+    },
+    "rareness_percentage": 75
+  },
+  "imm_high_sel": {
+    "id": 55,
+    "is_bus": false,
+    "toggles": 560118,
+    "steps": 16721680,
+    "tau": 0.033496514704264166,
+    "p_hat_1": 0.03995001463966334,
+    "p_hat_0": 0.9600499853603367,
+    "R_v_min": 0.03995001463966334,
+    "llama_response": {
+      "net": "imm_high_sel",
+      "high_level_event": "Pipeline instruction decode encounters an immediate value requiring high bits selection.",
+      "logical_summary_reasoning": "The imm_high_sel signal is related to the decoder's operation to determine if an instruction requires the high bits of an immediate value. This signal is influenced by the opcode of the instruction being decoded, specifically when the instruction is a type that involves moving high immediate values. The decoder checks the opcode to decide whether to select the high bits of the immediate value, indicating that the instruction's execution depends on this immediate value's high bits.",
+      "test_stimulus_guidance": "To provoke this event, software can use instructions that involve immediate values, especially those that require the high bits of the immediate to be selected, such as load immediate instructions with large constants or instructions that explicitly operate on the high bits of an immediate value. Crafting C test programs that include operations like loading large constants into registers or performing arithmetic operations that require immediate values with significant high bits can trigger this architectural event.",
+      "instruction_categories": "The types of instructions that influence this signal can be grouped into categories such as immediate load instructions, arithmetic instructions with immediate operands, and instructions that explicitly manipulate the high bits of immediate values. These instructions can be further categorized based on their operand sizes (e.g., 16-bit, 32-bit) and the specific operations they perform (e.g., load, add, subtract)."
+    },
+    "usage_metadata": {
+      "input_tokens": 766,
+      "output_tokens": 281,
+      "total_tokens": 1047
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 67,
+      "count_pre": 66,
+      "cycle_post": 707,
+      "cycle_pre": 724,
+      "test_program": "```c\nint main(void)\n{\n    /* l.movhi with a non-zero immediate should trigger imm_high_sel,\n     * but if the event is still not triggered, try a sequence that\n     * forces the pipeline decode to handle a high immediate selection.\n     *\n     * Use l.movhi with a high immediate value combined with l.ori\n     * to form a full 32-bit immediate load, ensuring the high bits\n     * selection logic is exercised.\n     */\n    asm volatile(\n        \"l.movhi r3, 0x1234\\n\\t\"  /* Load high 16 bits */\n        \"l.ori   r3, r3, 0x5678\"  /* Or low 16 bits */\n        /* id: l.movhi, encoding: 0x3c000000 */\n        /* id: l.ori, encoding: 0x70000000 */\n    );\n    return 0;\n}\n```"
+    },
+    "rareness_percentage": 15
+  },
+  "imm_sext_sel": {
+    "id": 56,
+    "is_bus": false,
+    "toggles": 1929308,
+    "steps": 16721680,
+    "tau": 0.11537764148099952,
+    "p_hat_1": 0.39195426109887416,
+    "p_hat_0": 0.6080457389011258,
+    "R_v_min": 0.39195426109887416,
+    "llama_response": {
+      "net": "imm_sext_sel",
+      "high_level_event": "Instruction decoding triggers sign extension for immediate values.",
+      "logical_summary_reasoning": "The imm_sext_sel signal is generated based on the opcode of the instruction being decoded. It appears to be related to the sign extension of immediate values in certain instructions. The signal is set when the instruction opcode matches specific patterns, indicating that the immediate value should be sign-extended. This suggests that the signal is trying to achieve correct interpretation of immediate values in instructions, which is a critical aspect of instruction decoding. The dependency on the opcode and the specific patterns matched implies that the signal is influenced by the type of instruction being executed.",
+      "test_stimulus_guidance": "To provoke the imm_sext_sel signal, software can use instructions that involve immediate values and require sign extension, such as load or store instructions with negative immediate offsets, or arithmetic instructions with negative immediate operands. For example, a C program can use a load instruction with a negative offset to trigger the sign extension, such as \"load x, -10(y)\".",
+      "instruction_categories": "The types of instructions that influence the imm_sext_sel signal can be grouped into categories such as:\n* Load and store instructions with immediate offsets\n* Arithmetic instructions with immediate operands\n* Instructions that involve sign extension of immediate values, such as shifts or bitwise operations with immediate values."
+    },
+    "usage_metadata": {
+      "input_tokens": 951,
+      "output_tokens": 272,
+      "total_tokens": 1223
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 354,
+      "count_pre": 353,
+      "cycle_post": 3472,
+      "cycle_pre": 3353,
+      "test_program": "```c\nint main(void)\n{\n    /* Use arithmetic with immediate to trigger sign extension of immediate values during decoding.\n       For example, subtracting an immediate constant from a variable.\n       This will cause the instruction decoder to sign-extend the immediate operand.\n    */\n    volatile int x = 100;\n    volatile int y;\n\n    y = x - 5;  /* Immediate operand 5 will be sign-extended in instruction decode */\n\n    /* Prevent optimization */\n    return y;\n}\n```"
+    },
+    "rareness_percentage": 85
+  },
+  "imm_zext_sel": {
+    "id": 57,
+    "is_bus": false,
+    "toggles": 930468,
+    "steps": 16721680,
+    "tau": 0.05564440893498739,
+    "p_hat_1": 0.0744015439582205,
+    "p_hat_0": 0.9255984560417795,
+    "R_v_min": 0.0744015439582205,
+    "llama_response": {
+      "net": "imm_zext_sel",
+      "high_level_event": "Instruction decode selects immediate operand zero-extension.",
+      "logical_summary_reasoning": "The imm_zext_sel signal is influenced by the instruction opcode, specifically when the opcode indicates certain instruction types that require immediate operand zero-extension. This happens when the instruction is one of a specific set of opcodes that use immediate operands and need to be zero-extended to the full register width. The signal is set based on the decode of the instruction, which is the first stage where the net can influence architectural state.",
+      "test_stimulus_guidance": "To provoke the imm_zext_sel signal, a test program can include instructions that use immediate operands and require zero-extension, such as load immediate instructions or arithmetic instructions with immediate operands. For example, a C program can include code like \"int x = 0x12345678; int y = x & 0xFFFF;\" to generate an instruction that uses an immediate operand and requires zero-extension.",
+      "instruction_categories": "The imm_zext_sel signal is influenced by instructions that use immediate operands, including load immediate instructions, arithmetic instructions with immediate operands, and logical instructions with immediate operands. These instructions can be grouped into categories such as: (1) load immediate instructions (e.g., li, la), (2) arithmetic instructions with immediate operands (e.g., addi, subi), and (3) logical instructions with immediate operands (e.g., andi, ori)."
+    },
+    "usage_metadata": {
+      "input_tokens": 841,
+      "output_tokens": 292,
+      "total_tokens": 1133
+    },
+    "trigger_status": {
+      "triggered": true,
+      "sim_successful": false,
+      "count_post": 581,
+      "count_pre": 576,
+      "cycle_post": 4109,
+      "cycle_pre": 4176,
+      "test_program": "```c\nint main(void)\n{\n    volatile int a = 5;\n    volatile int b = 10;\n    volatile int c;\n\n    /* Use arithmetic immediate instructions to trigger imm_zext_sel:\n       addi and subi zero-extend the immediate operand in decode stage.\n       Using C expressions with constants will generate such instructions.\n    */\n    c = a + 15;   /* likely compiles to addi with zero-extended immediate */\n    c = b - 7;    /* likely compiles to subi with zero-extended immediate */\n\n    /* Use logical immediate instructions to trigger imm_zext_sel:\n       andi and ori zero-extend the immediate operand in decode stage.\n       Using bitwise operations with constants will generate such instructions.\n    */\n    c = a & 0xFF; /* likely compiles to andi with zero-extended immediate */\n    c = b | 0x0F; /* likely compiles to ori with zero-extended immediate */\n\n    /* Use load immediate instructions (li) to trigger imm_zext_sel:\n       Assigning a constant to a register triggers li with zero-extended immediate.\n    */\n    c = 42;       /* likely compiles to li with zero-extended immediate */\n\n    /* Prevent optimization */\n    return c;\n}\n```"
+    },
+    "rareness_percentage": 25
+  }
+}

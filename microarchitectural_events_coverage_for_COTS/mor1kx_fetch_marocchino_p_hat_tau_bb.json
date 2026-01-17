@@ -1,0 +1,3161 @@
+{
+  "after_ds_target_o[31:0]": {
+    "id": 1,
+    "is_bus": true,
+    "toggles": 6777487,
+    "steps": 26493484,
+    "tau": 0.2558171284682679,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "after_ds_target_p[31:0]": {
+    "id": 2,
+    "is_bus": true,
+    "toggles": 6743057,
+    "steps": 26493484,
+    "tau": 0.2545175636394217,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "bc_cnt_radr[11:0]": {
+    "id": 3,
+    "is_bus": true,
+    "toggles": 7232500,
+    "steps": 26493484,
+    "tau": 0.2729916533438939,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "bc_cnt_radr_o[11:0]": {
+    "id": 4,
+    "is_bus": true,
+    "toggles": 6775596,
+    "steps": 26493484,
+    "tau": 0.2557457524272761,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "bc_cnt_radr_p[11:0]": {
+    "id": 5,
+    "is_bus": true,
+    "toggles": 6741165,
+    "steps": 26493484,
+    "tau": 0.2544461498532998,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "bc_cnt_value_o[1:0]": {
+    "id": 6,
+    "is_bus": true,
+    "toggles": 1745107,
+    "steps": 26493484,
+    "tau": 0.06586929072824095,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "bc_cnt_value_p[1:0]": {
+    "id": 7,
+    "is_bus": true,
+    "toggles": 1736983,
+    "steps": 26493484,
+    "tau": 0.06556264929142577,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "bc_cnt_wadr_i[11:0]": {
+    "id": 8,
+    "is_bus": true,
+    "toggles": 403521,
+    "steps": 26493484,
+    "tau": 0.015230952637259787,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "bc_cnt_wdat_i[1:0]": {
+    "id": 9,
+    "is_bus": true,
+    "toggles": 217511,
+    "steps": 26493484,
+    "tau": 0.008209980990042684,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "bc_hist_taken_r[11:0]": {
+    "id": 10,
+    "is_bus": true,
+    "toggles": 377801,
+    "steps": 26493484,
+    "tau": 0.014260147891458895,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "ctrl_branch_except_pc_i[31:0]": {
+    "id": 11,
+    "is_bus": true,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 6.416672114547109e-07,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "do_branch_target_i[31:0]": {
+    "id": 12,
+    "is_bus": true,
+    "toggles": 7165959,
+    "steps": 26493484,
+    "tau": 0.27048005464286995,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "fetch_insn_o[31:0]": {
+    "id": 13,
+    "is_bus": true,
+    "toggles": 7447778,
+    "steps": 26493484,
+    "tau": 0.2811173494584555,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "fetch_insn_p[31:0]": {
+    "id": 14,
+    "is_bus": true,
+    "toggles": 6739942,
+    "steps": 26493484,
+    "tau": 0.2543999875592051,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "fetch_rfa1_adr_o[4:0]": {
+    "id": 15,
+    "is_bus": true,
+    "toggles": 5362066,
+    "steps": 26493484,
+    "tau": 0.2023918786974186,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "fetch_rfa2_adr_o[4:0]": {
+    "id": 16,
+    "is_bus": true,
+    "toggles": 5418530,
+    "steps": 26493484,
+    "tau": 0.20452311972257028,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "fetch_rfb1_adr_o[4:0]": {
+    "id": 17,
+    "is_bus": true,
+    "toggles": 5660801,
+    "steps": 26493484,
+    "tau": 0.2136676701335317,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "fetch_rfb2_adr_o[4:0]": {
+    "id": 18,
+    "is_bus": true,
+    "toggles": 5026072,
+    "steps": 26493484,
+    "tau": 0.18970974145944716,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "fetch_rfd1_adr_o[4:0]": {
+    "id": 19,
+    "is_bus": true,
+    "toggles": 5875858,
+    "steps": 26493484,
+    "tau": 0.2217850245743444,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "fetch_rfd2_adr_o[4:0]": {
+    "id": 20,
+    "is_bus": true,
+    "toggles": 5991547,
+    "steps": 26493484,
+    "tau": 0.22615172092881405,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "fetch_to_imm_target_o[31:0]": {
+    "id": 21,
+    "is_bus": true,
+    "toggles": 7467618,
+    "steps": 26493484,
+    "tau": 0.28186621283935326,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "ibus_adr_o[31:0]": {
+    "id": 22,
+    "is_bus": true,
+    "toggles": 62854,
+    "steps": 26493484,
+    "tau": 0.002372432406398494,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "ibus_dat_i[31:0]": {
+    "id": 23,
+    "is_bus": true,
+    "toggles": 2221071,
+    "steps": 26493484,
+    "tau": 0.08383461382428978,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "ibus_state[3:0]": {
+    "id": 24,
+    "is_bus": true,
+    "toggles": 168697,
+    "steps": 26493484,
+    "tau": 0.006367490210045609,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "opc_insn[5:0]": {
+    "id": 25,
+    "is_bus": true,
+    "toggles": 6376804,
+    "steps": 26493484,
+    "tau": 0.24069329651019095,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "pc_fetch_o[31:0]": {
+    "id": 26,
+    "is_bus": true,
+    "toggles": 6777487,
+    "steps": 26493484,
+    "tau": 0.2558171284682679,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "pc_fetch_p[31:0]": {
+    "id": 27,
+    "is_bus": true,
+    "toggles": 6743057,
+    "steps": 26493484,
+    "tau": 0.2545175636394217,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "s1o_bc_cnt_radr[11:0]": {
+    "id": 28,
+    "is_bus": true,
+    "toggles": 7232495,
+    "steps": 26493484,
+    "tau": 0.2729914646182435,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "s1o_virt_addr[31:0]": {
+    "id": 29,
+    "is_bus": true,
+    "toggles": 7210165,
+    "steps": 26493484,
+    "tau": 0.2721486158634327,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "s1r_virt_addr_next[31:0]": {
+    "id": 30,
+    "is_bus": true,
+    "toggles": 7253164,
+    "steps": 26493484,
+    "tau": 0.27377161871198213,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "s1t_bc_cnt_radr[11:0]": {
+    "id": 31,
+    "is_bus": true,
+    "toggles": 7501941,
+    "steps": 26493484,
+    "tau": 0.2831617389392803,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "s2o_after_ds_target[31:0]": {
+    "id": 32,
+    "is_bus": true,
+    "toggles": 6777487,
+    "steps": 26493484,
+    "tau": 0.2558171284682679,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "s2o_bc_cnt_radr[11:0]": {
+    "id": 33,
+    "is_bus": true,
+    "toggles": 6775596,
+    "steps": 26493484,
+    "tau": 0.2557457524272761,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "s2o_bc_cnt_value[1:0]": {
+    "id": 34,
+    "is_bus": true,
+    "toggles": 1745107,
+    "steps": 26493484,
+    "tau": 0.06586929072824095,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "s2o_ibus_dat[31:0]": {
+    "id": 35,
+    "is_bus": true,
+    "toggles": 62190,
+    "steps": 26493484,
+    "tau": 0.0023473696400216747,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "s2o_ic_dat[31:0]": {
+    "id": 36,
+    "is_bus": true,
+    "toggles": 6755627,
+    "steps": 26493484,
+    "tau": 0.2549920199245973,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "s2o_phys_addr[31:0]": {
+    "id": 37,
+    "is_bus": true,
+    "toggles": 6777487,
+    "steps": 26493484,
+    "tau": 0.2558171284682679,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "s2o_virt_addr[31:0]": {
+    "id": 38,
+    "is_bus": true,
+    "toggles": 6777487,
+    "steps": 26493484,
+    "tau": 0.2558171284682679,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "s2t_bc_cnt_value[1:0]": {
+    "id": 39,
+    "is_bus": true,
+    "toggles": 1852809,
+    "steps": 26493484,
+    "tau": 0.06993451672871714,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "s2t_ic_dat[31:0]": {
+    "id": 40,
+    "is_bus": true,
+    "toggles": 7168798,
+    "steps": 26493484,
+    "tau": 0.27058721306718286,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "s2t_phys_addr[31:0]": {
+    "id": 41,
+    "is_bus": true,
+    "toggles": 7210165,
+    "steps": 26493484,
+    "tau": 0.2721486158634327,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "s3t_fetch_insn[31:0]": {
+    "id": 42,
+    "is_bus": true,
+    "toggles": 7479076,
+    "steps": 26493484,
+    "tau": 0.2822986965398737,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "spr_bus_addr_i[15:0]": {
+    "id": 43,
+    "is_bus": true,
+    "toggles": 204,
+    "steps": 26493484,
+    "tau": 7.70000653745653e-06,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "spr_bus_dat_i[31:0]": {
+    "id": 44,
+    "is_bus": true,
+    "toggles": 9571,
+    "steps": 26493484,
+    "tau": 0.00036125864004900223,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "spr_bus_dat_ic_o[31:0]": {
+    "id": 45,
+    "is_bus": true,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 0.0,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "spr_bus_dat_immu_o[31:0]": {
+    "id": 46,
+    "is_bus": true,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 0.0,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "u_bc_cnt_ram.addr_a[11:0]": {
+    "id": 47,
+    "is_bus": true,
+    "toggles": 7232500,
+    "steps": 26493484,
+    "tau": 0.2729916533438939,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_bc_cnt_ram.addr_b[11:0]": {
+    "id": 48,
+    "is_bus": true,
+    "toggles": 403521,
+    "steps": 26493484,
+    "tau": 0.015230952637259787,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_bc_cnt_ram.din_a[1:0]": {
+    "id": 49,
+    "is_bus": true,
+    "toggles": 217511,
+    "steps": 26493484,
+    "tau": 0.008209980990042684,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_bc_cnt_ram.din_b[1:0]": {
+    "id": 50,
+    "is_bus": true,
+    "toggles": 217511,
+    "steps": 26493484,
+    "tau": 0.008209980990042684,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_bc_cnt_ram.dout_a[1:0]": {
+    "id": 51,
+    "is_bus": true,
+    "toggles": 1852809,
+    "steps": 26493484,
+    "tau": 0.06993451672871714,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_bc_cnt_ram.dout_b[1:0]": {
+    "id": 52,
+    "is_bus": true,
+    "toggles": 217441,
+    "steps": 26493484,
+    "tau": 0.008207338830936694,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.access_way_for_lru[1:0]": {
+    "id": 53,
+    "is_bus": true,
+    "toggles": 427045,
+    "steps": 26493484,
+    "tau": 0.016118869077392767,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.access_way_for_lru_s2o[1:0]": {
+    "id": 54,
+    "is_bus": true,
+    "toggles": 339405,
+    "steps": 26493484,
+    "tau": 0.012810885876693302,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.gen_u_lru.ic_lru.access[1:0]": {
+    "id": 55,
+    "is_bus": true,
+    "toggles": 427045,
+    "steps": 26493484,
+    "tau": 0.016118869077392767,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.gen_u_lru.ic_lru.expand(0)[1:0]": {
+    "id": 56,
+    "is_bus": true,
+    "toggles": 410770,
+    "steps": 26493484,
+    "tau": 0.015504567085250094,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "u_icache.gen_u_lru.ic_lru.expand(1)[1:0]": {
+    "id": 57,
+    "is_bus": true,
+    "toggles": 410770,
+    "steps": 26493484,
+    "tau": 0.015504567085250094,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "u_icache.gen_u_lru.ic_lru.i1[31:0]": {
+    "id": 58,
+    "is_bus": true,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 0.0,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "u_icache.gen_u_lru.ic_lru.i2[31:0]": {
+    "id": 59,
+    "is_bus": true,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 0.0,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "u_icache.gen_u_lru.ic_lru.j1[31:0]": {
+    "id": 60,
+    "is_bus": true,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 0.0,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "u_icache.gen_u_lru.ic_lru.j2[31:0]": {
+    "id": 61,
+    "is_bus": true,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 0.0,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "u_icache.gen_u_lru.ic_lru.lru_post[1:0]": {
+    "id": 62,
+    "is_bus": true,
+    "toggles": 410770,
+    "steps": 26493484,
+    "tau": 0.015504567085250094,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.gen_u_lru.ic_lru.off1[31:0]": {
+    "id": 63,
+    "is_bus": true,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 6.416672114547109e-07,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "u_icache.gen_u_lru.ic_lru.off2[31:0]": {
+    "id": 64,
+    "is_bus": true,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 0.0,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "u_icache.hit_way[1:0]": {
+    "id": 65,
+    "is_bus": true,
+    "toggles": 372190,
+    "steps": 26493484,
+    "tau": 0.014048359966548756,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.ibus_dat_i[31:0]": {
+    "id": 66,
+    "is_bus": true,
+    "toggles": 2221071,
+    "steps": 26493484,
+    "tau": 0.08383461382428978,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.ic_dat_o[31:0]": {
+    "id": 67,
+    "is_bus": true,
+    "toggles": 7168798,
+    "steps": 26493484,
+    "tau": 0.27058721306718286,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.ic_state[3:0]": {
+    "id": 68,
+    "is_bus": true,
+    "toggles": 100776,
+    "steps": 26493484,
+    "tau": 0.003803803229503526,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.ic_tag_ram.addr_a[7:0]": {
+    "id": 69,
+    "is_bus": true,
+    "toggles": 1206360,
+    "steps": 26493484,
+    "tau": 0.045534215130029705,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.ic_tag_ram.addr_b[7:0]": {
+    "id": 70,
+    "is_bus": true,
+    "toggles": 1161326,
+    "steps": 26493484,
+    "tau": 0.04383440094175609,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.ic_tag_ram.din_a[40:0]": {
+    "id": 71,
+    "is_bus": true,
+    "toggles": 529086,
+    "steps": 26493484,
+    "tau": 0.01997041989645454,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.ic_tag_ram.din_b[40:0]": {
+    "id": 72,
+    "is_bus": true,
+    "toggles": 529086,
+    "steps": 26493484,
+    "tau": 0.01997041989645454,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.ic_tag_ram.dout_a[40:0]": {
+    "id": 73,
+    "is_bus": true,
+    "toggles": 600466,
+    "steps": 26493484,
+    "tau": 0.022664667281962612,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.ic_tag_ram.dout_b[40:0]": {
+    "id": 74,
+    "is_bus": true,
+    "toggles": 332143,
+    "steps": 26493484,
+    "tau": 0.012536780742011885,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.lru_way[1:0]": {
+    "id": 75,
+    "is_bus": true,
+    "toggles": 410770,
+    "steps": 26493484,
+    "tau": 0.015504567085250094,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.lru_way_refill_r[1:0]": {
+    "id": 76,
+    "is_bus": true,
+    "toggles": 87652,
+    "steps": 26493484,
+    "tau": 0.0033084361422604895,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.phys_addr_s2o_i[31:0]": {
+    "id": 77,
+    "is_bus": true,
+    "toggles": 6777487,
+    "steps": 26493484,
+    "tau": 0.2558171284682679,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.phys_addr_s2t_i[31:0]": {
+    "id": 78,
+    "is_bus": true,
+    "toggles": 7210165,
+    "steps": 26493484,
+    "tau": 0.2721486158634327,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.spr_bus_addr_i[15:0]": {
+    "id": 79,
+    "is_bus": true,
+    "toggles": 204,
+    "steps": 26493484,
+    "tau": 7.70000653745653e-06,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.spr_bus_addr_r[14:0]": {
+    "id": 80,
+    "is_bus": true,
+    "toggles": 204,
+    "steps": 26493484,
+    "tau": 7.70000653745653e-06,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.spr_bus_dat_i[31:0]": {
+    "id": 81,
+    "is_bus": true,
+    "toggles": 9571,
+    "steps": 26493484,
+    "tau": 0.00036125864004900223,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.spr_bus_dat_o[31:0]": {
+    "id": 82,
+    "is_bus": true,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 0.0,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "u_icache.spr_bus_dat_r[31:0]": {
+    "id": 83,
+    "is_bus": true,
+    "toggles": 9571,
+    "steps": 26493484,
+    "tau": 0.00036125864004900223,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.tag_din[40:0]": {
+    "id": 84,
+    "is_bus": true,
+    "toggles": 529086,
+    "steps": 26493484,
+    "tau": 0.01997041989645454,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.tag_din_way(0)[19:0]": {
+    "id": 85,
+    "is_bus": true,
+    "toggles": 401537,
+    "steps": 26493484,
+    "tau": 0.015156066299170014,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "u_icache.tag_din_way(1)[19:0]": {
+    "id": 86,
+    "is_bus": true,
+    "toggles": 400583,
+    "steps": 26493484,
+    "tau": 0.015120057445068379,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "u_icache.tag_dout[40:0]": {
+    "id": 87,
+    "is_bus": true,
+    "toggles": 600466,
+    "steps": 26493484,
+    "tau": 0.022664667281962612,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.tag_dout_way(0)[19:0]": {
+    "id": 88,
+    "is_bus": true,
+    "toggles": 381685,
+    "steps": 26493484,
+    "tau": 0.014406749976711255,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "u_icache.tag_dout_way(1)[19:0]": {
+    "id": 89,
+    "is_bus": true,
+    "toggles": 379554,
+    "steps": 26493484,
+    "tau": 0.014326315104498902,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "u_icache.tag_dout_way_s2o(0)[19:0]": {
+    "id": 90,
+    "is_bus": true,
+    "toggles": 354613,
+    "steps": 26493484,
+    "tau": 0.01338491381503467,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "u_icache.tag_dout_way_s2o(1)[19:0]": {
+    "id": 91,
+    "is_bus": true,
+    "toggles": 359867,
+    "steps": 26493484,
+    "tau": 0.013583226728504262,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "u_icache.tag_rindex[7:0]": {
+    "id": 92,
+    "is_bus": true,
+    "toggles": 1206360,
+    "steps": 26493484,
+    "tau": 0.045534215130029705,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.tag_windex[7:0]": {
+    "id": 93,
+    "is_bus": true,
+    "toggles": 1161326,
+    "steps": 26493484,
+    "tau": 0.04383440094175609,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.virt_addr_mux_i[31:0]": {
+    "id": 94,
+    "is_bus": true,
+    "toggles": 7226058,
+    "steps": 26493484,
+    "tau": 0.2727484992158827,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.virt_addr_rfl_next[31:0]": {
+    "id": 95,
+    "is_bus": true,
+    "toggles": 7132464,
+    "steps": 26493484,
+    "tau": 0.26921578151065373,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.virt_addr_rfl_r[31:0]": {
+    "id": 96,
+    "is_bus": true,
+    "toggles": 7132464,
+    "steps": 26493484,
+    "tau": 0.26921578151065373,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.virt_addr_s1o_i[31:0]": {
+    "id": 97,
+    "is_bus": true,
+    "toggles": 7210165,
+    "steps": 26493484,
+    "tau": 0.2721486158634327,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.virt_addr_s2o_i[31:0]": {
+    "id": 98,
+    "is_bus": true,
+    "toggles": 6777487,
+    "steps": 26493484,
+    "tau": 0.2558171284682679,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.w0[31:0]": {
+    "id": 99,
+    "is_bus": true,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 0.0,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "u_icache.w1[31:0]": {
+    "id": 100,
+    "is_bus": true,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 6.416672114547109e-07,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "u_icache.w2[31:0]": {
+    "id": 101,
+    "is_bus": true,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 6.416672114547109e-07,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "u_icache.way_dout(0)[31:0]": {
+    "id": 102,
+    "is_bus": true,
+    "toggles": 7165480,
+    "steps": 26493484,
+    "tau": 0.27046197472555894,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "u_icache.way_dout(1)[31:0]": {
+    "id": 103,
+    "is_bus": true,
+    "toggles": 4254317,
+    "steps": 26493484,
+    "tau": 0.16057974859025714,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "u_icache.way_rindex[10:0]": {
+    "id": 104,
+    "is_bus": true,
+    "toggles": 7306647,
+    "steps": 26493484,
+    "tau": 0.2757903415043488,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.way_rwp_en[1:0]": {
+    "id": 105,
+    "is_bus": true,
+    "toggles": 3061263,
+    "steps": 26493484,
+    "tau": 0.11554777016114604,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.way_rwp_we[1:0]": {
+    "id": 106,
+    "is_bus": true,
+    "toggles": 84674,
+    "steps": 26493484,
+    "tau": 0.0031960311448656583,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.way_windex[10:0]": {
+    "id": 107,
+    "is_bus": true,
+    "toggles": 7132423,
+    "steps": 26493484,
+    "tau": 0.2692142339603202,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.way_wp_we[1:0]": {
+    "id": 108,
+    "is_bus": true,
+    "toggles": 172326,
+    "steps": 26493484,
+    "tau": 0.006504467287126147,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.ways_ram(0).ic_way_ram.addr_a[10:0]": {
+    "id": 109,
+    "is_bus": true,
+    "toggles": 7306647,
+    "steps": 26493484,
+    "tau": 0.2757903415043488,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "u_icache.ways_ram(0).ic_way_ram.addr_b[10:0]": {
+    "id": 110,
+    "is_bus": true,
+    "toggles": 7132423,
+    "steps": 26493484,
+    "tau": 0.2692142339603202,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "u_icache.ways_ram(0).ic_way_ram.din_a[31:0]": {
+    "id": 111,
+    "is_bus": true,
+    "toggles": 2221071,
+    "steps": 26493484,
+    "tau": 0.08383461382428978,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "u_icache.ways_ram(0).ic_way_ram.din_b[31:0]": {
+    "id": 112,
+    "is_bus": true,
+    "toggles": 2221071,
+    "steps": 26493484,
+    "tau": 0.08383461382428978,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "u_icache.ways_ram(0).ic_way_ram.dout_a[31:0]": {
+    "id": 113,
+    "is_bus": true,
+    "toggles": 7165480,
+    "steps": 26493484,
+    "tau": 0.27046197472555894,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "u_icache.ways_ram(0).ic_way_ram.dout_b[31:0]": {
+    "id": 114,
+    "is_bus": true,
+    "toggles": 164761,
+    "steps": 26493484,
+    "tau": 0.006218925378028801,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "virt_addr_mux[31:0]": {
+    "id": 115,
+    "is_bus": true,
+    "toggles": 7226058,
+    "steps": 26493484,
+    "tau": 0.2727484992158827,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "bc_cnt_rwp_en": {
+    "id": 116,
+    "is_bus": false,
+    "toggles": 2968357,
+    "steps": 26493484,
+    "tau": 0.11204102110541596,
+    "p_hat_1": 0.5699285269998857,
+    "p_hat_0": 0.4300714730001143,
+    "R_v_min": 0.4300714730001143,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "bc_cnt_rwp_we": {
+    "id": 117,
+    "is_bus": false,
+    "toggles": 21296,
+    "steps": 26493484,
+    "tau": 0.0008038202903023249,
+    "p_hat_1": 0.0008038197745175317,
+    "p_hat_0": 0.9991961802254825,
+    "R_v_min": 0.0008038197745175317,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "bc_cnt_we_i": {
+    "id": 118,
+    "is_bus": false,
+    "toggles": 884846,
+    "steps": 26493484,
+    "tau": 0.03339862737569736,
+    "p_hat_1": 0.03339860594490702,
+    "p_hat_0": 0.9666013940550929,
+    "R_v_min": 0.03339860594490702,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "bc_cnt_wp_en": {
+    "id": 119,
+    "is_bus": false,
+    "toggles": 863550,
+    "steps": 26493484,
+    "tau": 0.032594807085395035,
+    "p_hat_1": 0.03259478617038949,
+    "p_hat_0": 0.9674052138296105,
+    "R_v_min": 0.03259478617038949,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "bc_hist_taken_i": {
+    "id": 120,
+    "is_bus": false,
+    "toggles": 194564,
+    "steps": 26493484,
+    "tau": 0.007343843489969081,
+    "p_hat_1": 0.56752695689407,
+    "p_hat_0": 0.43247304310593004,
+    "R_v_min": 0.43247304310593004,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "ctrl_branch_exception_i": {
+    "id": 121,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 1.2833344229094218e-06,
+    "p_hat_1": 1.2833335994363296e-06,
+    "p_hat_0": 0.9999987166664006,
+    "R_v_min": 1.2833335994363296e-06,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "deassert_flush_r": {
+    "id": 122,
+    "is_bus": false,
+    "toggles": 124865,
+    "steps": 26493484,
+    "tau": 0.004713045668134851,
+    "p_hat_1": 0.9450211582078186,
+    "p_hat_0": 0.05497884179218138,
+    "R_v_min": 0.05497884179218138,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "deassert_predict_miss_r": {
+    "id": 123,
+    "is_bus": false,
+    "toggles": 124865,
+    "steps": 26493484,
+    "tau": 0.004713045668134851,
+    "p_hat_1": 0.9450211582078186,
+    "p_hat_0": 0.05497884179218138,
+    "R_v_min": 0.05497884179218138,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "deassert_s2o_ibus_read_req": {
+    "id": 124,
+    "is_bus": false,
+    "toggles": 111202,
+    "steps": 26493484,
+    "tau": 0.004197333955775692,
+    "p_hat_1": 0.004198614596085282,
+    "p_hat_0": 0.9958013854039147,
+    "R_v_min": 0.004198614596085282,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "deassert_s2o_ic_refill_req": {
+    "id": 125,
+    "is_bus": false,
+    "toggles": 159052,
+    "steps": 26493484,
+    "tau": 0.006003438430370275,
+    "p_hat_1": 0.006004717911762587,
+    "p_hat_0": 0.9939952820882374,
+    "R_v_min": 0.006004717911762587,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "do_branch_i": {
+    "id": 126,
+    "is_bus": false,
+    "toggles": 875754,
+    "steps": 26493484,
+    "tau": 0.03305544865295935,
+    "p_hat_1": 0.03312472745674496,
+    "p_hat_0": 0.966875272543255,
+    "R_v_min": 0.03312472745674496,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "fetch_an_except_o": {
+    "id": 127,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "fetch_delay_slot_o": {
+    "id": 128,
+    "is_bus": false,
+    "toggles": 1181952,
+    "steps": 26493484,
+    "tau": 0.04461293199490109,
+    "p_hat_1": 0.04578647419984244,
+    "p_hat_0": 0.9542135258001576,
+    "R_v_min": 0.04578647419984244,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "fetch_delay_slot_r": {
+    "id": 129,
+    "is_bus": false,
+    "toggles": 1181952,
+    "steps": 26493484,
+    "tau": 0.04461293199490109,
+    "p_hat_1": 0.052630945226906777,
+    "p_hat_0": 0.9473690547730932,
+    "R_v_min": 0.052630945226906777,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "fetch_except_ibus_err_o": {
+    "id": 130,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "fetch_except_ipagefault_o": {
+    "id": 131,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "fetch_except_itlb_miss_o": {
+    "id": 132,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "fetch_full_r": {
+    "id": 133,
+    "is_bus": false,
+    "toggles": 2868346,
+    "steps": 26493484,
+    "tau": 0.1082660929004279,
+    "p_hat_1": 0.36693217706485826,
+    "p_hat_0": 0.6330678229351417,
+    "R_v_min": 0.36693217706485826,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "fetch_op_bf_o": {
+    "id": 134,
+    "is_bus": false,
+    "toggles": 759946,
+    "steps": 26493484,
+    "tau": 0.028684260628009512,
+    "p_hat_1": 0.030044726818097767,
+    "p_hat_0": 0.9699552731819022,
+    "R_v_min": 0.030044726818097767,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "fetch_op_bnf_o": {
+    "id": 135,
+    "is_bus": false,
+    "toggles": 126200,
+    "steps": 26493484,
+    "tau": 0.004763435416799089,
+    "p_hat_1": 0.0053917373925024105,
+    "p_hat_0": 0.9946082626074976,
+    "R_v_min": 0.0053917373925024105,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "fetch_op_jb_o": {
+    "id": 136,
+    "is_bus": false,
+    "toggles": 1191344,
+    "steps": 26493484,
+    "tau": 0.04496743425666477,
+    "p_hat_1": 0.06382327499864966,
+    "p_hat_0": 0.9361767250013503,
+    "R_v_min": 0.06382327499864966,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "fetch_op_jimm_o": {
+    "id": 137,
+    "is_bus": false,
+    "toggles": 177774,
+    "steps": 26493484,
+    "tau": 0.006710102755832339,
+    "p_hat_1": 0.014901465834960808,
+    "p_hat_0": 0.9850985341650392,
+    "R_v_min": 0.014901465834960808,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "fetch_op_jr_o": {
+    "id": 138,
+    "is_bus": false,
+    "toggles": 127424,
+    "steps": 26493484,
+    "tau": 0.0048096354560238285,
+    "p_hat_1": 0.013485344953088684,
+    "p_hat_0": 0.9865146550469113,
+    "R_v_min": 0.013485344953088684,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "fetch_valid_o": {
+    "id": 139,
+    "is_bus": false,
+    "toggles": 1409756,
+    "steps": 26493484,
+    "tau": 0.05321142360891455,
+    "p_hat_1": 0.8772866975942515,
+    "p_hat_0": 0.12271330240574851,
+    "R_v_min": 0.12271330240574851,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "flush_by_ctrl": {
+    "id": 140,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 1.2833344229094218e-06,
+    "p_hat_1": 2.5666671988726592e-06,
+    "p_hat_0": 0.9999974333328011,
+    "R_v_min": 2.5666671988726592e-06,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "flush_by_predict_miss": {
+    "id": 141,
+    "is_bus": false,
+    "toggles": 73972,
+    "steps": 26493484,
+    "tau": 0.0027920827626898748,
+    "p_hat_1": 0.003788778236594703,
+    "p_hat_0": 0.9962112217634053,
+    "R_v_min": 0.003788778236594703,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "flush_r": {
+    "id": 142,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "ibus_ack": {
+    "id": 143,
+    "is_bus": false,
+    "toggles": 124860,
+    "steps": 26493484,
+    "tau": 0.0047128569424844235,
+    "p_hat_1": 0.004712853918400592,
+    "p_hat_0": 0.9952871460815994,
+    "R_v_min": 0.004712853918400592,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "ibus_ack_i": {
+    "id": 144,
+    "is_bus": false,
+    "toggles": 124848,
+    "steps": 26493484,
+    "tau": 0.004712404000923397,
+    "p_hat_1": 0.027871892053828597,
+    "p_hat_0": 0.9721281079461714,
+    "R_v_min": 0.027871892053828597,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "ibus_burst_last_i": {
+    "id": 145,
+    "is_bus": false,
+    "toggles": 87640,
+    "steps": 26493484,
+    "tau": 0.0033079832006994627,
+    "p_hat_1": 0.0033079810780764687,
+    "p_hat_0": 0.9966920189219235,
+    "R_v_min": 0.0033079810780764687,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "ibus_burst_o": {
+    "id": 146,
+    "is_bus": false,
+    "toggles": 87652,
+    "steps": 26493484,
+    "tau": 0.0033084361422604895,
+    "p_hat_1": 0.04986045445635894,
+    "p_hat_0": 0.9501395455436411,
+    "R_v_min": 0.04986045445635894,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "ibus_err_i": {
+    "id": 147,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "ibus_idle_state": {
+    "id": 148,
+    "is_bus": false,
+    "toggles": 124865,
+    "steps": 26493484,
+    "tau": 0.004713045668134851,
+    "p_hat_1": 0.9403092101719588,
+    "p_hat_0": 0.05969078982804121,
+    "R_v_min": 0.05969078982804121,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "ibus_read_state": {
+    "id": 149,
+    "is_bus": false,
+    "toggles": 37196,
+    "steps": 26493484,
+    "tau": 0.0014039678586629074,
+    "p_hat_1": 0.009829052038082849,
+    "p_hat_0": 0.9901709479619172,
+    "R_v_min": 0.009829052038082849,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "ibus_req_o": {
+    "id": 150,
+    "is_bus": false,
+    "toggles": 62430,
+    "steps": 26493484,
+    "tau": 0.0023564284712422117,
+    "p_hat_1": 0.5395728559996658,
+    "p_hat_0": 0.46042714400033424,
+    "R_v_min": 0.46042714400033424,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "ic_enable_i": {
+    "id": 151,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 6.416672114547109e-07,
+    "p_hat_1": 0.9857062303694781,
+    "p_hat_0": 0.014293769630521869,
+    "R_v_min": 0.014293769630521869,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "ic_refill_first": {
+    "id": 152,
+    "is_bus": false,
+    "toggles": 87664,
+    "steps": 26493484,
+    "tau": 0.0033088890838215163,
+    "p_hat_1": 0.023392529360313687,
+    "p_hat_0": 0.9766074706396863,
+    "R_v_min": 0.023392529360313687,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "ic_refill_state": {
+    "id": 153,
+    "is_bus": false,
+    "toggles": 87652,
+    "steps": 26493484,
+    "tau": 0.0033084361422604895,
+    "p_hat_1": 0.04655156749574169,
+    "p_hat_0": 0.9534484325042583,
+    "R_v_min": 0.04655156749574169,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "immu_enable_i": {
+    "id": 154,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "jr_gathering_target_i": {
+    "id": 155,
+    "is_bus": false,
+    "toggles": 1191106,
+    "steps": 26493484,
+    "tau": 0.044958450915704405,
+    "p_hat_1": 0.07407907320365097,
+    "p_hat_0": 0.9259209267963491,
+    "R_v_min": 0.07407907320365097,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "jr_gathering_target_r": {
+    "id": 156,
+    "is_bus": false,
+    "toggles": 1182456,
+    "steps": 26493484,
+    "tau": 0.044631955540464216,
+    "p_hat_1": 0.07505259497414102,
+    "p_hat_0": 0.924947405025859,
+    "R_v_min": 0.07505259497414102,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "padv_dcod_i": {
+    "id": 157,
+    "is_bus": false,
+    "toggles": 2938401,
+    "steps": 26493484,
+    "tau": 0.11091032798857259,
+    "p_hat_1": 0.5941831923232795,
+    "p_hat_0": 0.40581680767672046,
+    "R_v_min": 0.40581680767672046,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "padv_fetch_i": {
+    "id": 158,
+    "is_bus": false,
+    "toggles": 19363,
+    "steps": 26493484,
+    "tau": 0.0007308589538469158,
+    "p_hat_1": 0.9943706571660725,
+    "p_hat_0": 0.005629342833927464,
+    "R_v_min": 0.005629342833927464,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "padv_s1": {
+    "id": 159,
+    "is_bus": false,
+    "toggles": 2976589,
+    "steps": 26493484,
+    "tau": 0.11235173901628039,
+    "p_hat_1": 0.5691247072253682,
+    "p_hat_0": 0.43087529277463177,
+    "R_v_min": 0.43087529277463177,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "padv_s2": {
+    "id": 160,
+    "is_bus": false,
+    "toggles": 3979567,
+    "steps": 26493484,
+    "tau": 0.15020927409924645,
+    "p_hat_1": 0.5117996673976761,
+    "p_hat_0": 0.48820033260232387,
+    "R_v_min": 0.48820033260232387,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "padv_s3": {
+    "id": 161,
+    "is_bus": false,
+    "toggles": 2877537,
+    "steps": 26493484,
+    "tau": 0.10861300839104437,
+    "p_hat_1": 0.6293581961855476,
+    "p_hat_0": 0.37064180381445244,
+    "R_v_min": 0.37064180381445244,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "padv_s3p": {
+    "id": 162,
+    "is_bus": false,
+    "toggles": 4190172,
+    "steps": 26493484,
+    "tau": 0.15815858722091816,
+    "p_hat_1": 0.5090348006479023,
+    "p_hat_0": 0.4909651993520977,
+    "R_v_min": 0.4909651993520977,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "pipeline_flush_i": {
+    "id": 163,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 1.2833344229094218e-06,
+    "p_hat_1": 2.5666671988726592e-06,
+    "p_hat_0": 0.9999974333328011,
+    "R_v_min": 2.5666671988726592e-06,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "predict_miss_i": {
+    "id": 164,
+    "is_bus": false,
+    "toggles": 73972,
+    "steps": 26493484,
+    "tau": 0.0027920827626898748,
+    "p_hat_1": 0.002792080971103064,
+    "p_hat_0": 0.9972079190288969,
+    "R_v_min": 0.002792080971103064,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "predict_miss_r": {
+    "id": 165,
+    "is_bus": false,
+    "toggles": 2594,
+    "steps": 26493484,
+    "tau": 9.791086744197177e-05,
+    "p_hat_1": 0.0009966972654916388,
+    "p_hat_0": 0.9990033027345083,
+    "R_v_min": 0.0009966972654916388,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "s12_en": {
+    "id": 166,
+    "is_bus": false,
+    "toggles": 2976521,
+    "steps": 26493484,
+    "tau": 0.11234917234743456,
+    "p_hat_1": 0.5704491074999865,
+    "p_hat_0": 0.42955089250001355,
+    "R_v_min": 0.42955089250001355,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "s1o_immu_rdy": {
+    "id": 167,
+    "is_bus": false,
+    "toggles": 1238993,
+    "steps": 26493484,
+    "tau": 0.046765951960112156,
+    "p_hat_1": 0.9169237014013362,
+    "p_hat_0": 0.08307629859866383,
+    "R_v_min": 0.08307629859866383,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "s1o_immu_upd": {
+    "id": 168,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 1.2833344229094218e-06,
+    "p_hat_1": 2.5666671988726592e-06,
+    "p_hat_0": 0.9999974333328011,
+    "R_v_min": 2.5666671988726592e-06,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "s2o_fetch_an_except": {
+    "id": 169,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "s2o_ibus_ack": {
+    "id": 170,
+    "is_bus": false,
+    "toggles": 122970,
+    "steps": 26493484,
+    "tau": 0.0046415186466226945,
+    "p_hat_1": 0.006111763031997923,
+    "p_hat_0": 0.9938882369680021,
+    "R_v_min": 0.006111763031997923,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "s2o_ibus_err": {
+    "id": 171,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "s2o_ibus_read_req": {
+    "id": 172,
+    "is_bus": false,
+    "toggles": 37196,
+    "steps": 26493484,
+    "tau": 0.0014039678586629074,
+    "p_hat_1": 0.011233018995866194,
+    "p_hat_0": 0.9887669810041338,
+    "R_v_min": 0.011233018995866194,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "s2o_ic_refill_req": {
+    "id": 173,
+    "is_bus": false,
+    "toggles": 88824,
+    "steps": 26493484,
+    "tau": 0.003352673434720779,
+    "p_hat_1": 0.05321357868105087,
+    "p_hat_0": 0.9467864213189491,
+    "R_v_min": 0.05321357868105087,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "s2o_imem_ack": {
+    "id": 174,
+    "is_bus": false,
+    "toggles": 1409936,
+    "steps": 26493484,
+    "tau": 0.05321821773232996,
+    "p_hat_1": 0.8741857861669546,
+    "p_hat_0": 0.12581421383304536,
+    "R_v_min": 0.12581421383304536,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "s2o_immu_an_except": {
+    "id": 175,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "s2o_pagefault": {
+    "id": 176,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "s2o_tlb_miss": {
+    "id": 177,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "s2t_cache_inhibit": {
+    "id": 178,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "s2t_ibus_read_req": {
+    "id": 179,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 6.416672114547109e-07,
+    "p_hat_1": 0.014293769630521841,
+    "p_hat_0": 0.9857062303694781,
+    "R_v_min": 0.014293769630521841,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "s2t_ic_ack": {
+    "id": 180,
+    "is_bus": false,
+    "toggles": 112213,
+    "steps": 26493484,
+    "tau": 0.004235494282292205,
+    "p_hat_1": 0.9257103845958298,
+    "p_hat_0": 0.07428961540417023,
+    "R_v_min": 0.07428961540417023,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "s2t_ic_refill_req": {
+    "id": 181,
+    "is_bus": false,
+    "toggles": 112230,
+    "steps": 26493484,
+    "tau": 0.004236135949503659,
+    "p_hat_1": 0.059995845773648415,
+    "p_hat_0": 0.9400041542263515,
+    "R_v_min": 0.059995845773648415,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "s2t_immu_an_except": {
+    "id": 182,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "s2t_op_rfe": {
+    "id": 183,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "s2t_pagefault": {
+    "id": 184,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "s2t_tlb_miss": {
+    "id": 185,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "s3o_fetch_an_except": {
+    "id": 186,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "s3t_imem_hit": {
+    "id": 187,
+    "is_bus": false,
+    "toggles": 1409936,
+    "steps": 26493484,
+    "tau": 0.05321821773232996,
+    "p_hat_1": 0.8741857861669546,
+    "p_hat_0": 0.12581421383304536,
+    "R_v_min": 0.12581421383304536,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "s3t_imem_or_except": {
+    "id": 188,
+    "is_bus": false,
+    "toggles": 1409936,
+    "steps": 26493484,
+    "tau": 0.05321821773232996,
+    "p_hat_1": 0.8741857861669546,
+    "p_hat_0": 0.12581421383304536,
+    "R_v_min": 0.12581421383304536,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "s3t_miss_or_except": {
+    "id": 189,
+    "is_bus": false,
+    "toggles": 1409936,
+    "steps": 26493484,
+    "tau": 0.05321821773232996,
+    "p_hat_1": 0.1258142138330453,
+    "p_hat_0": 0.8741857861669546,
+    "R_v_min": 0.1258142138330453,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "spr_bus_ack_ic_o": {
+    "id": 190,
+    "is_bus": false,
+    "toggles": 8738,
+    "steps": 26493484,
+    "tau": 0.0003298169466877214,
+    "p_hat_1": 0.00032981673505513674,
+    "p_hat_0": 0.9996701832649448,
+    "R_v_min": 0.00032981673505513674,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "spr_bus_ack_immu_o": {
+    "id": 191,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "spr_bus_stb_i": {
+    "id": 192,
+    "is_bus": false,
+    "toggles": 19312,
+    "steps": 26493484,
+    "tau": 0.0007289339522125516,
+    "p_hat_1": 0.004897201015449034,
+    "p_hat_0": 0.995102798984551,
+    "R_v_min": 0.004897201015449034,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "spr_bus_stb_ifetch": {
+    "id": 193,
+    "is_bus": false,
+    "toggles": 18804,
+    "steps": 26493484,
+    "tau": 0.0007097594261290814,
+    "p_hat_1": 0.0028390358828000875,
+    "p_hat_0": 0.9971609641171999,
+    "R_v_min": 0.0028390358828000875,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "spr_bus_we_i": {
+    "id": 194,
+    "is_bus": false,
+    "toggles": 18360,
+    "steps": 26493484,
+    "tau": 0.0006930005883710878,
+    "p_hat_1": 0.004753467652312165,
+    "p_hat_0": 0.9952465323476878,
+    "R_v_min": 0.004753467652312165,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "supervisor_mode_i": {
+    "id": 195,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 6.416672114547109e-07,
+    "p_hat_1": 0.9999987166664006,
+    "p_hat_0": 1.283333599388925e-06,
+    "R_v_min": 1.283333599388925e-06,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "to_refill_state": {
+    "id": 196,
+    "is_bus": false,
+    "toggles": 87664,
+    "steps": 26493484,
+    "tau": 0.0033088890838215163,
+    "p_hat_1": 0.0033088869606172472,
+    "p_hat_0": 0.9966911130393827,
+    "R_v_min": 0.0033088869606172472,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_bc_cnt_ram.en_a": {
+    "id": 197,
+    "is_bus": false,
+    "toggles": 2968357,
+    "steps": 26493484,
+    "tau": 0.11204102110541596,
+    "p_hat_1": 0.5699285269998857,
+    "p_hat_0": 0.4300714730001143,
+    "R_v_min": 0.4300714730001143,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_bc_cnt_ram.en_b": {
+    "id": 198,
+    "is_bus": false,
+    "toggles": 863550,
+    "steps": 26493484,
+    "tau": 0.032594807085395035,
+    "p_hat_1": 0.03259478617038949,
+    "p_hat_0": 0.9674052138296105,
+    "R_v_min": 0.03259478617038949,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_bc_cnt_ram.we_a": {
+    "id": 199,
+    "is_bus": false,
+    "toggles": 21296,
+    "steps": 26493484,
+    "tau": 0.0008038202903023249,
+    "p_hat_1": 0.0008038197745175317,
+    "p_hat_0": 0.9991961802254825,
+    "R_v_min": 0.0008038197745175317,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_bc_cnt_ram.we_b": {
+    "id": 200,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 0.0,
+    "p_hat_1": 1.0,
+    "p_hat_0": 0.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "u_icache.current_lru_history_s2o[0]": {
+    "id": 203,
+    "is_bus": false,
+    "toggles": 420505,
+    "steps": 26493484,
+    "tau": 0.01587201592663313,
+    "p_hat_1": 0.3135093017717817,
+    "p_hat_0": 0.6864906982282183,
+    "R_v_min": 0.3135093017717817,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.gen_u_lru.ic_lru.current[0]": {
+    "id": 204,
+    "is_bus": false,
+    "toggles": 420505,
+    "steps": 26493484,
+    "tau": 0.01587201592663313,
+    "p_hat_1": 0.3135093017717817,
+    "p_hat_0": 0.6864906982282183,
+    "R_v_min": 0.3135093017717817,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.gen_u_lru.ic_lru.update[0]": {
+    "id": 205,
+    "is_bus": false,
+    "toggles": 410753,
+    "steps": 26493484,
+    "tau": 0.015503925418038638,
+    "p_hat_1": 0.3138574626282876,
+    "p_hat_0": 0.6861425373717124,
+    "R_v_min": 0.3138574626282876,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.hit": {
+    "id": 206,
+    "is_bus": false,
+    "toggles": 112213,
+    "steps": 26493484,
+    "tau": 0.004235494282292205,
+    "p_hat_1": 0.9257103845958298,
+    "p_hat_0": 0.07428961540417023,
+    "R_v_min": 0.07428961540417023,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.ibus_ack_i": {
+    "id": 207,
+    "is_bus": false,
+    "toggles": 124848,
+    "steps": 26493484,
+    "tau": 0.004712404000923397,
+    "p_hat_1": 0.027871892053828597,
+    "p_hat_0": 0.9721281079461714,
+    "R_v_min": 0.027871892053828597,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.ibus_burst_last_i": {
+    "id": 208,
+    "is_bus": false,
+    "toggles": 87640,
+    "steps": 26493484,
+    "tau": 0.0033079832006994627,
+    "p_hat_1": 0.0033079810780764687,
+    "p_hat_0": 0.9966920189219235,
+    "R_v_min": 0.0033079810780764687,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.ibus_err_i": {
+    "id": 209,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.ibus_read_req_o": {
+    "id": 210,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 6.416672114547109e-07,
+    "p_hat_1": 0.014293769630521841,
+    "p_hat_0": 0.9857062303694781,
+    "R_v_min": 0.014293769630521841,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.ic_ack_o": {
+    "id": 211,
+    "is_bus": false,
+    "toggles": 112213,
+    "steps": 26493484,
+    "tau": 0.004235494282292205,
+    "p_hat_1": 0.9257103845958298,
+    "p_hat_0": 0.07428961540417023,
+    "R_v_min": 0.07428961540417023,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.ic_enable_i": {
+    "id": 212,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 6.416672114547109e-07,
+    "p_hat_1": 0.9857062303694781,
+    "p_hat_0": 0.014293769630521869,
+    "R_v_min": 0.014293769630521869,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.ic_invalidate": {
+    "id": 213,
+    "is_bus": false,
+    "toggles": 8738,
+    "steps": 26493484,
+    "tau": 0.0003298169466877214,
+    "p_hat_1": 0.00032981673505513674,
+    "p_hat_0": 0.9996701832649448,
+    "R_v_min": 0.00032981673505513674,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "u_icache.ic_refill": {
+    "id": 214,
+    "is_bus": false,
+    "toggles": 87652,
+    "steps": 26493484,
+    "tau": 0.0033084361422604895,
+    "p_hat_1": 0.04655156749574169,
+    "p_hat_0": 0.9534484325042583,
+    "R_v_min": 0.04655156749574169,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.ic_refill_first_o": {
+    "id": 215,
+    "is_bus": false,
+    "toggles": 87664,
+    "steps": 26493484,
+    "tau": 0.0033088890838215163,
+    "p_hat_1": 0.023392529360313687,
+    "p_hat_0": 0.9766074706396863,
+    "R_v_min": 0.023392529360313687,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.ic_tag_ram.en_a": {
+    "id": 218,
+    "is_bus": false,
+    "toggles": 2356247,
+    "steps": 26493484,
+    "tau": 0.08893684952873696,
+    "p_hat_1": 0.6663034077678145,
+    "p_hat_0": 0.3336965922321855,
+    "R_v_min": 0.3336965922321855,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.ic_tag_ram.en_b": {
+    "id": 219,
+    "is_bus": false,
+    "toggles": 2074032,
+    "steps": 26493484,
+    "tau": 0.07828460764163747,
+    "p_hat_1": 0.12489440334820226,
+    "p_hat_0": 0.8751055966517978,
+    "R_v_min": 0.12489440334820226,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.ic_tag_ram.we_a": {
+    "id": 220,
+    "is_bus": false,
+    "toggles": 4179708,
+    "steps": 26493484,
+    "tau": 0.15776362217970274,
+    "p_hat_1": 0.3857817809733791,
+    "p_hat_0": 0.6142182190266209,
+    "R_v_min": 0.3857817809733791,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.ic_tag_ram.we_b": {
+    "id": 221,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 0.0,
+    "p_hat_1": 1.0,
+    "p_hat_0": 0.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "u_icache.immu_cache_inhibit_i": {
+    "id": 222,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "u_icache.is_cacheble": {
+    "id": 223,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 6.416672114547109e-07,
+    "p_hat_1": 0.9857062303694781,
+    "p_hat_0": 0.014293769630521869,
+    "R_v_min": 0.014293769630521869,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.next_lru_history[0]": {
+    "id": 224,
+    "is_bus": false,
+    "toggles": 410753,
+    "steps": 26493484,
+    "tau": 0.015503925418038638,
+    "p_hat_1": 0.3138574626282876,
+    "p_hat_0": 0.6861425373717124,
+    "R_v_min": 0.3138574626282876,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.padv_s1_i": {
+    "id": 225,
+    "is_bus": false,
+    "toggles": 2976589,
+    "steps": 26493484,
+    "tau": 0.11235173901628039,
+    "p_hat_1": 0.5691247072253682,
+    "p_hat_0": 0.43087529277463177,
+    "R_v_min": 0.43087529277463177,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.padv_s2_i": {
+    "id": 226,
+    "is_bus": false,
+    "toggles": 3979567,
+    "steps": 26493484,
+    "tau": 0.15020927409924645,
+    "p_hat_1": 0.5117996673976761,
+    "p_hat_0": 0.48820033260232387,
+    "R_v_min": 0.48820033260232387,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.refill_req_o": {
+    "id": 227,
+    "is_bus": false,
+    "toggles": 112230,
+    "steps": 26493484,
+    "tau": 0.004236135949503659,
+    "p_hat_1": 0.059995845773648415,
+    "p_hat_0": 0.9400041542263515,
+    "R_v_min": 0.059995845773648415,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.s2o_ic_ack": {
+    "id": 228,
+    "is_bus": false,
+    "toggles": 3905030,
+    "steps": 26493484,
+    "tau": 0.1473958653380582,
+    "p_hat_1": 0.5070383865084498,
+    "p_hat_0": 0.4929616134915502,
+    "R_v_min": 0.4929616134915502,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.spr_bus_ack_o": {
+    "id": 229,
+    "is_bus": false,
+    "toggles": 8738,
+    "steps": 26493484,
+    "tau": 0.0003298169466877214,
+    "p_hat_1": 0.00032981673505513674,
+    "p_hat_0": 0.9996701832649448,
+    "R_v_min": 0.00032981673505513674,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "u_icache.spr_bus_stb_i": {
+    "id": 230,
+    "is_bus": false,
+    "toggles": 18804,
+    "steps": 26493484,
+    "tau": 0.0007097594261290814,
+    "p_hat_1": 0.0028390358828000875,
+    "p_hat_0": 0.9971609641171999,
+    "R_v_min": 0.0028390358828000875,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.spr_bus_stb_r": {
+    "id": 231,
+    "is_bus": false,
+    "toggles": 18804,
+    "steps": 26493484,
+    "tau": 0.0007097594261290814,
+    "p_hat_1": 0.002509219147744951,
+    "p_hat_0": 0.9974907808522551,
+    "R_v_min": 0.002509219147744951,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.spr_bus_we_i": {
+    "id": 232,
+    "is_bus": false,
+    "toggles": 18360,
+    "steps": 26493484,
+    "tau": 0.0006930005883710878,
+    "p_hat_1": 0.004753467652312165,
+    "p_hat_0": 0.9952465323476878,
+    "R_v_min": 0.004753467652312165,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.spr_bus_we_r": {
+    "id": 233,
+    "is_bus": false,
+    "toggles": 18360,
+    "steps": 26493484,
+    "tau": 0.0006930005883710878,
+    "p_hat_1": 0.004753467652312165,
+    "p_hat_0": 0.9952465323476878,
+    "R_v_min": 0.004753467652312165,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.spr_ic_cs": {
+    "id": 234,
+    "is_bus": false,
+    "toggles": 8738,
+    "steps": 26493484,
+    "tau": 0.0003298169466877214,
+    "p_hat_1": 0.0009894502051654103,
+    "p_hat_0": 0.9990105497948346,
+    "R_v_min": 0.0009894502051654103,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "u_icache.spr_ic_inv": {
+    "id": 235,
+    "is_bus": false,
+    "toggles": 8738,
+    "steps": 26493484,
+    "tau": 0.0003298169466877214,
+    "p_hat_1": 0.0032981673505513673,
+    "p_hat_0": 0.9967018326494487,
+    "R_v_min": 0.0032981673505513673,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "u_icache.tag_din_lru[0]": {
+    "id": 236,
+    "is_bus": false,
+    "toggles": 415925,
+    "steps": 26493484,
+    "tau": 0.015699143230841213,
+    "p_hat_1": 0.3140526803158254,
+    "p_hat_0": 0.6859473196841746,
+    "R_v_min": 0.3140526803158254,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.tag_rwp_en": {
+    "id": 237,
+    "is_bus": false,
+    "toggles": 2356247,
+    "steps": 26493484,
+    "tau": 0.08893684952873696,
+    "p_hat_1": 0.6663034077678145,
+    "p_hat_0": 0.3336965922321855,
+    "R_v_min": 0.3336965922321855,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.tag_rwp_we": {
+    "id": 238,
+    "is_bus": false,
+    "toggles": 4179708,
+    "steps": 26493484,
+    "tau": 0.15776362217970274,
+    "p_hat_1": 0.3857817809733791,
+    "p_hat_0": 0.6142182190266209,
+    "R_v_min": 0.3857817809733791,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.tag_we": {
+    "id": 239,
+    "is_bus": false,
+    "toggles": 4001408,
+    "steps": 26493484,
+    "tau": 0.1510336654854454,
+    "p_hat_1": 0.5106761843215814,
+    "p_hat_0": 0.48932381567841865,
+    "R_v_min": 0.48932381567841865,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.tag_wp_en": {
+    "id": 240,
+    "is_bus": false,
+    "toggles": 2074032,
+    "steps": 26493484,
+    "tau": 0.07828460764163747,
+    "p_hat_1": 0.12489440334820226,
+    "p_hat_0": 0.8751055966517978,
+    "R_v_min": 0.12489440334820226,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.to_refill_i": {
+    "id": 241,
+    "is_bus": false,
+    "toggles": 87664,
+    "steps": 26493484,
+    "tau": 0.0033088890838215163,
+    "p_hat_1": 0.0033088869606172472,
+    "p_hat_0": 0.9966911130393827,
+    "R_v_min": 0.0033088869606172472,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.way_rwp_same_addr": {
+    "id": 242,
+    "is_bus": false,
+    "toggles": 89100,
+    "steps": 26493484,
+    "tau": 0.0033630910906243964,
+    "p_hat_1": 0.0033664482470625533,
+    "p_hat_0": 0.9966335517529374,
+    "R_v_min": 0.0033664482470625533,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.way_wp_diff_addr": {
+    "id": 243,
+    "is_bus": false,
+    "toggles": 89083,
+    "steps": 26493484,
+    "tau": 0.003362449423412942,
+    "p_hat_1": 0.9966329100861377,
+    "p_hat_0": 0.0033670899138622534,
+    "R_v_min": 0.0033670899138622534,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "u_icache.ways_ram(0).ic_way_ram.en_a": {
+    "id": 244,
+    "is_bus": false,
+    "toggles": 3022015,
+    "steps": 26493484,
+    "tau": 0.11406634929554754,
+    "p_hat_1": 0.5708393164044269,
+    "p_hat_0": 0.42916068359557313,
+    "R_v_min": 0.42916068359557313,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "u_icache.ways_ram(0).ic_way_ram.en_b": {
+    "id": 245,
+    "is_bus": false,
+    "toggles": 92355,
+    "steps": 26493484,
+    "tau": 0.003485951489052931,
+    "p_hat_1": 0.012456300131870076,
+    "p_hat_0": 0.98754369986813,
+    "R_v_min": 0.012456300131870076,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "u_icache.ways_ram(0).ic_way_ram.we_a": {
+    "id": 246,
+    "is_bus": false,
+    "toggles": 45426,
+    "steps": 26493484,
+    "tau": 0.0017146102792671588,
+    "p_hat_1": 0.001714609179058668,
+    "p_hat_0": 0.9982853908209414,
+    "R_v_min": 0.001714609179058668,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "u_icache.ways_ram(0).ic_way_ram.we_b": {
+    "id": 247,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493484,
+    "tau": 0.0,
+    "p_hat_1": 1.0,
+    "p_hat_0": 0.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  }
+}

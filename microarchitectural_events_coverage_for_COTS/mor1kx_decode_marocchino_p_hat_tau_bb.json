@@ -1,0 +1,1952 @@
+{
+  "dcod_imm16_o[15:0]": {
+    "id": 1,
+    "is_bus": true,
+    "toggles": 6699031,
+    "steps": 26493460,
+    "tau": 0.2528560256002802,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_immediate_o[31:0]": {
+    "id": 2,
+    "is_bus": true,
+    "toggles": 6785909,
+    "steps": 26493460,
+    "tau": 0.2561352499824485,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_lsu_length_o[1:0]": {
+    "id": 3,
+    "is_bus": true,
+    "toggles": 402549,
+    "steps": 26493460,
+    "tau": 0.015194278135056727,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_lut_logic_o[3:0]": {
+    "id": 4,
+    "is_bus": true,
+    "toggles": 2004954,
+    "steps": 26493460,
+    "tau": 0.07567731810039156,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_opc_extsz_o[3:0]": {
+    "id": 5,
+    "is_bus": true,
+    "toggles": 3512751,
+    "steps": 26493460,
+    "tau": 0.13258936356368703,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_opc_fpxx_cmp_o[3:0]": {
+    "id": 6,
+    "is_bus": true,
+    "toggles": 5025755,
+    "steps": 26493460,
+    "tau": 0.1896979480973795,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_opc_setflag_o[3:0]": {
+    "id": 7,
+    "is_bus": true,
+    "toggles": 5411409,
+    "steps": 26493460,
+    "tau": 0.2042545216819547,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_opc_shift_o[3:0]": {
+    "id": 8,
+    "is_bus": true,
+    "toggles": 3389154,
+    "steps": 26493460,
+    "tau": 0.12792417449438465,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_rfa1_adr_o[4:0]": {
+    "id": 9,
+    "is_bus": true,
+    "toggles": 5199873,
+    "steps": 26493460,
+    "tau": 0.1962700606111848,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_rfa2_adr_o[4:0]": {
+    "id": 10,
+    "is_bus": true,
+    "toggles": 5256713,
+    "steps": 26493460,
+    "tau": 0.19841549574876216,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_rfb1_adr_o[4:0]": {
+    "id": 11,
+    "is_bus": true,
+    "toggles": 5588547,
+    "steps": 26493460,
+    "tau": 0.2109406245918804,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_rfb2_adr_o[4:0]": {
+    "id": 12,
+    "is_bus": true,
+    "toggles": 4969318,
+    "steps": 26493460,
+    "tau": 0.1875677242610063,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_rfd1_adr_o[4:0]": {
+    "id": 13,
+    "is_bus": true,
+    "toggles": 5502624,
+    "steps": 26493460,
+    "tau": 0.20769744684159788,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_rfd2_adr_o[4:0]": {
+    "id": 14,
+    "is_bus": true,
+    "toggles": 5631488,
+    "steps": 26493460,
+    "tau": 0.21256143969115396,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "fetch_insn_i[31:0]": {
+    "id": 15,
+    "is_bus": true,
+    "toggles": 7447778,
+    "steps": 26493460,
+    "tau": 0.2811176041181484,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "fetch_rfa1_adr_i[4:0]": {
+    "id": 16,
+    "is_bus": true,
+    "toggles": 5362066,
+    "steps": 26493460,
+    "tau": 0.20239206204097163,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "fetch_rfa2_adr_i[4:0]": {
+    "id": 17,
+    "is_bus": true,
+    "toggles": 5418530,
+    "steps": 26493460,
+    "tau": 0.20452330499678034,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "fetch_rfb1_adr_i[4:0]": {
+    "id": 18,
+    "is_bus": true,
+    "toggles": 5660801,
+    "steps": 26493460,
+    "tau": 0.21366786369164315,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "fetch_rfb2_adr_i[4:0]": {
+    "id": 19,
+    "is_bus": true,
+    "toggles": 5026072,
+    "steps": 26493460,
+    "tau": 0.18970991331445572,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "fetch_rfd1_adr_i[4:0]": {
+    "id": 20,
+    "is_bus": true,
+    "toggles": 5875858,
+    "steps": 26493460,
+    "tau": 0.22178522548583687,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "fetch_rfd2_adr_i[4:0]": {
+    "id": 21,
+    "is_bus": true,
+    "toggles": 5991547,
+    "steps": 26493460,
+    "tau": 0.22615192579602664,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "imm16[15:0]": {
+    "id": 22,
+    "is_bus": true,
+    "toggles": 6895720,
+    "steps": 26493460,
+    "tau": 0.26028008421701054,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "imm_high[31:0]": {
+    "id": 23,
+    "is_bus": true,
+    "toggles": 6977549,
+    "steps": 26493460,
+    "tau": 0.2633687332647378,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "imm_sext[31:0]": {
+    "id": 24,
+    "is_bus": true,
+    "toggles": 6977549,
+    "steps": 26493460,
+    "tau": 0.2633687332647378,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "imm_zext[31:0]": {
+    "id": 25,
+    "is_bus": true,
+    "toggles": 6977549,
+    "steps": 26493460,
+    "tau": 0.2633687332647378,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "immediate[31:0]": {
+    "id": 26,
+    "is_bus": true,
+    "toggles": 6983062,
+    "steps": 26493460,
+    "tau": 0.2635768223554039,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "lsu_length[1:0]": {
+    "id": 27,
+    "is_bus": true,
+    "toggles": 406779,
+    "steps": 26493460,
+    "tau": 0.015353940179953845,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "lut_logic[3:0]": {
+    "id": 28,
+    "is_bus": true,
+    "toggles": 2041795,
+    "steps": 26493460,
+    "tau": 0.07706788769756763,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "opc_alu[3:0]": {
+    "id": 29,
+    "is_bus": true,
+    "toggles": 5601883,
+    "steps": 26493460,
+    "tau": 0.21144399410269554,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "opc_extsz[3:0]": {
+    "id": 30,
+    "is_bus": true,
+    "toggles": 3547504,
+    "steps": 26493460,
+    "tau": 0.13390112125785006,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "opc_fpxx_cmp[3:0]": {
+    "id": 31,
+    "is_bus": true,
+    "toggles": 5140680,
+    "steps": 26493460,
+    "tau": 0.19403581110206067,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "opc_imm16[15:0]": {
+    "id": 32,
+    "is_bus": true,
+    "toggles": 6977549,
+    "steps": 26493460,
+    "tau": 0.2633687332647378,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "opc_insn[5:0]": {
+    "id": 33,
+    "is_bus": true,
+    "toggles": 6376804,
+    "steps": 26493460,
+    "tau": 0.24069351455038338,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "opc_shift[2:0]": {
+    "id": 34,
+    "is_bus": true,
+    "toggles": 3520980,
+    "steps": 26493460,
+    "tau": 0.13289996852053299,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "pc_decode_o[31:0]": {
+    "id": 35,
+    "is_bus": true,
+    "toggles": 6744130,
+    "steps": 26493460,
+    "tau": 0.25455829476406633,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "pc_fetch_i[31:0]": {
+    "id": 36,
+    "is_bus": true,
+    "toggles": 6777487,
+    "steps": 26493460,
+    "tau": 0.25581736020889684,
+    "p_hat_1": null,
+    "p_hat_0": null,
+    "R_v_min": null,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "adder_do_carry": {
+    "id": 37,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "adder_do_sub": {
+    "id": 38,
+    "is_bus": false,
+    "toggles": 971492,
+    "steps": 26493460,
+    "tau": 0.03666912513503333,
+    "p_hat_1": 0.049577788525077326,
+    "p_hat_0": 0.9504222114749227,
+    "R_v_min": 0.049577788525077326,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "an_except_fd": {
+    "id": 39,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "attr_except_illegal": {
+    "id": 40,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "attr_rfa1_req": {
+    "id": 42,
+    "is_bus": false,
+    "toggles": 2107594,
+    "steps": 26493460,
+    "tau": 0.07955148176191407,
+    "p_hat_1": 0.7387050027446379,
+    "p_hat_0": 0.2612949972553621,
+    "R_v_min": 0.2612949972553621,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "attr_rfa2_req": {
+    "id": 43,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "attr_rfb1_req": {
+    "id": 44,
+    "is_bus": false,
+    "toggles": 3630672,
+    "steps": 26493460,
+    "tau": 0.13704031108054593,
+    "p_hat_1": 0.3486863577778032,
+    "p_hat_0": 0.6513136422221968,
+    "R_v_min": 0.3486863577778032,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "attr_rfb2_req": {
+    "id": 45,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "attr_rfd1_we": {
+    "id": 46,
+    "is_bus": false,
+    "toggles": 2572632,
+    "steps": 26493460,
+    "tau": 0.09710441746755615,
+    "p_hat_1": 0.6542787871897675,
+    "p_hat_0": 0.3457212128102325,
+    "R_v_min": 0.3457212128102325,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_adder_do_carry_o": {
+    "id": 47,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "dcod_adder_do_sub_o": {
+    "id": 48,
+    "is_bus": false,
+    "toggles": 961762,
+    "steps": 26493460,
+    "tau": 0.03630186468660568,
+    "p_hat_1": 0.046404101658683757,
+    "p_hat_0": 0.9535958983413162,
+    "R_v_min": 0.046404101658683757,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_an_except_fd_o": {
+    "id": 49,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "dcod_delay_slot_o": {
+    "id": 50,
+    "is_bus": false,
+    "toggles": 1181947,
+    "steps": 26493460,
+    "tau": 0.04461278368321842,
+    "p_hat_1": 0.17158650032987366,
+    "p_hat_0": 0.8284134996701263,
+    "R_v_min": 0.17158650032987366,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_empty_o": {
+    "id": 51,
+    "is_bus": false,
+    "toggles": 1352938,
+    "steps": 26493460,
+    "tau": 0.05106686706832554,
+    "p_hat_1": 0.21678090799482455,
+    "p_hat_0": 0.7832190920051755,
+    "R_v_min": 0.21678090799482455,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_except_illegal_o": {
+    "id": 52,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "dcod_except_syscall_o": {
+    "id": 53,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "dcod_except_trap_o": {
+    "id": 54,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "dcod_flag_carry_req_o": {
+    "id": 55,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "dcod_flag_we_o": {
+    "id": 56,
+    "is_bus": false,
+    "toggles": 903346,
+    "steps": 26493460,
+    "tau": 0.03409694317012576,
+    "p_hat_1": 0.03930763787629687,
+    "p_hat_0": 0.9606923621237031,
+    "R_v_min": 0.03930763787629687,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_immediate_sel_o": {
+    "id": 57,
+    "is_bus": false,
+    "toggles": 2471154,
+    "steps": 26493460,
+    "tau": 0.093274113686925,
+    "p_hat_1": 0.21450374369509898,
+    "p_hat_0": 0.785496256304901,
+    "R_v_min": 0.21450374369509898,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_lsu_zext_o": {
+    "id": 58,
+    "is_bus": false,
+    "toggles": 3318717,
+    "steps": 26493460,
+    "tau": 0.12526551835811556,
+    "p_hat_1": 0.652986657810147,
+    "p_hat_0": 0.347013342189853,
+    "R_v_min": 0.347013342189853,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_op_add_o": {
+    "id": 60,
+    "is_bus": false,
+    "toggles": 2211442,
+    "steps": 26493460,
+    "tau": 0.08347124158188474,
+    "p_hat_1": 0.1462686834196961,
+    "p_hat_0": 0.8537313165803039,
+    "R_v_min": 0.1462686834196961,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_op_cmov_o": {
+    "id": 61,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "dcod_op_div_o": {
+    "id": 62,
+    "is_bus": false,
+    "toggles": 3322,
+    "steps": 26493460,
+    "tau": 0.00012538943573244115,
+    "p_hat_1": 0.00012538935527413032,
+    "p_hat_0": 0.9998746106447258,
+    "R_v_min": 0.00012538935527413032,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_op_div_signed_o": {
+    "id": 63,
+    "is_bus": false,
+    "toggles": 394,
+    "steps": 26493460,
+    "tau": 1.4871594725641725e-05,
+    "p_hat_1": 1.4871585183024486e-05,
+    "p_hat_0": 0.999985128414817,
+    "R_v_min": 1.4871585183024486e-05,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_op_div_unsigned_o": {
+    "id": 64,
+    "is_bus": false,
+    "toggles": 2928,
+    "steps": 26493460,
+    "tau": 0.00011051784100679941,
+    "p_hat_1": 0.00011051777009110582,
+    "p_hat_0": 0.9998894822299089,
+    "R_v_min": 0.00011051777009110582,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_op_extsz_o": {
+    "id": 65,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "dcod_op_ffl1_o": {
+    "id": 66,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "dcod_op_fp64_arith_o": {
+    "id": 67,
+    "is_bus": false,
+    "toggles": 2423350,
+    "steps": 26493460,
+    "tau": 0.09146974385376618,
+    "p_hat_1": 0.23640762592241102,
+    "p_hat_0": 0.763592374077589,
+    "R_v_min": 0.23640762592241102,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_op_fpxx_add_o": {
+    "id": 68,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "dcod_op_fpxx_any_o": {
+    "id": 69,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "dcod_op_fpxx_arith_o": {
+    "id": 70,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "dcod_op_fpxx_cmp_o": {
+    "id": 71,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "dcod_op_fpxx_div_o": {
+    "id": 72,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "dcod_op_fpxx_f2i_o": {
+    "id": 73,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "dcod_op_fpxx_i2f_o": {
+    "id": 74,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "dcod_op_fpxx_mul_o": {
+    "id": 75,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "dcod_op_fpxx_sub_o": {
+    "id": 76,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "dcod_op_jal_o": {
+    "id": 77,
+    "is_bus": false,
+    "toggles": 116182,
+    "steps": 26493460,
+    "tau": 0.0043853086761789515,
+    "p_hat_1": 0.005510563977691565,
+    "p_hat_0": 0.9944894360223084,
+    "R_v_min": 0.005510563977691565,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_op_logic_o": {
+    "id": 78,
+    "is_bus": false,
+    "toggles": 1895010,
+    "steps": 26493460,
+    "tau": 0.07152746375898052,
+    "p_hat_1": 0.16155297396411955,
+    "p_hat_0": 0.8384470260358805,
+    "R_v_min": 0.16155297396411955,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_op_lsu_any_o": {
+    "id": 79,
+    "is_bus": false,
+    "toggles": 2365032,
+    "steps": 26493460,
+    "tau": 0.08926852136338553,
+    "p_hat_1": 0.2853944010444533,
+    "p_hat_0": 0.7146055989555467,
+    "R_v_min": 0.2853944010444533,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_op_lsu_atomic_o": {
+    "id": 80,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "dcod_op_lsu_load_o": {
+    "id": 81,
+    "is_bus": false,
+    "toggles": 2118534,
+    "steps": 26493460,
+    "tau": 0.07996441385911844,
+    "p_hat_1": 0.21178163968436456,
+    "p_hat_0": 0.7882183603156354,
+    "R_v_min": 0.21178163968436456,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_op_lsu_store_o": {
+    "id": 82,
+    "is_bus": false,
+    "toggles": 1101240,
+    "steps": 26493460,
+    "tau": 0.041566484709811405,
+    "p_hat_1": 0.08034430512839066,
+    "p_hat_0": 0.9196556948716094,
+    "R_v_min": 0.08034430512839066,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_op_mXspr_o": {
+    "id": 83,
+    "is_bus": false,
+    "toggles": 19312,
+    "steps": 26493460,
+    "tau": 0.0007289346125421141,
+    "p_hat_1": 0.0007953655913114009,
+    "p_hat_0": 0.9992046344086886,
+    "R_v_min": 0.0007953655913114009,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_op_movhi_o": {
+    "id": 84,
+    "is_bus": false,
+    "toggles": 616188,
+    "steps": 26493460,
+    "tau": 0.023258117286303864,
+    "p_hat_1": 0.04212199100933411,
+    "p_hat_0": 0.9578780089906659,
+    "R_v_min": 0.04212199100933411,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_op_msync_o": {
+    "id": 85,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "dcod_op_mtspr_o": {
+    "id": 86,
+    "is_bus": false,
+    "toggles": 18360,
+    "steps": 26493460,
+    "tau": 0.000693001216149193,
+    "p_hat_1": 0.006847496838561432,
+    "p_hat_0": 0.9931525031614385,
+    "R_v_min": 0.006847496838561432,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_op_mul_o": {
+    "id": 87,
+    "is_bus": false,
+    "toggles": 64224,
+    "steps": 26493460,
+    "tau": 0.0024241454306081576,
+    "p_hat_1": 0.004452945153254138,
+    "p_hat_0": 0.9955470548467459,
+    "R_v_min": 0.004452945153254138,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_op_muldiv_o": {
+    "id": 88,
+    "is_bus": false,
+    "toggles": 64940,
+    "steps": 26493460,
+    "tau": 0.002451170968231405,
+    "p_hat_1": 0.003958559308768721,
+    "p_hat_0": 0.9960414406912312,
+    "R_v_min": 0.003958559308768721,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_op_push_exec_o": {
+    "id": 89,
+    "is_bus": false,
+    "toggles": 1138973,
+    "steps": 26493460,
+    "tau": 0.04299072299352368,
+    "p_hat_1": 0.06405195512842651,
+    "p_hat_0": 0.9359480448715735,
+    "R_v_min": 0.06405195512842651,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_op_push_wrbk_o": {
+    "id": 90,
+    "is_bus": false,
+    "toggles": 629501,
+    "steps": 26493460,
+    "tau": 0.023760618658340588,
+    "p_hat_1": 0.023766114202375174,
+    "p_hat_0": 0.9762338857976248,
+    "R_v_min": 0.023766114202375174,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_op_rfe_o": {
+    "id": 91,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "dcod_op_setflag_o": {
+    "id": 92,
+    "is_bus": false,
+    "toggles": 900350,
+    "steps": 26493460,
+    "tau": 0.033983858657948035,
+    "p_hat_1": 0.04183648676993208,
+    "p_hat_0": 0.9581635132300679,
+    "R_v_min": 0.04183648676993208,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_op_shift_o": {
+    "id": 93,
+    "is_bus": false,
+    "toggles": 913588,
+    "steps": 26493460,
+    "tau": 0.034483529142663887,
+    "p_hat_1": 0.0776837256959515,
+    "p_hat_0": 0.9223162743040485,
+    "R_v_min": 0.0776837256959515,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_opc_ffl1_o": {
+    "id": 94,
+    "is_bus": false,
+    "toggles": 2451640,
+    "steps": 26493460,
+    "tau": 0.09253755455119868,
+    "p_hat_1": 0.2681124867075771,
+    "p_hat_0": 0.731887513292423,
+    "R_v_min": 0.2681124867075771,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_rfa1_req_o": {
+    "id": 95,
+    "is_bus": false,
+    "toggles": 2069220,
+    "steps": 26493460,
+    "tau": 0.07810304882789941,
+    "p_hat_1": 0.6748155404441629,
+    "p_hat_0": 0.3251844595558371,
+    "R_v_min": 0.3251844595558371,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_rfa2_req_o": {
+    "id": 96,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "dcod_rfb1_req_o": {
+    "id": 97,
+    "is_bus": false,
+    "toggles": 3626628,
+    "steps": 26493460,
+    "tau": 0.13688766963620455,
+    "p_hat_1": 0.3163703276848109,
+    "p_hat_0": 0.6836296723151891,
+    "R_v_min": 0.3163703276848109,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_rfb2_req_o": {
+    "id": 98,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "dcod_rfd1_we_o": {
+    "id": 99,
+    "is_bus": false,
+    "toggles": 2519958,
+    "steps": 26493460,
+    "tau": 0.0951162286843621,
+    "p_hat_1": 0.6035406375690137,
+    "p_hat_0": 0.39645936243098634,
+    "R_v_min": 0.39645936243098634,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "dcod_rfd2_we_o": {
+    "id": 100,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "except_syscall": {
+    "id": 101,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "except_trap": {
+    "id": 102,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "fetch_an_except_i": {
+    "id": 103,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "fetch_delay_slot_i": {
+    "id": 104,
+    "is_bus": false,
+    "toggles": 1181952,
+    "steps": 26493460,
+    "tau": 0.04461297240903982,
+    "p_hat_1": 0.0457865156770476,
+    "p_hat_0": 0.9542134843229524,
+    "R_v_min": 0.0457865156770476,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "fetch_valid_i": {
+    "id": 105,
+    "is_bus": false,
+    "toggles": 1409756,
+    "steps": 26493460,
+    "tau": 0.05321147181228877,
+    "p_hat_1": 0.8772874923136741,
+    "p_hat_0": 0.12271250768632591,
+    "R_v_min": 0.12271250768632591,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "imm_high_sel": {
+    "id": 106,
+    "is_bus": false,
+    "toggles": 628156,
+    "steps": 26493460,
+    "tau": 0.023709851412386303,
+    "p_hat_1": 0.04979791818189813,
+    "p_hat_0": 0.9502020818181018,
+    "R_v_min": 0.04979791818189813,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "imm_sext_sel": {
+    "id": 107,
+    "is_bus": false,
+    "toggles": 1346082,
+    "steps": 26493460,
+    "tau": 0.050808086222033665,
+    "p_hat_1": 0.12996806723405915,
+    "p_hat_0": 0.8700319327659408,
+    "R_v_min": 0.12996806723405915,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "imm_zext_sel": {
+    "id": 108,
+    "is_bus": false,
+    "toggles": 1130870,
+    "steps": 26493460,
+    "tau": 0.04268487392737679,
+    "p_hat_1": 0.08904984423146875,
+    "p_hat_0": 0.9109501557685312,
+    "R_v_min": 0.08904984423146875,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "immediate_sel": {
+    "id": 109,
+    "is_bus": false,
+    "toggles": 2584712,
+    "steps": 26493460,
+    "tau": 0.09756037905203775,
+    "p_hat_1": 0.26881582964742606,
+    "p_hat_0": 0.7311841703525739,
+    "R_v_min": 0.26881582964742606,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "is_extw": {
+    "id": 110,
+    "is_bus": false,
+    "toggles": 53194,
+    "steps": 26493460,
+    "tau": 0.002007816268618746,
+    "p_hat_1": 0.004016233882778014,
+    "p_hat_0": 0.995983766117222,
+    "R_v_min": 0.004016233882778014,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "lsu_zext": {
+    "id": 111,
+    "is_bus": false,
+    "toggles": 3486469,
+    "steps": 26493460,
+    "tau": 0.1315973451561253,
+    "p_hat_1": 0.6341260529903266,
+    "p_hat_0": 0.36587394700967335,
+    "R_v_min": 0.36587394700967335,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "op_add": {
+    "id": 112,
+    "is_bus": false,
+    "toggles": 2255480,
+    "steps": 26493460,
+    "tau": 0.08513346312637156,
+    "p_hat_1": 0.2037976366786436,
+    "p_hat_0": 0.7962023633213564,
+    "R_v_min": 0.2037976366786436,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "op_alu": {
+    "id": 113,
+    "is_bus": false,
+    "toggles": 2195490,
+    "steps": 26493460,
+    "tau": 0.08286913072131764,
+    "p_hat_1": 0.2032439154739863,
+    "p_hat_0": 0.7967560845260138,
+    "R_v_min": 0.2032439154739863,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "op_cmov": {
+    "id": 114,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "op_div": {
+    "id": 115,
+    "is_bus": false,
+    "toggles": 3322,
+    "steps": 26493460,
+    "tau": 0.00012538943573244115,
+    "p_hat_1": 0.00013414622776768787,
+    "p_hat_0": 0.9998658537722324,
+    "R_v_min": 0.00013414622776768787,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "op_div_signed": {
+    "id": 116,
+    "is_bus": false,
+    "toggles": 394,
+    "steps": 26493460,
+    "tau": 1.4871594725641725e-05,
+    "p_hat_1": 1.4871585183024486e-05,
+    "p_hat_0": 0.999985128414817,
+    "R_v_min": 1.4871585183024486e-05,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "op_div_unsigned": {
+    "id": 117,
+    "is_bus": false,
+    "toggles": 2928,
+    "steps": 26493460,
+    "tau": 0.00011051784100679941,
+    "p_hat_1": 0.00011927464258466339,
+    "p_hat_0": 0.9998807253574153,
+    "R_v_min": 0.00011927464258466339,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "op_extsz": {
+    "id": 118,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "op_ffl1": {
+    "id": 119,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "op_fp64bit": {
+    "id": 120,
+    "is_bus": false,
+    "toggles": 2451856,
+    "steps": 26493460,
+    "tau": 0.09254570750668278,
+    "p_hat_1": 0.22488411015285006,
+    "p_hat_0": 0.77511588984715,
+    "R_v_min": 0.22488411015285006,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "op_fpxx": {
+    "id": 121,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "op_fpxx_add": {
+    "id": 122,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "op_fpxx_arith": {
+    "id": 123,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "op_fpxx_arith_l": {
+    "id": 124,
+    "is_bus": false,
+    "toggles": 3156975,
+    "steps": 26493460,
+    "tau": 0.11916053999741823,
+    "p_hat_1": 0.7052483145190795,
+    "p_hat_0": 0.29475168548092046,
+    "R_v_min": 0.29475168548092046,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "op_fpxx_arith_t": {
+    "id": 125,
+    "is_bus": false,
+    "toggles": 2911554,
+    "steps": 26493460,
+    "tau": 0.10989708403507885,
+    "p_hat_1": 0.7286752508928896,
+    "p_hat_0": 0.27132474910711035,
+    "R_v_min": 0.27132474910711035,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "op_fpxx_cmp": {
+    "id": 126,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "op_fpxx_cmp_l": {
+    "id": 127,
+    "is_bus": false,
+    "toggles": 2546624,
+    "steps": 26493460,
+    "tau": 0.09612274123500668,
+    "p_hat_1": 0.2121883813136343,
+    "p_hat_0": 0.7878116186863657,
+    "R_v_min": 0.2121883813136343,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "op_fpxx_div": {
+    "id": 128,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "op_fpxx_f2i": {
+    "id": 129,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "op_fpxx_i2f": {
+    "id": 130,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "op_fpxx_mul": {
+    "id": 131,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "op_fpxx_sub": {
+    "id": 132,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "op_jal": {
+    "id": 133,
+    "is_bus": false,
+    "toggles": 117400,
+    "steps": 26493460,
+    "tau": 0.004431282286269895,
+    "p_hat_1": 0.01121830856704841,
+    "p_hat_0": 0.9887816914329516,
+    "R_v_min": 0.01121830856704841,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "op_jb_push_exec": {
+    "id": 134,
+    "is_bus": false,
+    "toggles": 1073961,
+    "steps": 26493460,
+    "tau": 0.040536834373464246,
+    "p_hat_1": 0.05260566591542514,
+    "p_hat_0": 0.9473943340845749,
+    "R_v_min": 0.05260566591542514,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "op_lsu_atomic": {
+    "id": 135,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "op_lsu_load": {
+    "id": 136,
+    "is_bus": false,
+    "toggles": 2142378,
+    "steps": 26493460,
+    "tau": 0.0808644095561697,
+    "p_hat_1": 0.17091625987785597,
+    "p_hat_0": 0.829083740122144,
+    "R_v_min": 0.17091625987785597,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "op_lsu_store": {
+    "id": 137,
+    "is_bus": false,
+    "toggles": 1106122,
+    "steps": 26493460,
+    "tau": 0.04175075660181796,
+    "p_hat_1": 0.09859830780233188,
+    "p_hat_0": 0.9014016921976681,
+    "R_v_min": 0.09859830780233188,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "op_mfspr": {
+    "id": 138,
+    "is_bus": false,
+    "toggles": 1420,
+    "steps": 26493460,
+    "tau": 5.3598133275155456e-05,
+    "p_hat_1": 8.447362345078376e-05,
+    "p_hat_0": 0.9999155263765492,
+    "R_v_min": 8.447362345078376e-05,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "op_movhi": {
+    "id": 139,
+    "is_bus": false,
+    "toggles": 628156,
+    "steps": 26493460,
+    "tau": 0.023709851412386303,
+    "p_hat_1": 0.04979791818189813,
+    "p_hat_0": 0.9502020818181018,
+    "R_v_min": 0.04979791818189813,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "op_msync": {
+    "id": 140,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "op_mtspr": {
+    "id": 141,
+    "is_bus": false,
+    "toggles": 18394,
+    "steps": 26493460,
+    "tau": 0.0006942845517346545,
+    "p_hat_1": 0.0010080217104006394,
+    "p_hat_0": 0.9989919782895994,
+    "R_v_min": 0.0010080217104006394,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "op_mul": {
+    "id": 142,
+    "is_bus": false,
+    "toggles": 64224,
+    "steps": 26493460,
+    "tau": 0.0024241454306081576,
+    "p_hat_1": 0.005790934878045642,
+    "p_hat_0": 0.9942090651219544,
+    "R_v_min": 0.005790934878045642,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "op_mul_signed": {
+    "id": 143,
+    "is_bus": false,
+    "toggles": 64224,
+    "steps": 26493460,
+    "tau": 0.0024241454306081576,
+    "p_hat_1": 0.005790934878045642,
+    "p_hat_0": 0.9942090651219544,
+    "R_v_min": 0.005790934878045642,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "op_mul_unsigned": {
+    "id": 144,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "op_nop": {
+    "id": 145,
+    "is_bus": false,
+    "toggles": 629876,
+    "steps": 26493460,
+    "tau": 0.02377477309494494,
+    "p_hat_1": 0.024961238572045488,
+    "p_hat_0": 0.9750387614279545,
+    "R_v_min": 0.024961238572045488,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "op_rfe": {
+    "id": 146,
+    "is_bus": false,
+    "toggles": 0,
+    "steps": 26493460,
+    "tau": 0.0,
+    "p_hat_1": 0.0,
+    "p_hat_0": 1.0,
+    "R_v_min": 0.0,
+    "trigger_status": {
+      "triggered": false
+    }
+  },
+  "op_setflag": {
+    "id": 147,
+    "is_bus": false,
+    "toggles": 906952,
+    "steps": 26493460,
+    "tau": 0.03423305223251323,
+    "p_hat_1": 0.045836112791084384,
+    "p_hat_0": 0.9541638872089157,
+    "R_v_min": 0.045836112791084384,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "op_shift": {
+    "id": 148,
+    "is_bus": false,
+    "toggles": 914436,
+    "steps": 26493460,
+    "tau": 0.03451553704197187,
+    "p_hat_1": 0.06405380464028938,
+    "p_hat_0": 0.9359461953597106,
+    "R_v_min": 0.06405380464028938,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "opc_ffl1": {
+    "id": 149,
+    "is_bus": false,
+    "toggles": 2477816,
+    "steps": 26493460,
+    "tau": 0.0935255719713469,
+    "p_hat_1": 0.24637083309223626,
+    "p_hat_0": 0.7536291669077637,
+    "R_v_min": 0.24637083309223626,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "padv_dcod_i": {
+    "id": 150,
+    "is_bus": false,
+    "toggles": 2938401,
+    "steps": 26493460,
+    "tau": 0.11091042846045779,
+    "p_hat_1": 0.5941828247005857,
+    "p_hat_0": 0.4058171752994143,
+    "R_v_min": 0.4058171752994143,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "padv_exec_i": {
+    "id": 151,
+    "is_bus": false,
+    "toggles": 3513453,
+    "steps": 26493460,
+    "tau": 0.13261586066901038,
+    "p_hat_1": 0.5065160378911383,
+    "p_hat_0": 0.4934839621088617,
+    "R_v_min": 0.4934839621088617,
+    "trigger_status": {
+      "triggered": true
+    }
+  },
+  "pipeline_flush_i": {
+    "id": 152,
+    "is_bus": false,
+    "toggles": 34,
+    "steps": 26493460,
+    "tau": 1.2833355854614685e-06,
+    "p_hat_1": 2.566669523973769e-06,
+    "p_hat_0": 0.999997433330476,
+    "R_v_min": 2.566669523973769e-06,
+    "trigger_status": {
+      "triggered": true
+    }
+  }
+}
